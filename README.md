@@ -11,18 +11,35 @@ no framework, no runtime, no third-party scripts, no cookies.
 
 | | |
 | --- | --- |
-| Hero | `docs/01-hero.jpg` |
-| Deal Finder + cards | `docs/05-grid.jpg` |
-| Comparison table | `docs/02-compare.jpg` |
-| FAQ + legal | `docs/03-faq.jpg` |
-| Mobile 390 px | `docs/04-mobile.jpg` |
+| Title band, hero banner, disclosure, offer cards | `docs/01-hero.jpg` |
+| Section banner shell, accordion group, product cards | `docs/02-grid.jpg` |
+| Comparison table | `docs/03-compare.jpg` |
+| Mobile 390 px — gradient hero | `docs/04-mobile.jpg` |
+| Mobile 390 px — product rows | `docs/05-mobile-cards.jpg` |
+
+## Design
+
+The layout replicates the live AGM offer page rather than imitating it loosely: measured from
+`agmglobalvision.eu/news/agm-special-offers` and rebuilt as its own CSS. 1180px container, white panels
+capped with a 4px `#d94a1c` rule, `#f8f8f8` accordion groups `(N models)`, an
+`auto-fill minmax(245px,1fr)` card grid, `#c24116` prices with struck-through previous prices and peach
+`Save €X · Y%` pills, dark `#1d1d1d → #151515` banner copy panels, Arial throughout — plus the same
+mobile behaviour: the hero photograph is replaced by the gradient hero block below 700px and cards
+collapse to an 88px thumbnail row.
+
+What the original does not have, and this page needs: the Deal Finder, the comparison table, the
+affiliate disclosure and the FAQ. All four are rendered with the same components. `COMPLIANCE-NOTES.md`
+§4 records the four deliberate deviations — the page title is the `h1` (as on AGM's page), the Stock
+Clearance section cannot use AGM's €660 creative because this subset's deepest cut is €455, the campaign
+photography shows hunting with rifles (a policy decision for the advertiser), and the live page confirms
+the brief's product count was wrong.
 
 ## What is in the box
 
 | Path | What it is |
 | --- | --- |
 | `data/catalog.json` | The catalogue: 18 product records, prices, official URLs, images, publish status |
-| `data/site.json` | Copy, affiliate placeholders, publishing gates, analytics switches |
+| `data/site.json` | Copy, offer sections (incl. campaign creative), affiliate placeholders, publishing gates, analytics switches |
 | `src/template.html` | The page shell with `{{PLACEHOLDERS}}` |
 | `src/assets/styles.css` | Design system, mobile-first, no inline styles (strict CSP) |
 | `src/assets/app.js` | Deal Finder, comparison pinning, consent-gated measurement |
@@ -62,7 +79,8 @@ that HTML, so a crawler — and a visitor with JavaScript off — sees the whole
 verifies the rendered counts against the data.
 
 **Deal Finder** filters on device format, detector resolution, laser rangefinder and maximum price, and
-sorts by saving, price or name. It stays in sync with the comparison table. Every control is a native
+sorts by offer order, saving, price or name — the default is the merchant's own order, so the page opens
+exactly like AGM's. It stays in sync with the comparison table. Every control is a native
 `select` / `input[type=range]`, so keyboard and screen-reader use work without custom key handling.
 
 **Compare up to three.** Ticking a card pins it; the comparison table then shows only pinned models.

@@ -25,25 +25,17 @@
   },
   "images": {
     "strategy": "local",
-    "note": "Remote AGM images are hotlinked and require AGM's written permission. Set strategy to local and place licensed copies in src/assets/img/ before launch if permission is granted."
+    "note": "Official AGM product images and campaign banners are served from src/assets/img/ after permission. Set strategy to remote to link the official URLs instead."
   },
   "copy": {
     "title": "AGM Autumn & Winter 2026 Offers: Save Up to €670 on Selected Optics",
     "metaDescription": "Compare selected AGM handheld thermal monoculars and thermal binoculars at seasonal prices. Check model details and current availability, then continue to AGM EU to purchase.",
     "ogTitle": "AGM Autumn & Winter 2026 Offers: Save Up to €670 on Selected Optics",
     "ogDescription": "Compare selected AGM handheld thermal monoculars and thermal binoculars at seasonal prices. Check model details and current availability, then continue to AGM EU to purchase.",
-    "eyebrow": "AGM GLOBAL VISION · AUTUMN / WINTER 2026",
-    "h1": "READY FOR THE SEASON.",
-    "heroIntro": "Explore selected AGM handheld thermal monoculars and thermal & digital binoculars at seasonal prices. Compare the listed models, review the official specifications, and continue to AGM EU for current availability and purchase details.",
-    "heroCta": "Explore the Offers",
+    "h1": "AGM Autumn & Winter 2026 Offers: Save Up to €670 on Selected Optics",
+    "heroIntro": "Special pricing on selected AGM optics for hunting and observation.",
     "disclosureLine": "Authorized AGM affiliate. Purchases are completed on AGM EU.",
     "disclosureFull": "This website is operated by [AFFILIATE LEGAL ENTITY], an authorized affiliate of AGM. We provide product information and comparisons. When you select “View product on AGM EU,” you will leave this website and continue to AGM EU. The purchase, payment, delivery, returns, and applicable seller terms are handled by AGM EU. We may receive an affiliate commission from qualifying purchases. This does not change the price shown by AGM EU.",
-    "savingsHeadline": "Seasonal Offers Save Up to €670",
-    "savingsBody": "The table below is the whole offer in one place: 17 selected handheld thermal devices, the price AGM currently shows, the price it showed before, and the difference. No bundle maths, no conditional discounts, no invented “was” prices.",
-    "monoHeading": "Selected Thermal Monoculars",
-    "monoIntro": "Handheld thermal monoculars from the Taipan V2, ReachIR, Sidewinder, FUZION and ASP lines. Use the filters to narrow the list by verified model data and price. Product specifications, availability, and final purchase terms are confirmed on the relevant AGM EU product page.",
-    "binoHeading": "Thermal & Digital Binoculars",
-    "binoIntro": "Thermal and digital binocular configurations from the ObservIR LRF line, each with a laser rangefinder in the official model designation. Confirm the complete specification on the AGM EU product page before purchase.",
     "finderHeading": "Deal Finder",
     "finderIntro": "Filter by device format, detector resolution and maximum price. Filters read only the official model designation and the published offer price.",
     "compareHeading": "Compare the Models",
@@ -107,6 +99,38 @@
       }
     ],
     "aboutHeading": "About This Affiliate Website",
-    "aboutBody": "This website is an authorized AGM affiliate operated by [AFFILIATE LEGAL ENTITY]. It provides product information and comparisons. Orders and payments are completed on AGM EU, subject to AGM EU's terms. Affiliate links are identified and tagged for measurement."
-  }
+    "aboutBody": "This website is an authorized AGM affiliate operated by [AFFILIATE LEGAL ENTITY]. It provides product information and comparisons. Orders and payments are completed on AGM EU, subject to AGM EU's terms. Affiliate links are identified and tagged for measurement.",
+    "heroKicker": "AGM Global Vision · Autumn / Winter 2026",
+    "heroHeadline": "Ready for<br>the season.",
+    "heroDates": "15 October–31 December 2026, or while supplies last.",
+    "heroAlt": "AGM Global Vision autumn and winter 2026. Ready for the season. Special pricing on selected AGM optics for hunting and observation. 15 October–31 December 2026, or while supplies last.",
+    "intro": "Selected AGM handheld thermal monoculars and thermal & digital binoculars at special prices from 15 October to 31 December 2026. Pick your optic, check the saving on every card, then continue to AGM EU for availability and purchase.",
+    "navCompareTitle": "Compare the Models",
+    "navCompareBody": "All 17 selected models side by side, with detector, lens, rangefinder and the saving on each.",
+    "navCompareKicker": "Side by side",
+    "navCompareCta": "Compare Models"
+  },
+  "sections": [
+    {
+      "id": "agm-special-promotion",
+      "kicker": "Special Promotion",
+      "title": "Seasonal Offers",
+      "body": "Selected thermal and digital optics for hunting and observation at seasonal prices.",
+      "validity": "15 October – 31 December 2026, or while supplies last",
+      "banner": {
+        "src": "/assets/img/campaign/special-promotion.jpg",
+        "alt": "AGM Special Promotion — special pricing on selected AGM thermal and digital optics",
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "id": "agm-stock-clearance",
+      "kicker": "Stock Clearance",
+      "title": "Stock Clearance",
+      "body": "Remaining AGM handheld thermal monoculars at special prices. Once a model sells out, the offer ends.",
+      "validity": "From 15 October 2026, while supplies last",
+      "banner": null
+    }
+  ]
 }

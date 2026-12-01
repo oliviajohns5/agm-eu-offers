@@ -6,12 +6,12 @@
   'use strict';
 
   var root = document.documentElement;
-  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.ag-card'));
   var rows = Array.prototype.slice.call(document.querySelectorAll('#cmp-body tr'));
   var form = document.getElementById('deal-finder');
   var countEl = document.getElementById('result-count');
   var noteEl = document.getElementById('compare-note');
-  var grids = Array.prototype.slice.call(document.querySelectorAll('.grid'));
+  var grids = Array.prototype.slice.call(document.querySelectorAll('.ag-grid'));
 
   if (!form || !cards.length) return;
 
@@ -96,6 +96,9 @@
     if (s.sort === 'price') {
       return function (a, b) { return Number(a.dataset.price) - Number(b.dataset.price); };
     }
+    if (s.sort === 'source') {
+      return function (a, b) { return Number(a.dataset.idx) - Number(b.dataset.idx); };
+    }
     if (s.sort === 'name') {
       return function (a, b) { return a.dataset.name.localeCompare(b.dataset.name); };
     }
@@ -126,7 +129,7 @@
 
     /* keep each grid in the requested order without touching the serverside HTML order */
     grids.forEach(function (grid) {
-      var items = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+      var items = Array.prototype.slice.call(grid.querySelectorAll('.ag-card'));
       items.sort(sort).forEach(function (card) { grid.appendChild(card); });
       var section = grid.closest('section');
       if (section) section.hidden = items.every(function (c) { return c.hidden; });
@@ -170,7 +173,7 @@
       var on = pinned.indexOf(box.value) !== -1;
       box.checked = on;
       box.disabled = full && !on;
-      var card = box.closest('.card');
+      var card = box.closest('.ag-card');
       if (card) card.classList.toggle('is-pinned', on);
     });
   }
@@ -227,7 +230,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest ? e.target.closest('a[data-cta]') : null;
     if (!a) return;
-    var card = a.closest('.card');
+    var card = a.closest('.ag-card');
     track('affiliate_outbound_click', {
       campaign: campaign,
       item_id: a.getAttribute('data-sku') || '',
@@ -247,7 +250,7 @@
   document.addEventListener('error', function (e) {
     var img = e.target;
     if (!img || img.tagName !== 'IMG' || !img.closest) return;
-    var media = img.closest('.card__media');
+    var media = img.closest('.ag-photo');
     if (!media) return;
     media.setAttribute('data-fallback', 'Product image pending AGM approval');
     img.style.display = 'none';
@@ -256,9 +259,9 @@
   /* A stalled image request (blocked hotlink, flaky network) should never look
      broken: after 12s the frame is labelled instead. */
   window.setTimeout(function () {
-    document.querySelectorAll('.card__media img').forEach(function (img) {
+    document.querySelectorAll('.ag-photo img').forEach(function (img) {
       if (img.complete && img.naturalWidth > 0) return;
-      var media = img.closest('.card__media');
+      var media = img.closest('.ag-photo');
       if (!media) return;
       media.setAttribute('data-fallback', 'Product image pending AGM approval');
       img.style.display = 'none';
@@ -298,7 +301,7 @@
         }
       });
     }, { rootMargin: '200px' });
-    var firstGrid = document.querySelector('.offers');
+    var firstGrid = document.querySelector('.ag-section');
     if (firstGrid) io.observe(firstGrid);
   } else {
     trackList();

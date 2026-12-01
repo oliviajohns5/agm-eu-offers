@@ -168,3 +168,68 @@ Do not submit ads until each line below has a named owner and a date.
 
 This page is not "guaranteed to pass" Google Ads review. Policy approval is Google's decision, taken on
 the destination, the ad text, the creative and the account history together.
+
+---
+
+## 4. Design replication: what was taken from the live AGM page, and what could not be
+
+The page now mirrors the live AGM offer page (`agmglobalvision.eu/news/agm-special-offers`, captured
+2026-12-01) rather than a generic affiliate layout. Structural and visual tokens were measured from the
+live page: 1180px container, white panels with a 4px `#d94a1c` cap, `#f8f8f8` accordion groups with a
+10px radius, `auto-fill minmax(245px,1fr)` card grid, `#c24116` prices, `#a93623`-on-`#fff1e9` save
+pills, dark `#1d1d1d → #151515` banner copy panels, Arial throughout.
+
+Four things had to deviate, and each is deliberate:
+
+### 4.1 The page title is the H1, not "READY FOR THE SEASON."
+
+The live page sets `<h1>` to *"AGM Autumn & Winter 2026 Offers: Save Up to €670 on Selected Optics"* and
+uses "READY FOR THE SEASON." as a lower-level heading inside the hero (mobile) and as baked artwork in
+the banner. This build follows the live page, which means §4 of the brief ("H1: READY FOR THE SEASON.")
+is intentionally not followed. There is exactly one `h1`, it is the visible page title, and the headline
+remains an `h2` plus the banner artwork. No text is hidden from visitors or crawlers.
+
+### 4.2 Stock Clearance cannot use AGM's own creative
+
+AGM ships three section banners. Two are usable in principle, one is not:
+
+| AGM creative | Baked claim | Our subset's real maximum | Verdict |
+| --- | --- | --- | --- |
+| `…News-11.jpg` — Special Promotion | Save up to **€670** | **€670** (ObservIR LRF 60-1280) | used |
+| `…News-12.jpg` — Stock Clearance | Save up to **€660** | **€455** (Sidewinder TM35-384) | **not used** |
+| `…News-3.jpg` — Night Vision Special | Save up to €380 | no night-vision SKUs in scope | not used |
+
+Using the €660 artwork above a grid whose deepest cut is €455 would advertise a saving this page cannot
+show — exactly what §14 forbids. The Stock Clearance section therefore renders the same banner *shell*
+in its copy-only variant: the dark gradient panel with the orange rule, stating **Save up to €455**. If
+AGM supplies a €455 creative, drop it in and set `sections[].banner` in `data/site.json`.
+
+### 4.3 The campaign photography shows hunting with rifles
+
+`…News-11.jpg` and `…News-12.jpg` depict hunters using rifles and a scoped setup. That is AGM's own
+approved creative, and §11 allows an "AGM-approved campaign image", but a Google Ads reviewer looking at
+a thermal-monocular landing page will see firearms. Before submitting ads, decide deliberately: keep the
+creative (faithful to the merchant's campaign) or swap in neutral product photography. The hero banner
+(`banner_autumn_winter_sale1.jpg`) is leaves and frost with no weapons and carries no such risk.
+
+### 4.4 The live page resolves two defects in the brief
+
+- The live page labels its groups **"(5 models)"** and **"(3 models)"** and a **"(10 models)"** group.
+  That confirms §8's "Thermal & Digital Binoculars (4 models)" heading was wrong and that the true record
+  count in the brief is **18, not 19** (§5).
+- The live page's card for **AGM ReachIR LRF 25-384** uses `products/8272/images/middle/01.jpg`; the
+  brief's table specifies `04.jpg`. Both load. The build uses the brief's `04.jpg`; confirm which file
+  AGM wants.
+
+### 4.5 What was added on top of the original layout
+
+The original is a shop-window page: banner, three offer cards, product cards. It has no filter, no
+comparison table, no disclosure and no FAQ — and without those it fails the affiliate and
+insufficient-original-content requirements in the brief. The additions keep the same visual language:
+
+- **Deal Finder** — a panel with the same orange cap, native selects and a range input.
+- **Comparison table** — same hairlines, dark header row, orange savings column.
+- **Affiliate disclosure** — rendered as the page's own `.ag-note` component (peach panel, orange rule).
+- **FAQ** — the accordion group component, closed by default.
+- **Offer-navigation card 3** — "Compare the Models", giving the three-card row the same rhythm as the
+  original's three offer cards.

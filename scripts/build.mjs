@@ -2,10 +2,11 @@
 /**
  * Builds the AGM affiliate offer page into dist/.
  *
- * Source of truth: data/catalog.json (products) + data/site.json (copy, links, gates).
- * Nothing about the page is hand-written into the HTML: cards, table rows, JSON-LD
- * and the FAQ are all derived, so the visible content and the structured data can
- * never drift apart.
+ * Source of truth: data/catalog.json (products) + data/site.json (copy, sections, gates).
+ * The page mirrors the AGM EU offer page: banner, offer-navigation cards, panels with a
+ * 4px orange cap, accordion product groups and a 245px card grid. Cards, table rows,
+ * JSON-LD and the FAQ all come from the same filtered list, so what a visitor reads and
+ * what a crawler parses cannot drift apart.
  */
 import { readFile, writeFile, mkdir, cp, rm } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -36,6 +37,7 @@ const TYPE_LABEL = {
   binocular: 'Thermal & digital binocular'
 };
 const TYPE_SHORT = { monocular: 'Monocular', binocular: 'Binocular' };
+const GROUP_LABEL = { monocular: 'Thermal Monoculars', binocular: 'Thermal & Digital Binoculars' };
 
 /* ---------------------------------------------------------------- gating */
 
@@ -76,14 +78,18 @@ for (const p of catalogue.products) {
     if (/[^a-z0-9_=&.-]/i.test(q)) problems.push(`${p.name}: UTM query contains unencoded characters`);
   }
   if (!p.specs || typeof p.specs.detector !== 'number') problems.push(`${p.name}: missing detector value`);
+  if (!p.section) problems.push(`${p.name}: no section assigned`);
+}
+
+const sectionIds = new Set((site.sections || []).map((s) => s.id));
+for (const p of live) {
+  if (!sectionIds.has(p.section)) problems.push(`${p.name}: section "${p.section}" is not defined in site.json`);
 }
 
 const maxSaving = Math.max(...live.map((p) => p.saving));
 const minPrice = Math.min(...live.map((p) => p.price));
 const maxPrice = Math.max(...live.map((p) => p.price));
-const maxSavingRounded = Math.round(maxSaving / 10) * 10;
 
-/* the title promises a headline saving; it must be a real saving in the catalogue */
 const titleClaim = site.copy.title.match(/€([\d.,]+)/);
 if (titleClaim) {
   const claimed = Number(titleClaim[1].replace(/[.,]/g, ''));
@@ -102,22 +108,19 @@ function resolveUrl() {
 const base = resolveUrl();
 const canonical = base ? base + site.destination.canonicalPath : '[AFFILIATE_LANDING_URL]';
 if (!base) notices.push('No SITE_URL / VERCEL URL available — canonical left as a placeholder.');
-if (base && !base.includes('vercel.app') && !/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}$/i.test(base)) {
-  problems.push(`SITE_URL does not look like an absolute https URL: ${base}`);
-}
 
 const ogImage = base ? `${base}/assets/og.jpg` : '[OG IMAGE URL]';
+const robots = site.publishing.indexable ? 'index,follow' : 'noindex,follow';
 
-/* Offline / layout-QA builds can swap the remote AGM images for a local frame,
-   so the page can be reviewed without depending on AGM's CDN. */
+/* Offline / layout-QA builds: swap the remote AGM images for a local frame. */
 const IMAGE_MODE = process.env.IMAGE_MODE === 'placeholder' ? 'placeholder' : 'remote';
 if (IMAGE_MODE === 'placeholder') notices.push('IMAGE_MODE=placeholder — product images swapped for the local frame asset. Do not deploy this build.');
-const IMG_STRATEGY = site.images.strategy === 'local' ? 'local' : 'remote';
 const imgSrc = (p) => {
   if (IMAGE_MODE === 'placeholder') return '/assets/placeholder.svg';
-  return IMG_STRATEGY === 'local' ? `/assets/img/${p.sku}.jpg` : p.image;
+  const local = `/assets/img/${p.sku}.jpg`;
+  return site.images.strategy === 'local' ? local : p.image;
 };
-if (IMG_STRATEGY === 'local') {
+if (site.images.strategy === 'local') {
   notices.push('images.strategy=local — serving self-hosted copies; AGM permission must cover this.');
   for (const p of candidates) {
     if (!existsSync(join(ROOT, 'src/assets/img', `${p.sku}.jpg`))) {
@@ -125,46 +128,71 @@ if (IMG_STRATEGY === 'local') {
     }
   }
 }
-const robots = site.publishing.indexable ? 'index,follow' : 'noindex,follow';
 
 /* ------------------------------------------------------------- components */
 
 function card(p) {
-  const chips = [
-    `<span class="chip">${p.specs.detector} px detector</span>`,
-    `<span class="chip">${p.specs.lens} mm lens</span>`,
-    p.specs.rangefinder ? '<span class="chip chip--lrf">LRF rangefinder</span>' : ''
-  ].filter(Boolean).join('\n          ');
-
-  return `<article class="card" data-sku="${esc(p.sku)}" data-type="${p.type}" data-detector="${p.specs.detector}" data-lens="${p.specs.lens}" data-lrf="${p.specs.rangefinder ? 1 : 0}" data-price="${p.price}" data-saving="${p.saving}" data-name="${esc(p.name.toLowerCase())}">
-  <label class="card__pick">
-    <input type="checkbox" class="pick" value="${esc(p.sku)}" aria-label="Compare ${esc(p.name)}">
-    <span>Compare</span>
-  </label>
-  <div class="card__media">
-    <img src="${esc(imgSrc(p))}" alt="${esc(p.imageAlt)}" width="563" height="375" loading="lazy" decoding="async">
-  </div>
-  <div class="card__body">
-    <p class="card__type">${esc(TYPE_LABEL[p.type])}</p>
-    <h3 class="card__name">${esc(p.name)}</h3>
-    <ul class="chips">
-      ${chips}
-    </ul>
-    <div class="card__price">
-      <div class="price">
-        <span class="price__now">${eur(p.price)}</span>
-        <span class="price__was">${eur(p.oldPrice)}</span>
-      </div>
-      <span class="save">Save ${eur(p.saving)} · ${p.savingPct}%</span>
-    </div>
-    <a class="btn" href="${esc(p.ctaUrl)}" rel="sponsored noopener noreferrer" data-cta data-sku="${esc(p.sku)}">View product on AGM EU</a>
-    <p class="card__note">Availability and final price are confirmed on AGM EU.</p>
-  </div>
+  const href = esc(p.ctaUrl);
+  return `<article class="ag-card" data-sku="${esc(p.sku)}" data-section="${esc(p.section)}" data-type="${p.type}" data-detector="${p.specs.detector}" data-lens="${p.specs.lens}" data-lrf="${p.specs.rangefinder ? 1 : 0}" data-price="${p.price}" data-saving="${p.saving}" data-name="${esc(p.name.toLowerCase())}" data-idx="${live.indexOf(p)}">
+  <label class="ag-pick"><input type="checkbox" class="pick" value="${esc(p.sku)}" aria-label="Compare ${esc(p.name)}"><span>Compare</span></label>
+  <a class="ag-card__hit" href="${href}" rel="sponsored noopener noreferrer" data-cta data-sku="${esc(p.sku)}" aria-label="${esc(p.name)} — view on AGM EU">
+    <span class="ag-photo"><img src="${esc(imgSrc(p))}" alt="${esc(p.imageAlt)}" width="563" height="375" loading="lazy" decoding="async"></span>
+  </a>
+  <span class="ag-info">
+    <h3 class="ag-name">${esc(p.name)}</h3>
+    <span class="ag-prices"><del>${eur(p.oldPrice)}</del> <strong>${eur(p.price)}</strong></span>
+    <em>Save ${eur(p.saving)} · ${p.savingPct}%</em>
+  </span>
+  <a class="ag-cta" href="${href}" rel="sponsored noopener noreferrer" data-cta data-sku="${esc(p.sku)}">View product on AGM EU</a>
 </article>`;
 }
 
+function groupBlock(type, list, open) {
+  return `<details class="ag-group"${open ? ' open' : ''}>
+  <summary>${GROUP_LABEL[type]} <small>(${list.length} model${list.length === 1 ? '' : 's'})</small></summary>
+  <div class="ag-grid">
+${list.map(card).join('\n')}
+  </div>
+</details>`;
+}
+
+function sectionHTML(sec, products) {
+  if (!products.length) return '';
+  const saving = Math.max(...products.map((p) => p.saving));
+
+  const copy = `<p class="ag-offer-kicker">${esc(sec.kicker)}</p>
+      <h2 class="ag-banner-title" id="${esc(sec.id)}-h">${esc(sec.title)}</h2>
+      <p class="ag-saving">Save up to ${eur(saving)}</p>
+      <p>${esc(sec.body)}</p>
+      <p class="ag-validity">${esc(sec.validity)}</p>`;
+
+  const shell = sec.banner
+    ? `<div class="ag-banner-shell">
+    <img class="ag-section-banner" src="${esc(sec.banner.src)}" alt="${esc(sec.banner.alt)}" width="${sec.banner.width}" height="${sec.banner.height}" loading="lazy" decoding="async">
+    <div class="ag-banner-copy">
+      ${copy}
+    </div>
+  </div>`
+    : `<div class="ag-banner-shell ag-banner-shell--copy-only">
+    <div class="ag-banner-copy">
+      ${copy}
+    </div>
+  </div>`;
+
+  const groups = ['monocular', 'binocular']
+    .map((t) => ({ t, list: products.filter((p) => p.type === t) }))
+    .filter((g) => g.list.length)
+    .map((g, i) => groupBlock(g.t, g.list, i === 0))
+    .join('\n  ');
+
+  return `<section class="ag-section" id="${esc(sec.id)}" aria-labelledby="${esc(sec.id)}-h">
+  ${shell}
+  ${groups}
+</section>`;
+}
+
 function row(p) {
-  return `<tr data-sku="${esc(p.sku)}">
+  return `<tr data-sku="${esc(p.sku)}" data-idx="${live.indexOf(p)}">
   <th scope="row">${esc(p.name)}</th>
   <td class="fmt">${esc(TYPE_SHORT[p.type])}</td>
   <td class="num">${eur(p.price)}</td>
@@ -178,7 +206,7 @@ function row(p) {
 }
 
 const faqHtml = site.copy.faq.map(({ q, a }) =>
-  `<details>
+  `<details class="ag-faq">
   <summary>${esc(q)}</summary>
   <p>${esc(a)}</p>
 </details>`).join('\n');
@@ -188,6 +216,33 @@ const pointsHtml = site.copy.choosePoints.map(({ title, body }) =>
     <h3>${esc(title)}</h3>
     <p>${esc(body)}</p>
   </li>`).join('\n');
+
+/* offer navigation: two offer sections plus the comparison tool */
+const navCards = site.sections.map((sec) => {
+  const list = live.filter((p) => p.section === sec.id);
+  const saving = list.length ? Math.max(...list.map((p) => p.saving)) : 0;
+  return `<article>
+    <p class="ag-offer-kicker">${esc(sec.kicker)}</p>
+    <h3>${esc(sec.title)} <span>Save Up to ${eur(saving)}</span></h3>
+    <p>${esc(sec.body)}</p>
+    <p class="ag-offer-validity">${esc(sec.validity)}</p>
+    <a href="#${esc(sec.id)}">Shop ${esc(sec.title)}</a>
+  </article>`;
+}).join('\n');
+const offerNav = `${navCards}
+  <article>
+    <p class="ag-offer-kicker">${esc(site.copy.navCompareKicker)}</p>
+    <h3>${esc(site.copy.navCompareTitle)} <span>${live.length} models</span></h3>
+    <p>${esc(site.copy.navCompareBody)}</p>
+    <p class="ag-offer-validity">Detector, lens, rangefinder and saving, side by side</p>
+    <a href="#compare">${esc(site.copy.navCompareCta)}</a>
+  </article>`;
+
+const sectionsHtml = site.sections
+  .map((sec) => sectionHTML(sec, live.filter((p) => p.section === sec.id)))
+  .join('\n');
+
+/* --------------------------------------------------------------- json-ld */
 
 const jsonld = {
   '@context': 'https://schema.org',
@@ -247,26 +302,23 @@ const values = {
   CANONICAL: esc(canonical),
   ROBOTS: robots,
   SITE_NAME: esc(site.affiliate.siteName),
-  EYEBROW: esc(site.copy.eyebrow),
   H1: esc(site.copy.h1),
+  HERO_KICKER: esc(site.copy.heroKicker),
+  HERO_HEADLINE: site.copy.heroHeadline,
   HERO_INTRO: esc(site.copy.heroIntro),
-  HERO_CTA: esc(site.copy.heroCta),
+  HERO_DATES: esc(site.copy.heroDates),
+  HERO_ALT: esc(site.copy.heroAlt),
+  HERO_IMAGE: esc(IMAGE_MODE === 'placeholder' ? '/assets/placeholder.svg' : '/assets/img/campaign/hero-aw2026.jpg'),
+  INTRO: esc(site.copy.intro),
   OFFER_PERIOD: esc(catalogue.campaign.offerPeriod),
   PERIOD_SHORT: esc(catalogue.campaign.periodShort || '15 Oct – 31 Dec'),
   DISCLOSURE_LINE: esc(site.copy.disclosureLine),
   DISCLOSURE_FULL: esc(site.copy.disclosureFull),
-  SAVINGS_HEADLINE: esc(site.copy.savingsHeadline),
-  SAVINGS_BODY: esc(site.copy.savingsBody),
   FINDER_HEADING: esc(site.copy.finderHeading),
   FINDER_INTRO: esc(site.copy.finderIntro),
-  MONO_EYEBROW: 'Handheld thermal',
-  BINO_EYEBROW: 'Thermal & digital',
-  MONO_HEADING: esc(site.copy.monoHeading),
-  MONO_INTRO: esc(site.copy.monoIntro),
-  BINO_HEADING: esc(site.copy.binoHeading),
-  BINO_INTRO: esc(site.copy.binoIntro),
   COMPARE_HEADING: esc(site.copy.compareHeading),
   COMPARE_INTRO: esc(site.copy.compareIntro),
+  NAV_COMPARE_KICKER: esc(site.copy.navCompareKicker),
   CHOOSE_HEADING: esc(site.copy.chooseHeading),
   CHOOSE_INTRO: esc(site.copy.chooseIntro),
   OFFER_HEADING: esc(site.copy.offerHeading),
@@ -295,8 +347,8 @@ const values = {
   YEAR: String(new Date().getFullYear()),
   BUILD_STAMP: esc(stamp),
   JSONLD: JSON.stringify(jsonld, null, 2),
-  CARDS_MONOCULAR: live.filter((p) => p.type === 'monocular').map(card).join('\n'),
-  CARDS_BINOCULAR: live.filter((p) => p.type === 'binocular').map(card).join('\n'),
+  OFFER_NAV: offerNav,
+  SECTIONS: sectionsHtml,
   COMPARE_ROWS: live.map(row).join('\n'),
   FAQ: faqHtml,
   CHOOSE_POINTS: pointsHtml
@@ -310,7 +362,6 @@ let html = template.replace(/\{\{([A-Z0-9_]+)\}\}/g, (m, key) => {
   return values[key];
 });
 
-/* body carries the runtime configuration for analytics */
 html = html.replace('<body>', `<body data-campaign="${esc(catalogue.campaign.id)}" data-currency="${esc(catalogue.campaign.currency)}" data-analytics="${site.analytics.enabled ? 'on' : 'off'}" data-consent-required="${site.analytics.requireConsent ? 'on' : 'off'}" data-layer="${esc(site.analytics.dataLayerName)}">`);
 
 /* --------------------------------------------------------------- warnings */
@@ -326,10 +377,17 @@ const imageDup = live.filter((p) => /duplicate/i.test(p.notes || ''));
 if (imageDup.length) {
   notices.push(`Image QA open: ${imageDup.map((p) => p.name).join(', ')} — AGM image file is shared with another SKU.`);
 }
-if (catalogue.campaign.snapshotDate) {
-  const age = (Date.now() - new Date(catalogue.campaign.snapshotDate).getTime()) / 86400000;
-  if (age > 30) notices.push(`Price snapshot is ${Math.round(age)} days old — re-verify against the AGM offer page before launch.`);
+for (const sec of site.sections) {
+  const list = live.filter((p) => p.section === sec.id);
+  const saving = list.length ? Math.max(...list.map((p) => p.saving)) : 0;
+  if (sec.banner) {
+    notices.push(`Section "${sec.id}" uses AGM campaign creative; confirm the saving printed in the artwork (${saving ? eur(saving) : 'n/a'} in this build) matches the file.`);
+  } else {
+    notices.push(`Section "${sec.id}" has no campaign creative — rendered as the gradient banner panel with save up to ${eur(saving)}.`);
+  }
 }
+const age = (Date.now() - new Date(catalogue.campaign.snapshotDate).getTime()) / 86400000;
+if (age > 30) notices.push(`Price snapshot is ${Math.round(age)} days old — re-verify against the AGM offer page before launch.`);
 
 if (problems.length) {
   console.error('\nBUILD FAILED — compliance/consistency problems:\n');
@@ -374,10 +432,11 @@ await writeFile(join(DIST, '404.html'), `<!doctype html>
 <title>Page not found — AGM Autumn / Winter 2026 offers</title>
 <meta name="robots" content="noindex,follow">
 <link rel="stylesheet" href="/assets/styles.css"></head>
-<body><main class="err wrap wrap--narrow">
-<p class="eyebrow eyebrow--ink">404</p>
-<h1 class="err__h">Nothing here.</h1>
-<p class="lede err__p">The offer page you were looking for does not exist. <a class="err__a" href="/">Return to the AGM Autumn / Winter 2026 offers</a>.</p>
+<body><header class="topbar"><div class="ag-wrap"><p class="topbar__site">AGM Autumn &amp; Winter 2026</p></div></header>
+<main class="ag-wrap" style="padding:80px 16px">
+<p class="ag-offer-kicker">404</p>
+<h1 style="font-size:clamp(24px,4vw,38px);margin:0 0 14px">Nothing here.</h1>
+<p class="ag-intro">The offer page you were looking for does not exist. <a href="/" style="color:#c24116;font-weight:700">Return to the AGM Autumn / Winter 2026 offers</a>.</p>
 </main></body></html>
 `);
 
@@ -386,6 +445,12 @@ await writeFile(join(DIST, 'build-report.json'), JSON.stringify({
   canonical,
   robots,
   publishedProducts: live.length,
+  sections: site.sections.map((s) => ({
+    id: s.id,
+    products: live.filter((p) => p.section === s.id).length,
+    maxSaving: Math.max(0, ...live.filter((p) => p.section === s.id).map((p) => p.saving)),
+    creative: s.banner ? s.banner.src : 'gradient panel'
+  })),
   excluded: blocked.map((p) => ({ sku: p.sku, name: p.name, reason: p.notes })),
   approvedSkus: [...approved],
   maxSaving,

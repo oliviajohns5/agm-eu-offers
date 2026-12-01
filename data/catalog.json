@@ -40,7 +40,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-special-promotion"
     },
     {
       "sku": "agm-taipan-v2-19-384",
@@ -71,7 +72,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-special-promotion"
     },
     {
       "sku": "agm-taipan-v2-25-384",
@@ -102,7 +104,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-special-promotion"
     },
     {
       "sku": "agm-reachir-lrf-25-384",
@@ -133,7 +136,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-special-promotion"
     },
     {
       "sku": "agm-reachir-lrf-35-640",
@@ -164,7 +168,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-special-promotion"
     },
     {
       "sku": "agm-observir-lrf-35-384",
@@ -195,7 +200,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-special-promotion"
     },
     {
       "sku": "agm-observir-lrf-35-640",
@@ -226,7 +232,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-special-promotion"
     },
     {
       "sku": "agm-observir-lrf-60-1280",
@@ -257,7 +264,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-special-promotion"
     },
     {
       "sku": "agm-taipan-tm19-384",
@@ -288,7 +296,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-stock-clearance"
     },
     {
       "sku": "agm-sidewinder-tm25-384",
@@ -319,7 +328,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-stock-clearance"
     },
     {
       "sku": "agm-sidewinder-tm35-384",
@@ -350,7 +360,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-stock-clearance"
     },
     {
       "sku": "agm-asp-tm35-640",
@@ -381,7 +392,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-stock-clearance"
     },
     {
       "sku": "agm-fuzion-tm25-384",
@@ -412,7 +424,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-stock-clearance"
     },
     {
       "sku": "agm-fuzion-tm35-384",
@@ -443,7 +456,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-stock-clearance"
     },
     {
       "sku": "agm-fuzion-tm35-640",
@@ -474,7 +488,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": "image duplicates AGM FUZION TM25-384 (identical file) - AGM to confirm"
+      "notes": "image duplicates AGM FUZION TM25-384 (identical file) - AGM to confirm",
+      "section": "agm-stock-clearance"
     },
     {
       "sku": "agm-fuzion-lrf-tm25-384",
@@ -505,7 +520,8 @@
         "source": "model-designation"
       },
       "publishStatus": "blocked",
-      "notes": "BLOCKED: linked AGM page title/SKU mapping did not verify - do not publish until AGM confirms model, MPN, URL, price and image"
+      "notes": "BLOCKED: linked AGM page title/SKU mapping did not verify - do not publish until AGM confirms model, MPN, URL, price and image",
+      "section": "agm-stock-clearance"
     },
     {
       "sku": "agm-fuzion-lrf-tm35-384",
@@ -536,7 +552,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": "verify exact URL/image mapping with AGM before launch"
+      "notes": "verify exact URL/image mapping with AGM before launch",
+      "section": "agm-stock-clearance"
     },
     {
       "sku": "agm-fuzion-lrf-tm50-640",
@@ -567,7 +584,8 @@
         "source": "model-designation"
       },
       "publishStatus": "pending",
-      "notes": ""
+      "notes": "",
+      "section": "agm-stock-clearance"
     }
   ]
 }
