@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 563 375" role="img" aria-label="Product image placeholder">
+  <g fill="none" stroke="#C6BCA9" stroke-width="1.4">
+    <path d="M40 40h483v295H40z"/>
+    <path d="M120 250 l70-80 60 60 50-45 90 105" opacity=".55"/>
+    <circle cx="430" cy="120" r="26" opacity=".55"/>
+  </g>
+  <text x="281" y="322" fill="#6B6259" font-family="monospace" font-size="14" letter-spacing="3" text-anchor="middle">AGM PRODUCT IMAGE</text>
+</svg>

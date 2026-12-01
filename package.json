@@ -1,0 +1,16 @@
+{
+  "name": "agm-eu-offers",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AGM Autumn / Winter 2026 affiliate offer landing page (handheld thermal optics)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "verify": "npm run build && npm run check",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

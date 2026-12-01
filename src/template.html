@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en" data-consent="unset">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{META_DESCRIPTION}}">
+<meta name="robots" content="{{ROBOTS}}">
+<link rel="canonical" href="{{CANONICAL}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{SITE_NAME}}">
+<meta property="og:title" content="{{OG_TITLE}}">
+<meta property="og:description" content="{{OG_DESCRIPTION}}">
+<meta property="og:url" content="{{CANONICAL}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta property="og:image:alt" content="{{OG_IMAGE_ALT}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14110F">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plexmono-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/styles.css">
+<script type="application/ld+json">
+{{JSONLD}}
+</script>
+</head>
+<body>
+<a class="skip" href="#offers">Skip to the offers</a>
+
+<header class="strip">
+  <div class="strip__in">
+    <p class="strip__site">{{SITE_NAME}}</p>
+    <p class="strip__badge">Authorized AGM affiliate</p>
+    <p class="strip__dates">{{OFFER_PERIOD}}</p>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="hero__in">
+      <p class="eyebrow">{{EYEBROW}}</p>
+      <h1 id="h1">{{H1}}</h1>
+      <p class="hero__intro">{{HERO_INTRO}}</p>
+      <p class="hero__period"><span class="dot" aria-hidden="true"></span>{{OFFER_PERIOD}}</p>
+      <div class="hero__acts">
+        <a class="btn btn--light" href="#offers">{{HERO_CTA}}</a>
+        <a class="btn btn--ghost" href="#compare">Compare models</a>
+      </div>
+      <p class="hero__disclosure">{{DISCLOSURE_LINE}}</p>
+    </div>
+  </section>
+
+  <aside class="disclosure" aria-label="Affiliate disclosure">
+    <div class="disclosure__in">
+      <p class="disclosure__label">Affiliate disclosure</p>
+      <p class="disclosure__text">{{DISCLOSURE_FULL}}</p>
+    </div>
+  </aside>
+
+  <section class="band" aria-labelledby="savings-h">
+    <div class="wrap">
+      <h2 id="savings-h">{{SAVINGS_HEADLINE}}</h2>
+      <div class="stats">
+        <div class="stat"><span class="stat__n">{{COUNT}}</span><span class="stat__l">models in this selection</span></div>
+        <div class="stat"><span class="stat__n">€{{MAX_SAVING}}</span><span class="stat__l">largest saving in the offer</span></div>
+        <div class="stat"><span class="stat__n">{{PERIOD_SHORT}}</span><span class="stat__l">offer period, while stocks last</span></div>
+      </div>
+      <p class="lede">{{SAVINGS_BODY}}</p>
+    </div>
+  </section>
+
+  <section class="finder" aria-labelledby="finder-h" id="finder">
+    <div class="wrap">
+      <div class="finder__head">
+        <h2 id="finder-h">{{FINDER_HEADING}}</h2>
+        <p class="finder__intro">{{FINDER_INTRO}}</p>
+      </div>
+      <form class="finder__form" id="deal-finder" autocomplete="off">
+        <div class="field">
+          <label for="f-type">Device format</label>
+          <select id="f-type" name="type">
+            <option value="all">All formats</option>
+            <option value="monocular">Handheld thermal monocular</option>
+            <option value="binocular">Thermal &amp; digital binocular</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-det">Detector resolution</label>
+          <select id="f-det" name="detector">
+            <option value="all">Any resolution</option>
+            <option value="256">256 px</option>
+            <option value="384">384 px</option>
+            <option value="640">640 px</option>
+            <option value="1280">1280 px</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-lrf">Laser rangefinder</label>
+          <select id="f-lrf" name="lrf">
+            <option value="all">Any</option>
+            <option value="1">With LRF</option>
+            <option value="0">Without LRF</option>
+          </select>
+        </div>
+        <div class="field field--range">
+          <label for="f-max">Maximum price <output id="f-max-out" for="f-max">€{{MAX_PRICE}}</output></label>
+          <input type="range" id="f-max" name="max" min="{{MIN_PRICE}}" max="{{MAX_PRICE}}" step="5" value="{{MAX_PRICE}}">
+          <div class="range__scale"><span>€{{MIN_PRICE}}</span><span>€{{MAX_PRICE}}</span></div>
+        </div>
+        <div class="field">
+          <label for="f-sort">Sort by</label>
+          <select id="f-sort" name="sort">
+            <option value="saving">Largest saving</option>
+            <option value="price">Lowest current price</option>
+            <option value="name">Model name</option>
+          </select>
+        </div>
+        <div class="field field--reset">
+          <button type="reset" class="btn btn--quiet" id="f-reset">Reset filters</button>
+        </div>
+      </form>
+      <div class="finder__foot">
+        <p class="finder__count" id="result-count" role="status" aria-live="polite">{{COUNT}} models shown</p>
+        <p class="finder__hint">Detector resolution, lens length and rangefinder are read from the official AGM model designation. Magnification and field of view are published per SKU on AGM EU.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="offers" id="offers" aria-labelledby="mono-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow eyebrow--ink">{{MONO_EYEBROW}}</p>
+        <h2 id="mono-h">{{MONO_HEADING}}</h2>
+        <p class="lede">{{MONO_INTRO}}</p>
+      </header>
+      <div class="grid" id="grid-monocular">
+{{CARDS_MONOCULAR}}
+      </div>
+    </div>
+  </section>
+
+  <section class="offers offers--alt" aria-labelledby="bino-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow eyebrow--ink">{{BINO_EYEBROW}}</p>
+        <h2 id="bino-h">{{BINO_HEADING}}</h2>
+        <p class="lede">{{BINO_INTRO}}</p>
+      </header>
+      <div class="grid" id="grid-binocular">
+{{CARDS_BINOCULAR}}
+      </div>
+    </div>
+  </section>
+
+  <section class="compare" id="compare" aria-labelledby="compare-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow eyebrow--ink">Side by side</p>
+        <h2 id="compare-h">{{COMPARE_HEADING}}</h2>
+        <p class="lede">{{COMPARE_INTRO}}</p>
+      </header>
+      <p class="compare__note" id="compare-note">Tick up to three models to compare them, or leave the boxes clear to compare everything currently shown.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-labelledby="compare-h">
+        <table class="cmp">
+          <thead>
+            <tr>
+              <th scope="col">Model</th>
+              <th scope="col">Format</th>
+              <th scope="col" class="num">Current price</th>
+              <th scope="col" class="num">Previous price</th>
+              <th scope="col" class="num">Saving</th>
+              <th scope="col" class="num">Detector</th>
+              <th scope="col" class="num">Lens</th>
+              <th scope="col">LRF</th>
+              <th scope="col">Specifications</th>
+            </tr>
+          </thead>
+          <tbody id="cmp-body">
+{{COMPARE_ROWS}}
+          </tbody>
+        </table>
+      </div>
+      <p class="fineprint">Magnification, field of view and display specifications are not reproduced here because they must be read from each exact SKU page. “See AGM product page” links open the official specification on AGM EU.</p>
+    </div>
+  </section>
+
+  <section class="choose" aria-labelledby="choose-h">
+    <div class="wrap wrap--narrow">
+      <header class="sec-head">
+        <p class="eyebrow eyebrow--ink">Selection guide</p>
+        <h2 id="choose-h">{{CHOOSE_HEADING}}</h2>
+        <p class="lede">{{CHOOSE_INTRO}}</p>
+      </header>
+      <ol class="points">
+{{CHOOSE_POINTS}}
+      </ol>
+    </div>
+  </section>
+
+  <section class="details" aria-labelledby="offer-h">
+    <div class="wrap wrap--narrow">
+      <header class="sec-head">
+        <p class="eyebrow eyebrow--ink">Terms</p>
+        <h2 id="offer-h">{{OFFER_HEADING}}</h2>
+      </header>
+      <p class="lede">{{OFFER_BODY}}</p>
+      <p class="lede">{{SHIPPING_STATEMENT}}</p>
+      <dl class="facts">
+        <div><dt>Offer period</dt><dd>{{OFFER_PERIOD}}</dd></div>
+        <div><dt>Currency</dt><dd>EUR, VAT included</dd></div>
+        <div><dt>Seller of record</dt><dd>AGM EU — orders, payment, delivery, returns and warranty are handled by AGM EU</dd></div>
+        <div><dt>Price source</dt><dd>AGM offer page, snapshot {{SNAPSHOT_DATE}}</dd></div>
+        <div><dt>Models listed</dt><dd>{{COUNT}} — handheld thermal only; weapon-mounted devices are out of scope</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-h">
+    <div class="wrap wrap--narrow">
+      <header class="sec-head">
+        <p class="eyebrow eyebrow--ink">Questions</p>
+        <h2 id="faq-h">{{FAQ_HEADING}}</h2>
+      </header>
+{{FAQ}}
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow eyebrow--ink">Who runs this page</p>
+        <h2 id="about-h">{{ABOUT_HEADING}}</h2>
+      </header>
+      <div class="about__grid">
+        <div>
+          <p class="lede">{{ABOUT_BODY}}</p>
+          <p class="lede">Product names, prices and images originate from AGM Global Vision EU and are reproduced with AGM's permission. Nothing on this page is a product performance claim; every technical figure belongs to the linked AGM EU product page.</p>
+        </div>
+        <dl class="facts facts--stack">
+          <div><dt>Operator</dt><dd>{{LEGAL_ENTITY}}</dd></div>
+          <div><dt>Contact</dt><dd><a href="{{CONTACT_URL}}">{{CONTACT_EMAIL}}</a></dd></div>
+          <div><dt>Relationship</dt><dd>Authorized AGM affiliate{{COMMISSION_NOTE}}</dd></div>
+          <div><dt>Purchases</dt><dd>Completed on <a href="{{SOURCE_URL}}" rel="noopener">AGM EU</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__links">
+      <a href="{{PRIVACY_URL}}">Privacy Policy</a>
+      <a href="{{COOKIE_URL}}">Cookie Policy</a>
+      <a href="{{DISCLOSURE_URL}}">Affiliate Disclosure</a>
+      <a href="{{CONTACT_URL}}">Contact</a>
+      <a href="{{SOURCE_URL}}" rel="noopener">AGM EU source page</a>
+    </div>
+    <p class="foot__legal">© {{YEAR}} {{LEGAL_ENTITY}}. Independent affiliate website; not the AGM EU store. Prices shown are the prices published by AGM EU at the time of the snapshot and may change. Affiliate links are tagged with campaign parameters for measurement.</p>
+    <p class="foot__stamp">Build {{BUILD_STAMP}} · {{COUNT}} models · offer snapshot {{SNAPSHOT_DATE}}</p>
+  </div>
+</footer>
+
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

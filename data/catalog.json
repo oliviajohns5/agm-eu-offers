@@ -1,0 +1,573 @@
+{
+  "campaign": {
+    "id": "agm_autumn_winter_2026",
+    "name": "Autumn / Winter 2026",
+    "offerPeriod": "15 October–31 December 2026, or while supplies last.",
+    "currency": "EUR",
+    "vatNote": "Prices include 20% VAT according to the AGM offer page.",
+    "sourceUrl": "https://www.agmglobalvision.eu/news/agm-special-offers",
+    "snapshotDate": "2026-12-01",
+    "snapshotNote": "Prices taken from the specification snapshot dated 1 December 2026. AGM pages sit behind a Cloudflare challenge, so the figures could not be re-verified programmatically on build; re-check before launch.",
+    "periodShort": "15 Oct – 31 Dec"
+  },
+  "products": [
+    {
+      "sku": "agm-taipan-v2-10-256",
+      "name": "AGM Taipan V2 10-256",
+      "series": "source-group-A",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 435,
+      "oldPrice": 500,
+      "saving": 65,
+      "savingPct": 13,
+      "url": "https://www.agmglobalvision.eu/thermal-imaging/thermal-monoculars/agm-taipan-v2-10-256-thermal-imaging-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/thermal-imaging/thermal-monoculars/agm-taipan-v2-10-256-thermal-imaging-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-taipan-v2-10-256",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-taipan-v2-10-256"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8351/images/middle/01.jpg",
+      "imageAlt": "AGM Taipan V2 10-256 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 256,
+        "lens": 10,
+        "rangefinder": false,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-taipan-v2-19-384",
+      "name": "AGM Taipan V2 19-384",
+      "series": "source-group-A",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 1020,
+      "oldPrice": 1160,
+      "saving": 140,
+      "savingPct": 12,
+      "url": "https://www.agmglobalvision.eu/thermal-imaging/thermal-monoculars/agm-taipan-v2-19-384-thermal-imaging-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/thermal-imaging/thermal-monoculars/agm-taipan-v2-19-384-thermal-imaging-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-taipan-v2-19-384",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-taipan-v2-19-384"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8345/images/middle/01.jpg",
+      "imageAlt": "AGM Taipan V2 19-384 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 384,
+        "lens": 19,
+        "rangefinder": false,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-taipan-v2-25-384",
+      "name": "AGM Taipan V2 25-384",
+      "series": "source-group-A",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 1195,
+      "oldPrice": 1360,
+      "saving": 165,
+      "savingPct": 12,
+      "url": "https://www.agmglobalvision.eu/thermal-imaging/thermal-monoculars/agm-taipan-v2-25-384-thermal-imaging-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/thermal-imaging/thermal-monoculars/agm-taipan-v2-25-384-thermal-imaging-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-taipan-v2-25-384",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-taipan-v2-25-384"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8346/images/middle/01.jpg",
+      "imageAlt": "AGM Taipan V2 25-384 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 384,
+        "lens": 25,
+        "rangefinder": false,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-reachir-lrf-25-384",
+      "name": "AGM ReachIR LRF 25-384",
+      "series": "source-group-A",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 1325,
+      "oldPrice": 1615,
+      "saving": 290,
+      "savingPct": 18,
+      "url": "https://www.agmglobalvision.eu/thermal-imaging/thermal-monoculars/agm-reachir-lrf-25-384-thermal-imaging-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/thermal-imaging/thermal-monoculars/agm-reachir-lrf-25-384-thermal-imaging-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-reachir-lrf-25-384",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-reachir-lrf-25-384"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8272/images/middle/04.jpg",
+      "imageAlt": "AGM ReachIR LRF 25-384 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 384,
+        "lens": 25,
+        "rangefinder": true,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-reachir-lrf-35-640",
+      "name": "AGM ReachIR LRF 35-640",
+      "series": "source-group-A",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 1890,
+      "oldPrice": 2140,
+      "saving": 250,
+      "savingPct": 12,
+      "url": "https://www.agmglobalvision.eu/thermal-imaging/thermal-monoculars/agm-reachir-lrf-35-640-thermal-imaging-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/thermal-imaging/thermal-monoculars/agm-reachir-lrf-35-640-thermal-imaging-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-reachir-lrf-35-640",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-reachir-lrf-35-640"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8273/images/middle/01.jpg",
+      "imageAlt": "AGM ReachIR LRF 35-640 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 640,
+        "lens": 35,
+        "rangefinder": true,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-observir-lrf-35-384",
+      "name": "AGM ObservIR LRF 35-384",
+      "series": "source-group-B",
+      "type": "binocular",
+      "typeLabel": "Thermal & digital binocular",
+      "price": 2080,
+      "oldPrice": 2205,
+      "saving": 125,
+      "savingPct": 6,
+      "url": "https://www.agmglobalvision.eu/agm-observir-lrf-35-384-thermal-and-digital-binocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/agm-observir-lrf-35-384-thermal-and-digital-binocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-observir-lrf-35-384",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-observir-lrf-35-384"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8339/images/middle/01.jpg",
+      "imageAlt": "AGM ObservIR LRF 35-384 thermal and digital binocular",
+      "specs": {
+        "detector": 384,
+        "lens": 35,
+        "rangefinder": true,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-observir-lrf-35-640",
+      "name": "AGM ObservIR LRF 35-640",
+      "series": "source-group-B",
+      "type": "binocular",
+      "typeLabel": "Thermal & digital binocular",
+      "price": 2710,
+      "oldPrice": 2880,
+      "saving": 170,
+      "savingPct": 6,
+      "url": "https://www.agmglobalvision.eu/agm-observir-lrf-35-640-thermal-and-digital-binocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/agm-observir-lrf-35-640-thermal-and-digital-binocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-observir-lrf-35-640",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-observir-lrf-35-640"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8340/images/middle/02.jpg",
+      "imageAlt": "AGM ObservIR LRF 35-640 thermal and digital binocular",
+      "specs": {
+        "detector": 640,
+        "lens": 35,
+        "rangefinder": true,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-observir-lrf-60-1280",
+      "name": "AGM ObservIR LRF 60-1280",
+      "series": "source-group-B",
+      "type": "binocular",
+      "typeLabel": "Thermal & digital binocular",
+      "price": 6050,
+      "oldPrice": 6720,
+      "saving": 670,
+      "savingPct": 10,
+      "url": "https://www.agmglobalvision.eu/agm-observir-lrf-60-1280-thermal-and-digital-binocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/agm-observir-lrf-60-1280-thermal-and-digital-binocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-observir-lrf-60-1280",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-observir-lrf-60-1280"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8342/images/middle/01.jpg",
+      "imageAlt": "AGM ObservIR LRF 60-1280 thermal and digital binocular",
+      "specs": {
+        "detector": 1280,
+        "lens": 60,
+        "rangefinder": true,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-taipan-tm19-384",
+      "name": "AGM Taipan TM19-384",
+      "series": "source-group-C",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 840,
+      "oldPrice": 1120,
+      "saving": 280,
+      "savingPct": 25,
+      "url": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-taipan-tm19-384-thermal-imaging-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-taipan-tm19-384-thermal-imaging-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-taipan-tm19-384",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-taipan-tm19-384"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8053/images/middle/01.jpg",
+      "imageAlt": "AGM Taipan TM19-384 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 384,
+        "lens": 19,
+        "rangefinder": false,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-sidewinder-tm25-384",
+      "name": "AGM Sidewinder TM25-384",
+      "series": "source-group-C",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 1090,
+      "oldPrice": 1460,
+      "saving": 370,
+      "savingPct": 25,
+      "url": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-sidewinder-tm25-384-thermal-imaging-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-sidewinder-tm25-384-thermal-imaging-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-sidewinder-tm25-384",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-sidewinder-tm25-384"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8180/images/middle/01.jpg",
+      "imageAlt": "AGM Sidewinder TM25-384 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 384,
+        "lens": 25,
+        "rangefinder": false,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-sidewinder-tm35-384",
+      "name": "AGM Sidewinder TM35-384",
+      "series": "source-group-C",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 1210,
+      "oldPrice": 1665,
+      "saving": 455,
+      "savingPct": 27,
+      "url": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-sidewinder-tm35-384-thermal-imaging-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-sidewinder-tm35-384-thermal-imaging-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-sidewinder-tm35-384",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-sidewinder-tm35-384"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8181/images/middle/01.jpg",
+      "imageAlt": "AGM Sidewinder TM35-384 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 384,
+        "lens": 35,
+        "rangefinder": false,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-asp-tm35-640",
+      "name": "AGM ASP TM35-640",
+      "series": "source-group-C",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 1740,
+      "oldPrice": 1890,
+      "saving": 150,
+      "savingPct": 8,
+      "url": "https://www.agmglobalvision.eu/agm-asp-tm35-640-thermal-imaging-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/agm-asp-tm35-640-thermal-imaging-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-asp-tm35-640",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-asp-tm35-640"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8034/images/middle/01.jpg",
+      "imageAlt": "AGM ASP TM35-640 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 640,
+        "lens": 35,
+        "rangefinder": false,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-fuzion-tm25-384",
+      "name": "AGM FUZION TM25-384",
+      "series": "source-group-C",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 1110,
+      "oldPrice": 1510,
+      "saving": 400,
+      "savingPct": 26,
+      "url": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-fusion-tm25-384-thermal-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-fusion-tm25-384-thermal-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-fuzion-tm25-384",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-fuzion-tm25-384"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8098/images/middle/01.jpg",
+      "imageAlt": "AGM FUZION TM25-384 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 384,
+        "lens": 25,
+        "rangefinder": false,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-fuzion-tm35-384",
+      "name": "AGM FUZION TM35-384",
+      "series": "source-group-C",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 1225,
+      "oldPrice": 1575,
+      "saving": 350,
+      "savingPct": 22,
+      "url": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-fusion-tm35-384-thermal-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-fusion-tm35-384-thermal-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-fuzion-tm35-384",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-fuzion-tm35-384"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8099/images/middle/10.jpg",
+      "imageAlt": "AGM FUZION TM35-384 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 384,
+        "lens": 35,
+        "rangefinder": false,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    },
+    {
+      "sku": "agm-fuzion-tm35-640",
+      "name": "AGM FUZION TM35-640",
+      "series": "source-group-C",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 1825,
+      "oldPrice": 2040,
+      "saving": 215,
+      "savingPct": 11,
+      "url": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-fusion-tm35-640-thermal-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-fusion-tm35-640-thermal-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-fuzion-tm35-640",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-fuzion-tm35-640"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8100/images/middle/01.jpg",
+      "imageAlt": "AGM FUZION TM35-640 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 640,
+        "lens": 35,
+        "rangefinder": false,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": "image duplicates AGM FUZION TM25-384 (identical file) - AGM to confirm"
+    },
+    {
+      "sku": "agm-fuzion-lrf-tm25-384",
+      "name": "AGM Fuzion LRF TM25-384",
+      "series": "source-group-C",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 1275,
+      "oldPrice": 1510,
+      "saving": 235,
+      "savingPct": 16,
+      "url": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-fusion-lrf-tm25-384-thermal-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-fusion-lrf-tm25-384-thermal-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-fuzion-lrf-tm25-384",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-fuzion-lrf-tm25-384"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8095/images/middle/04.jpg",
+      "imageAlt": "AGM Fuzion LRF TM25-384 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 384,
+        "lens": 25,
+        "rangefinder": true,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "blocked",
+      "notes": "BLOCKED: linked AGM page title/SKU mapping did not verify - do not publish until AGM confirms model, MPN, URL, price and image"
+    },
+    {
+      "sku": "agm-fuzion-lrf-tm35-384",
+      "name": "AGM Fuzion LRF TM35-384",
+      "series": "source-group-C",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 1385,
+      "oldPrice": 1575,
+      "saving": 190,
+      "savingPct": 12,
+      "url": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-fusion-lrf-tm35-384-thermal-monocular",
+      "ctaUrl": "https://www.agmglobalvision.eu/sale/thermal-monoculars/agm-fusion-lrf-tm35-384-thermal-monocular?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-fuzion-lrf-tm35-384",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-fuzion-lrf-tm35-384"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8096/images/middle/08.jpg",
+      "imageAlt": "AGM Fuzion LRF TM35-384 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 384,
+        "lens": 35,
+        "rangefinder": true,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": "verify exact URL/image mapping with AGM before launch"
+    },
+    {
+      "sku": "agm-fuzion-lrf-tm50-640",
+      "name": "AGM Fuzion LRF TM50-640",
+      "series": "source-group-C",
+      "type": "monocular",
+      "typeLabel": "Handheld thermal monocular",
+      "price": 2255,
+      "oldPrice": 2445,
+      "saving": 190,
+      "savingPct": 8,
+      "url": "https://www.agmglobalvision.eu/agm-fusion-lrf-tm50-640-thermal-monoculars",
+      "ctaUrl": "https://www.agmglobalvision.eu/agm-fusion-lrf-tm50-640-thermal-monoculars?utm_source=affiliate_landing&utm_medium=referral&utm_campaign=agm_autumn_winter_2026&utm_content=agm-fuzion-lrf-tm50-640",
+      "utm": {
+        "utm_source": "affiliate_landing",
+        "utm_medium": "referral",
+        "utm_campaign": "agm_autumn_winter_2026",
+        "utm_content": "agm-fuzion-lrf-tm50-640"
+      },
+      "image": "https://www.agmglobalvision.eu/night_vision_images/products/8159/images/middle/01.jpg",
+      "imageAlt": "AGM Fuzion LRF TM50-640 handheld thermal imaging monocular",
+      "specs": {
+        "detector": 640,
+        "lens": 50,
+        "rangefinder": true,
+        "magnification": null,
+        "fov": null,
+        "source": "model-designation"
+      },
+      "publishStatus": "pending",
+      "notes": ""
+    }
+  ]
+}

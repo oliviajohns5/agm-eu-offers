@@ -1,0 +1,112 @@
+{
+  "affiliate": {
+    "legalEntity": "[AFFILIATE LEGAL ENTITY]",
+    "siteName": "[AFFILIATE SITE NAME]",
+    "contactEmail": "[CONTACT EMAIL]",
+    "contactUrl": "[CONTACT URL]",
+    "privacyUrl": "[PRIVACY POLICY URL]",
+    "cookieUrl": "[COOKIE POLICY URL]",
+    "disclosureUrl": "[AFFILIATE DISCLOSURE URL]",
+    "receivesCommission": true
+  },
+  "destination": {
+    "baseUrl": "",
+    "canonicalPath": "/"
+  },
+  "publishing": {
+    "indexable": false,
+    "publishMode": "staging",
+    "approvedSkus": []
+  },
+  "analytics": {
+    "enabled": true,
+    "requireConsent": true,
+    "dataLayerName": "dataLayer"
+  },
+  "images": {
+    "strategy": "remote",
+    "note": "Remote AGM images are hotlinked and require AGM's written permission. Set strategy to local and place licensed copies in src/assets/img/ before launch if permission is granted."
+  },
+  "copy": {
+    "title": "AGM Autumn & Winter 2026 Offers: Save Up to €670 on Selected Optics",
+    "metaDescription": "Compare selected AGM handheld thermal monoculars and thermal binoculars at seasonal prices. Check model details and current availability, then continue to AGM EU to purchase.",
+    "ogTitle": "AGM Autumn & Winter 2026 Offers: Save Up to €670 on Selected Optics",
+    "ogDescription": "Compare selected AGM handheld thermal monoculars and thermal binoculars at seasonal prices. Check model details and current availability, then continue to AGM EU to purchase.",
+    "eyebrow": "AGM GLOBAL VISION · AUTUMN / WINTER 2026",
+    "h1": "READY FOR THE SEASON.",
+    "heroIntro": "Explore selected AGM handheld thermal monoculars and thermal & digital binoculars at seasonal prices. Compare the listed models, review the official specifications, and continue to AGM EU for current availability and purchase details.",
+    "heroCta": "Explore the Offers",
+    "disclosureLine": "Authorized AGM affiliate. Purchases are completed on AGM EU.",
+    "disclosureFull": "This website is operated by [AFFILIATE LEGAL ENTITY], an authorized affiliate of AGM. We provide product information and comparisons. When you select “View product on AGM EU,” you will leave this website and continue to AGM EU. The purchase, payment, delivery, returns, and applicable seller terms are handled by AGM EU. We may receive an affiliate commission from qualifying purchases. This does not change the price shown by AGM EU.",
+    "savingsHeadline": "Seasonal Offers Save Up to €670",
+    "savingsBody": "The table below is the whole offer in one place: 17 selected handheld thermal devices, the price AGM currently shows, the price it showed before, and the difference. No bundle maths, no conditional discounts, no invented “was” prices.",
+    "monoHeading": "Selected Thermal Monoculars",
+    "monoIntro": "Handheld thermal monoculars from the Taipan V2, ReachIR, Sidewinder, FUZION and ASP lines. Use the filters to narrow the list by verified model data and price. Product specifications, availability, and final purchase terms are confirmed on the relevant AGM EU product page.",
+    "binoHeading": "Thermal & Digital Binoculars",
+    "binoIntro": "Thermal and digital binocular configurations from the ObservIR LRF line, each with a laser rangefinder in the official model designation. Confirm the complete specification on the AGM EU product page before purchase.",
+    "finderHeading": "Deal Finder",
+    "finderIntro": "Filter by device format, detector resolution and maximum price. Filters read only the official model designation and the published offer price.",
+    "compareHeading": "Compare the Models",
+    "compareIntro": "Compare the available configurations side by side using their published specifications. The right choice depends on the features you need and the budget you have set. Open the AGM EU product page to review the complete specification and current availability before purchase.",
+    "chooseHeading": "How to Choose a Model",
+    "chooseIntro": "Start with the device format and the way you plan to use it. Compare detector resolution, lens specifications, magnification, field of view, display, and rangefinder availability where listed. These specifications vary by model, so use the comparison tool for an initial shortlist and confirm all details on the official AGM EU product page.",
+    "choosePoints": [
+      {
+        "title": "Format first",
+        "body": "A monocular is a single-eye device: smaller, lighter, and the usual choice for one-handed scanning. A thermal and digital binocular pairs a thermal channel with a digital channel and is held with both hands. Choose the format before you compare anything else."
+      },
+      {
+        "title": "Detector resolution sets the baseline",
+        "body": "The second number in each model designation is the detector resolution: 256, 384, 640 or 1280 pixels wide. Within the same lens, a higher-resolution detector resolves more detail across the same field of view. It is not the only factor, but it is the one that frames every other comparison."
+      },
+      {
+        "title": "Lens length trades field of view for reach",
+        "body": "The first number is the focal length in millimetres: 10, 19, 25, 35, 50 or 60 mm in this selection. Shorter lenses show a wider field, longer lenses put more pixels on a distant subject. Field of view and magnification are published per model on AGM EU — they are not reproduced here because they must be read from the exact SKU page."
+      },
+      {
+        "title": "Laser rangefinder, only if you need a distance",
+        "body": "Models carrying LRF in the name include an integrated laser rangefinder. If a measured distance is not part of your use case, the same optical configuration is usually available without it at a lower price."
+      },
+      {
+        "title": "Price and saving are not the same question",
+        "body": "A 27% saving on a €1,460 device is a larger absolute discount than a 22% saving on a €1,575 device, but both may be the wrong device for you. Sort by saving to find the deepest cut in the offer; sort by price to find your budget ceiling first, then read the specifications."
+      }
+    ],
+    "offerHeading": "Offer Details",
+    "offerBody": "The prices shown apply to the selected configurations listed on this page. The displayed promotion period is 15 October–31 December 2026, or while supplies last. Prices include 20% VAT according to the AGM offer page. Availability, final price, shipping, warranty, and return conditions must be confirmed on AGM EU before purchase.",
+    "shippingStatement": "See AGM EU for current shipping costs and delivery terms.",
+    "faqHeading": "Frequently Asked Questions",
+    "faq": [
+      {
+        "q": "When does the offer end?",
+        "a": "The AGM page lists the seasonal offer period as 15 October–31 December 2026, or while supplies last. Confirm that the offer remains active before displaying the prices."
+      },
+      {
+        "q": "Where do I place an order?",
+        "a": "Select “View product on AGM EU” to open the corresponding product page. The purchase is completed on AGM EU."
+      },
+      {
+        "q": "Are these prices final?",
+        "a": "Prices shown here are taken from the AGM offer page. Check the linked AGM EU product page for current availability, configuration, final price, and purchase terms."
+      },
+      {
+        "q": "Is this website operated by AGM?",
+        "a": "This website is operated by [AFFILIATE LEGAL ENTITY] and is an authorized AGM affiliate. Product purchases are completed on AGM EU."
+      },
+      {
+        "q": "Where can I find the full product specifications?",
+        "a": "Open the relevant product page on AGM EU using the product link on its card."
+      },
+      {
+        "q": "Why are some models in AGM's offer not listed here?",
+        "a": "This page lists handheld thermal monoculars and thermal and digital binoculars only. Weapon-mounted devices, clip-on systems and thermal scopes shown elsewhere on AGM EU are outside the scope of this page and are deliberately not included."
+      },
+      {
+        "q": "Do you handle payment, delivery or returns?",
+        "a": "No. Orders, payment, delivery, warranty and returns are handled by AGM EU under its own terms."
+      }
+    ],
+    "aboutHeading": "About This Affiliate Website",
+    "aboutBody": "This website is an authorized AGM affiliate operated by [AFFILIATE LEGAL ENTITY]. It provides product information and comparisons. Orders and payments are completed on AGM EU, subject to AGM EU's terms. Affiliate links are identified and tagged for measurement."
+  }
+}
