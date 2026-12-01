@@ -106,41 +106,23 @@ summary:focus-visible,
 }
 .topbar__dates { margin: 0 0 0 auto; color: #c9c9c9; }
 
-/* ---------- title band (mirrors the page title strip above AGM's banner) ---------- */
+/* ---------- page title (sits under the banner so the banner leads the page) ---------- */
 
-.title-band {
-  padding: 22px 0 24px;
-  background:
-    radial-gradient(circle at 0 0, rgba(155, 78, 22, .55) 0, transparent 42%),
-    radial-gradient(circle at 100% 100%, rgba(40, 84, 120, .55) 0, transparent 40%),
-    linear-gradient(135deg, #1d1d1d, #101e2b);
-  color: #fff;
-  padding: 26px 0 28px;
-}
-.title-band__kicker {
-  margin: 0 0 10px;
-  color: var(--brand-bright);
-  font-size: 12px;
+.ag-page-title {
+  margin: 0 0 12px;
+  color: var(--ink);
+  font-size: clamp(19px, 2.1vw, 30px);
+  line-height: 1.24;
   font-weight: 700;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-}
-.title-band__title {
-  margin: 0;
-  color: #fff;
-  font-size: clamp(17px, 1.75vw, 26px);
-  line-height: 1.34;
-  font-weight: 700;
-  letter-spacing: .035em;
-  text-transform: uppercase;
-  max-width: 74ch;
+  letter-spacing: .005em;
+  max-width: 62ch;
 }
 
 /* ---------- offer module ---------- */
 
 .ag-offers {
   color: var(--ink);
-  padding-top: 24px;
+  padding-top: 16px;
   padding-bottom: 8px;
 }
 
@@ -154,8 +136,14 @@ summary:focus-visible,
 
 .ag-hero-mobile { display: none; }
 
-.ag-intro { font-size: 17px; line-height: 1.6; margin: 0 0 24px; }
-.ag-intro--tight { margin-bottom: 16px; }
+.ag-intro { font-size: 17px; line-height: 1.6; margin: 0 0 20px; max-width: 88ch; }
+.ag-intro--tight {
+  margin-bottom: 16px;
+  max-width: none;
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
 
 /* peach note panel: used for the disclosure and the offer conditions */
 .ag-note {
@@ -343,6 +331,7 @@ summary:focus-visible,
   transition: transform .2s ease;
 }
 .ag-group[open] summary::after { transform: rotate(-135deg) translateY(-2px); }
+.ag-section[hidden], .ag-group[hidden] { display: none !important; }
 .ag-group summary small { color: var(--muted-2); font-weight: 400; }
 
 .ag-grid {
@@ -544,6 +533,16 @@ summary:focus-visible,
   letter-spacing: .05em;
   color: var(--brand-dark);
 }
+.ag-count__jump {
+  margin-left: 10px;
+  color: var(--brand);
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(194, 65, 22, .35);
+}
+.ag-count__jump:hover { color: var(--brand-dark); }
 .ag-fineprint { font-size: 13px; color: var(--muted-2); line-height: 1.5; margin: 8px 0 0; }
 
 /* ---------- comparison table ---------- */
@@ -644,7 +643,15 @@ summary:focus-visible,
   margin-bottom: 4px;
 }
 .ag-points h3 { font-size: 17px; margin: 0 0 6px; }
-.ag-points p { font-size: 15px; line-height: 1.6; color: var(--ink-soft); margin: 0; max-width: 78ch; }
+.ag-points p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  margin: 0;
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
 
 /* ---------- facts list ---------- */
 
@@ -699,8 +706,11 @@ summary:focus-visible,
   margin: 0;
   padding: 0 17px 16px;
   font-size: 15px;
-  line-height: 1.6;
+  line-height: 1.65;
   color: var(--ink-soft);
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 
 /* ---------- footer ---------- */
@@ -755,7 +765,6 @@ summary:focus-visible,
 @media (max-width: 700px) {
   .ag-wrap { padding-inline: 12px; }
   .topbar__dates { margin-left: 0; }
-  .title-band { padding: 20px 0 22px; }
   .ag-offers { padding-top: 16px; }
 
   .ag-hero-image { display: none; }
@@ -780,7 +789,7 @@ summary:focus-visible,
     letter-spacing: .08em;
     text-transform: uppercase;
   }
-  .ag-hero-mobile h2 {
+  .ag-hero-mobile .ag-hero-headline {
     margin: 0 0 16px;
     color: #fff;
     font-size: clamp(32px, 9vw, 44px);
@@ -789,6 +798,7 @@ summary:focus-visible,
     letter-spacing: -.035em;
     text-transform: uppercase;
   }
+  .ag-page-title { font-size: clamp(19px, 5.6vw, 24px); }
   .ag-hero-mobile p { margin: 0 0 14px; font-size: 17px; line-height: 1.45; }
   .ag-hero-mobile .ag-hero-dates { margin: 20px 0 0; font-size: 14px; color: #e8e8e8; }
 
@@ -826,6 +836,6 @@ summary:focus-visible,
 }
 
 @media print {
-  .topbar, .title-band, .ag-finder, .ag-table-scroll, .ag-footer { display: none; }
+  .topbar, .ag-finder, .ag-table-scroll, .ag-footer { display: none; }
   .ag-section, .ag-card { break-inside: avoid; box-shadow: none; }
 }

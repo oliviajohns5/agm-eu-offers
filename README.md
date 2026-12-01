@@ -11,11 +11,16 @@ no framework, no runtime, no third-party scripts, no cookies.
 
 | | |
 | --- | --- |
-| Title band, hero banner, disclosure, offer cards | `docs/01-hero.jpg` |
+| Banner first, then title, disclosure and offer cards | `docs/01-hero.jpg` |
 | Section banner shell, accordion group, product cards | `docs/02-grid.jpg` |
-| Comparison table | `docs/03-compare.jpg` |
+| Selection guide, full-width justified text | `docs/03-guide.jpg` |
 | Mobile 390 px — gradient hero | `docs/04-mobile.jpg` |
 | Mobile 390 px — product rows | `docs/05-mobile-cards.jpg` |
+
+Page order: banner → title → intro → disclosure → offer cards → Special Promotion → Stock Clearance →
+Deal Finder → comparison → terms → selection guide → FAQ → about. The banner leads the page (no title
+band above it), the offer photography sits directly under the offer cards, and the Deal Finder sits below
+the grids it filters, with a link back up to the results.
 
 ## Design
 

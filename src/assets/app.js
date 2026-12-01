@@ -131,8 +131,20 @@
     grids.forEach(function (grid) {
       var items = Array.prototype.slice.call(grid.querySelectorAll('.ag-card'));
       items.sort(sort).forEach(function (card) { grid.appendChild(card); });
+      var empty = items.every(function (c) { return c.hidden; });
+      var group = grid.closest('.ag-group');
+      if (group) group.hidden = empty;
+      else grid.hidden = empty;
       var section = grid.closest('section');
-      if (section) section.hidden = items.every(function (c) { return c.hidden; });
+      if (section && !group) section.hidden = empty;
+    });
+
+    /* a section survives only while one of its groups still has a match */
+    Array.prototype.slice.call(document.querySelectorAll('.ag-section[id]')).forEach(function (section) {
+      if (section.id === 'finder' || section.id === 'compare') return;
+      var groups = Array.prototype.slice.call(section.querySelectorAll('.ag-group'));
+      if (!groups.length) return;
+      section.hidden = groups.every(function (g) { return g.hidden; });
     });
 
     rows.sort(function (a, b) {

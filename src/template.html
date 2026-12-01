@@ -34,13 +34,6 @@
   </div>
 </header>
 
-<div class="title-band">
-  <div class="ag-wrap">
-    <p class="title-band__kicker">{{HERO_KICKER}}</p>
-    <h1 class="title-band__title">{{H1}}</h1>
-  </div>
-</div>
-
 <main class="ag-offers ag-wrap" id="offers">
 
   <div class="ag-hero-image">
@@ -49,11 +42,12 @@
 
   <div class="ag-hero-mobile">
     <p class="ag-hero-kicker">{{HERO_KICKER}}</p>
-    <h2>{{HERO_HEADLINE}}</h2>
+    <p class="ag-hero-headline">{{HERO_HEADLINE}}</p>
     <p>{{HERO_INTRO}}</p>
     <p class="ag-hero-dates">{{HERO_DATES}}</p>
   </div>
 
+  <h1 class="ag-page-title">{{H1}}</h1>
   <p class="ag-intro">{{INTRO}}</p>
 
   <div class="ag-note ag-disclosure">
@@ -64,6 +58,8 @@
   <nav class="ag-offer-nav" aria-label="Explore AGM offers">
 {{OFFER_NAV}}
   </nav>
+
+{{SECTIONS}}
 
   <section class="ag-section" id="finder" aria-labelledby="finder-h">
     <p class="ag-offer-kicker">Filter the offer</p>
@@ -114,10 +110,10 @@
         <button type="reset" class="ag-btn ag-btn--quiet" id="f-reset">Reset filters</button>
       </div>
     </form>
-    <p class="ag-count" id="result-count" role="status" aria-live="polite">{{COUNT}} models shown</p>
+    <p class="ag-count"><span id="result-count" role="status" aria-live="polite">{{COUNT}} models shown</span> <a class="ag-count__jump" href="#offers">See them in the offer cards above ↑</a></p>
     <p class="ag-fineprint">Detector resolution, lens length and rangefinder are read from the official AGM model designation. Magnification and field of view are published per SKU on AGM EU.</p>
   </section>
-{{SECTIONS}}
+
   <section class="ag-section" id="compare" aria-labelledby="compare-h">
     <p class="ag-offer-kicker">{{NAV_COMPARE_KICKER}}</p>
     <h2 class="ag-section-title" id="compare-h">{{COMPARE_HEADING}}</h2>

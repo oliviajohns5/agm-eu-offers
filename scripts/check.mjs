@@ -34,7 +34,6 @@ h1.length === 1 ? ok('exactly one <h1>') : bad(`found ${h1.length} <h1> elements
 
 const h2s = [...html.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => text(m[1]).toLowerCase());
 const requiredH2 = [
-  'ready for',
   'seasonal offers',
   'stock clearance',
   'deal finder',
@@ -47,6 +46,14 @@ const requiredH2 = [
 for (const needle of requiredH2) {
   h2s.some((s) => s.includes(needle)) ? ok(`H2 present: ${needle}`) : bad(`missing H2: ${needle}`);
 }
+
+const h1Text = h1.length ? text(h1[0][1]).toLowerCase() : '';
+h1Text.includes('agm') && h1Text.includes('offer')
+  ? ok('the h1 is the offer title')
+  : bad('the h1 does not read as the offer title: ' + h1Text.slice(0, 60));
+
+if (h2s.some((s) => s.includes('ready for'))) warn('the hero slogan is duplicated as an h2');
+else ok('the hero slogan is not duplicated as a heading');
 
 const h3s = [...html.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/g)].map((m) => text(m[1]));
 h3s.length ? ok(`${h3s.length} <h3> headings`) : bad('no <h3> headings');
