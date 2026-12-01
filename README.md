@@ -7,6 +7,16 @@ comparison tool. Every purchase path leaves for AGM EU.
 Built to the specification `agm-eu-affiliate-landing-page-spec.md` (v1.0). Static HTML out of the box —
 no framework, no runtime, no third-party scripts, no cookies.
 
+**Live:** https://agm-eu-offers.vercel.app
+
+| | |
+| --- | --- |
+| Hero | `docs/01-hero.jpg` |
+| Deal Finder + cards | `docs/05-grid.jpg` |
+| Comparison table | `docs/02-compare.jpg` |
+| FAQ + legal | `docs/03-faq.jpg` |
+| Mobile 390 px | `docs/04-mobile.jpg` |
+
 ## What is in the box
 
 | Path | What it is |
