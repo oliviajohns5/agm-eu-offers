@@ -113,6 +113,29 @@ for (const sec of site.sections) {
   if (!sec.banner) ok(`section "${sec.id}" uses the gradient banner panel`);
 }
 
+/* --------------------------------------------------- mobile spotlight banner */
+
+const pageCss = await readFile(join(ROOT, 'dist/assets/styles.css'), 'utf8');
+const spot = html.indexOf('class="ag-spotlight"');
+const h1pos = html.indexOf('<h1');
+if (spot === -1) {
+  warn('no mobile spotlight creative — the mobile page opens with the gradient hero');
+} else {
+  spot < h1pos ? ok('the mobile spotlight creative precedes the h1') : bad('the mobile spotlight is not the first block in main');
+  const spotBlock = html.slice(spot, spot + 1200);
+  const heroArt = /assets\/img\/campaign\/.+\.jpg/.test(spotBlock);
+  heroArt ? ok('the mobile spotlight uses campaign creative') : bad('the mobile spotlight has no campaign image');
+  /href="#agm-|href="#[a-z-]+"/.test(spotBlock) ? ok('the mobile spotlight links to its offer section') : bad('the mobile spotlight has no CTA');
+  if (/\.ag-spotlight \{ display: none; \}/.test(pageCss) && /\.has-spotlight \.ag-spotlight \{[\s\S]{0,80}display: block/.test(pageCss)) {
+    ok('the spotlight is mobile-only (hidden above 700px, shown below)');
+  } else bad('the spotlight visibility rules are missing');
+  if (/\.has-spotlight \.ag-hero-mobile \{ display: none; \}/.test(pageCss)) ok('the gradient hero steps aside when a spotlight exists');
+  else warn('the gradient hero still renders with a spotlight');
+  if (/\.has-spotlight \.ag-section--spotlighted \.ag-section-banner \{ display: none; \}/.test(pageCss)) {
+    ok('the same photograph is not repeated inside the section on mobile');
+  } else warn('the spotlighted photograph appears twice on mobile');
+}
+
 /* ------------------------------------------------------------ link policy */
 
 const ctaLinks = [...html.matchAll(/<a [^>]*data-cta[^>]*>/g)].map((m) => m[0]);

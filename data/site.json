@@ -122,7 +122,9 @@
         "alt": "AGM Special Promotion — special pricing on selected AGM thermal and digital optics",
         "width": 600,
         "height": 400
-      }
+      },
+      "spotlight": true,
+      "spotlightCta": "View the seasonal offers"
     },
     {
       "id": "agm-stock-clearance",

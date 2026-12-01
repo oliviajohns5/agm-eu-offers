@@ -136,6 +136,10 @@ summary:focus-visible,
 
 .ag-hero-mobile { display: none; }
 
+/* Mobile spotlight: the campaign creative itself leads the page on small screens. */
+.ag-spotlight { display: none; }
+.ag-spotlight__cta { margin-top: 16px; text-align: center; font-size: 14px; }
+
 .ag-intro { font-size: 17px; line-height: 1.6; margin: 0 0 20px; max-width: 88ch; }
 .ag-intro--tight {
   margin-bottom: 16px;
@@ -768,6 +772,26 @@ summary:focus-visible,
   .ag-offers { padding-top: 16px; }
 
   .ag-hero-image { display: none; }
+
+  /* with a spotlight the creative replaces the gradient hero and opens the page */
+  .has-spotlight .ag-spotlight {
+    display: block;
+    margin: 0 0 20px;
+  }
+  .has-spotlight .ag-spotlight .ag-banner-shell { min-height: 0; max-height: none; }
+  .has-spotlight .ag-spotlight .ag-section-banner {
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+  .has-spotlight .ag-spotlight .ag-banner-copy { padding: 20px 22px; }
+  .has-spotlight .ag-spotlight .ag-banner-title { font-size: 26px; }
+  .has-spotlight .ag-spotlight .ag-saving { font-size: 22px; }
+  .has-spotlight .ag-hero-mobile { display: none; }
+  /* the same photograph should not appear twice: the section keeps its copy panel */
+  .has-spotlight .ag-section--spotlighted .ag-section-banner { display: none; }
+  .has-spotlight .ag-section--spotlighted .ag-grid { padding-top: 14px; }
+
   .ag-hero-mobile {
     display: block;
     position: relative;

@@ -185,7 +185,7 @@ function sectionHTML(sec, products) {
     .map((g, i) => groupBlock(g.t, g.list, i === 0))
     .join('\n  ');
 
-  return `<section class="ag-section" id="${esc(sec.id)}" aria-labelledby="${esc(sec.id)}-h">
+  return `<section class="ag-section${sec.spotlight ? ' ag-section--spotlighted' : ''}" id="${esc(sec.id)}" aria-labelledby="${esc(sec.id)}-h">
   ${shell}
   ${groups}
 </section>`;
@@ -237,6 +237,25 @@ const offerNav = `${navCards}
     <p class="ag-offer-validity">Detector, lens, rangefinder and saving, side by side</p>
     <a href="#compare">${esc(site.copy.navCompareCta)}</a>
   </article>`;
+
+/* Mobile spotlight: the flagship campaign creative leads the page on small screens. */
+const spotlightSection = site.sections.find((s) => s.spotlight && s.banner);
+const spotlightList = spotlightSection ? live.filter((p) => p.section === spotlightSection.id) : [];
+const spotlightSaving = spotlightList.length ? Math.max(...spotlightList.map((p) => p.saving)) : 0;
+const spotlightHtml = spotlightSection
+  ? `<aside class="ag-spotlight" aria-label="${esc(spotlightSection.title)}">
+  <div class="ag-banner-shell">
+    <img class="ag-section-banner" src="${esc(spotlightSection.banner.src)}" alt="${esc(spotlightSection.banner.alt)}" width="${spotlightSection.banner.width}" height="${spotlightSection.banner.height}" fetchpriority="high" decoding="async">
+    <div class="ag-banner-copy">
+      <p class="ag-offer-kicker">${esc(spotlightSection.kicker)}</p>
+      <h2 class="ag-banner-title">${esc(spotlightSection.title)}</h2>
+      <p class="ag-saving">Save up to ${eur(spotlightSaving)}</p>
+      <p class="ag-validity">${esc(spotlightSection.validity)}</p>
+      <a class="ag-cta ag-spotlight__cta" href="#${esc(spotlightSection.id)}">${esc(spotlightSection.spotlightCta || 'View the offers')}</a>
+    </div>
+  </div>
+</aside>`
+  : '';
 
 const sectionsHtml = site.sections
   .map((sec) => sectionHTML(sec, live.filter((p) => p.section === sec.id)))
@@ -346,6 +365,7 @@ const values = {
   YEAR: String(new Date().getFullYear()),
   JSONLD: JSON.stringify(jsonld, null, 2),
   OFFER_NAV: offerNav,
+  SPOTLIGHT: spotlightHtml,
   SECTIONS: sectionsHtml,
   COMPARE_ROWS: live.map(row).join('\n'),
   FAQ: faqHtml,
@@ -376,7 +396,12 @@ for (const [token, value] of Object.entries(tokens)) {
   if (value && !value.startsWith('[')) html = html.split(token).join(value);
 }
 
-html = html.replace('<body>', `<body data-campaign="${esc(catalogue.campaign.id)}" data-currency="${esc(catalogue.campaign.currency)}" data-analytics="${site.analytics.enabled ? 'on' : 'off'}" data-consent-required="${site.analytics.requireConsent ? 'on' : 'off'}" data-layer="${esc(site.analytics.dataLayerName)}">`);
+const bodyFlags = [
+  spotlightHtml ? 'has-spotlight' : '',
+  ...site.sections.map((s) => (s.spotlight ? `spotlight-${s.id}` : ''))
+].filter(Boolean).join(' ');
+
+html = html.replace('<body>', `<body class="${bodyFlags}" data-campaign="${esc(catalogue.campaign.id)}" data-currency="${esc(catalogue.campaign.currency)}" data-analytics="${site.analytics.enabled ? 'on' : 'off'}" data-consent-required="${site.analytics.requireConsent ? 'on' : 'off'}" data-layer="${esc(site.analytics.dataLayerName)}">`);
 
 /* --------------------------------------------------------------- warnings */
 
