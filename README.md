@@ -1,4 +1,4 @@
-# AGM Autumn / Winter 2026 — affiliate offer landing page
+# AGMEUROPROMO — AGM Autumn / Winter 2026 affiliate offer landing page
 
 A single, campaign-specific landing page for European visitors: **17 selected handheld AGM thermal
 monoculars and thermal / digital binoculars**, the seasonal price, the previous price, and an honest
@@ -99,9 +99,9 @@ checkout happens on AGM EU.
 ## Publish gates (read before advertising)
 
 The page ships as a **staging** build: `robots` is `noindex,follow`, the canonical and the legal entity
-are still placeholders, and no SKU is marked approved. To go live:
+(contact and legal URLs) are still placeholders and no SKU is marked approved. To go live:
 
-1. `data/site.json` → fill `affiliate` (legal entity, site name, contact, privacy, cookie, disclosure URLs)
+1. `data/site.json` → the site name and operator are already `AGMEUROPROMO`; still fill `affiliate.contactEmail`, `contactUrl`, `privacyUrl`, `cookieUrl` and `disclosureUrl`
    and set `destination.baseUrl` if you are not deploying to Vercel (the build otherwise derives the
    canonical from `SITE_URL` or `VERCEL_PROJECT_PRODUCTION_URL`).
 2. `publishing.approvedSkus` → list the SKUs AGM has approved in writing. Leave it empty and every
@@ -146,3 +146,15 @@ frame rather than a broken picture (`app.js`, 12s timeout plus the `error` handl
 
 Fonts: Archivo and IBM Plex Mono, self-hosted, SIL OFL 1.1. `src/assets/og.jpg` is generated from
 `src/assets/_og-card.html`, which uses nothing but those fonts and CSS.
+
+## Presentation rules
+
+The rendered page carries no build forensics: no build stamp, no snapshot date, no model count in the
+terms table, no repository or framework references. Campaign dates on the page are the offer's real
+dates, not file dates. `npm run check` fails the build if a build timestamp, snapshot date, build path or
+unresolved site-name placeholder reaches the HTML.
+
+The site name and operator name are a single config value — `affiliate.siteName` and
+`affiliate.legalEntity` in `data/site.json`, both `AGMEUROPROMO`. It is rendered in the top strip, the
+footer, the about panel, the disclosure, the FAQ, the JSON-LD organization, `og:site_name` and the 404
+page. Change it in one place.
