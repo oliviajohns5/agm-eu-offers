@@ -343,9 +343,7 @@ const values = {
   MAX_PRICE: String(Math.ceil(maxPrice / 5) * 5),
   MIN_PRICE_LABEL: esc(eur(Math.floor(minPrice / 5) * 5)),
   MAX_PRICE_LABEL: esc(eur(Math.ceil(maxPrice / 5) * 5)),
-  SNAPSHOT_DATE: esc(catalogue.campaign.snapshotDate),
   YEAR: String(new Date().getFullYear()),
-  BUILD_STAMP: esc(stamp),
   JSONLD: JSON.stringify(jsonld, null, 2),
   OFFER_NAV: offerNav,
   SECTIONS: sectionsHtml,
@@ -361,6 +359,22 @@ let html = template.replace(/\{\{([A-Z0-9_]+)\}\}/g, (m, key) => {
   }
   return values[key];
 });
+
+/* Copy strings may still carry bracketed tokens; resolve them to the configured values. */
+const tokens = {
+  '[AFFILIATE LEGAL ENTITY]': site.affiliate.legalEntity,
+  '[AFFILIATE SITE NAME]': site.affiliate.siteName,
+  '[CONTACT EMAIL]': site.affiliate.contactEmail,
+  '[CONTACT URL]': site.affiliate.contactUrl,
+  '[PRIVACY POLICY URL]': site.affiliate.privacyUrl,
+  '[COOKIE POLICY URL]': site.affiliate.cookieUrl,
+  '[AFFILIATE DISCLOSURE URL]': site.affiliate.disclosureUrl,
+  '[AFFILIATE_LANDING_URL]': base ? canonical : '[AFFILIATE_LANDING_URL]',
+  '[AFFILIATE_DOMAIN]': base || '[AFFILIATE_DOMAIN]'
+};
+for (const [token, value] of Object.entries(tokens)) {
+  if (value && !value.startsWith('[')) html = html.split(token).join(value);
+}
 
 html = html.replace('<body>', `<body data-campaign="${esc(catalogue.campaign.id)}" data-currency="${esc(catalogue.campaign.currency)}" data-analytics="${site.analytics.enabled ? 'on' : 'off'}" data-consent-required="${site.analytics.requireConsent ? 'on' : 'off'}" data-layer="${esc(site.analytics.dataLayerName)}">`);
 
@@ -429,14 +443,14 @@ if (site.publishing.indexable && base) {
 
 await writeFile(join(DIST, '404.html'), `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Page not found — AGM Autumn / Winter 2026 offers</title>
+<title>Page not found — ${esc(site.affiliate.siteName)}</title>
 <meta name="robots" content="noindex,follow">
 <link rel="stylesheet" href="/assets/styles.css"></head>
-<body><header class="topbar"><div class="ag-wrap"><p class="topbar__site">AGM Autumn &amp; Winter 2026</p></div></header>
+<body><header class="topbar"><div class="ag-wrap"><p class="topbar__site">${esc(site.affiliate.siteName)}</p></div></header>
 <main class="ag-wrap" style="padding:80px 16px">
 <p class="ag-offer-kicker">404</p>
 <h1 style="font-size:clamp(24px,4vw,38px);margin:0 0 14px">Nothing here.</h1>
-<p class="ag-intro">The offer page you were looking for does not exist. <a href="/" style="color:#c24116;font-weight:700">Return to the AGM Autumn / Winter 2026 offers</a>.</p>
+<p class="ag-intro">The offer page you were looking for does not exist. <a href="/" style="color:#c24116;font-weight:700">Return to ${esc(site.affiliate.siteName)}</a>.</p>
 </main></body></html>
 `);
 

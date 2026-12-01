@@ -173,6 +173,19 @@ if (graph) {
   }
 }
 
+/* ------------------------------------------------- no build/tech forensics */
+
+if (/Build \d{4}-\d{2}-\d{2}/.test(html)) bad('visible build timestamp in the HTML'); else ok('no build stamp on the page');
+if (/offer snapshot/i.test(html)) bad('"offer snapshot" wording still visible'); else ok('no snapshot wording on the page');
+if (/snapshot \d{4}-\d{2}-\d{2}/i.test(html)) bad('visible snapshot date in the HTML'); else ok('no snapshot date on the page');
+if (/build-report|dist\/|node_modules/i.test(html)) bad('build-path references in the HTML'); else ok('no build paths in the HTML');
+
+const brand = site.affiliate.siteName;
+const brandHits = (html.match(new RegExp(brand.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g')) || []).length;
+brandHits >= 3 ? ok(`site name "${brand}" appears in ${brandHits} places`) : bad(`site name "${brand}" appears only ${brandHits} time(s)`);
+if (/\[AFFILIATE SITE NAME\]|\[AFFILIATE LEGAL ENTITY\]/.test(html)) bad('a site-name or legal-entity placeholder is still rendered');
+else ok('site name and operator name are filled in');
+
 /* ---------------------------------------------------------- housekeeping */
 
 if (/\{\{[A-Z0-9_]+\}\}/.test(html)) bad('template placeholder left in output'); else ok('no template placeholders left');
