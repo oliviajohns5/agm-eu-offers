@@ -24,7 +24,7 @@
     "dataLayerName": "dataLayer"
   },
   "images": {
-    "strategy": "remote",
+    "strategy": "local",
     "note": "Remote AGM images are hotlinked and require AGM's written permission. Set strategy to local and place licensed copies in src/assets/img/ before launch if permission is granted."
   },
   "copy": {

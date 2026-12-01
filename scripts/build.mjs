@@ -112,7 +112,19 @@ const ogImage = base ? `${base}/assets/og.jpg` : '[OG IMAGE URL]';
    so the page can be reviewed without depending on AGM's CDN. */
 const IMAGE_MODE = process.env.IMAGE_MODE === 'placeholder' ? 'placeholder' : 'remote';
 if (IMAGE_MODE === 'placeholder') notices.push('IMAGE_MODE=placeholder — product images swapped for the local frame asset. Do not deploy this build.');
-const imgSrc = (p) => (IMAGE_MODE === 'placeholder' ? '/assets/placeholder.svg' : p.image);
+const IMG_STRATEGY = site.images.strategy === 'local' ? 'local' : 'remote';
+const imgSrc = (p) => {
+  if (IMAGE_MODE === 'placeholder') return '/assets/placeholder.svg';
+  return IMG_STRATEGY === 'local' ? `/assets/img/${p.sku}.jpg` : p.image;
+};
+if (IMG_STRATEGY === 'local') {
+  notices.push('images.strategy=local — serving self-hosted copies; AGM permission must cover this.');
+  for (const p of candidates) {
+    if (!existsSync(join(ROOT, 'src/assets/img', `${p.sku}.jpg`))) {
+      problems.push(`images.strategy is "local" but src/assets/img/${p.sku}.jpg is missing (run npm run fetch-images)`);
+    }
+  }
+}
 const robots = site.publishing.indexable ? 'index,follow' : 'noindex,follow';
 
 /* ------------------------------------------------------------- components */
@@ -277,6 +289,8 @@ const values = {
   MAX_SAVING: String(maxSaving),
   MIN_PRICE: String(Math.floor(minPrice / 5) * 5),
   MAX_PRICE: String(Math.ceil(maxPrice / 5) * 5),
+  MIN_PRICE_LABEL: esc(eur(Math.floor(minPrice / 5) * 5)),
+  MAX_PRICE_LABEL: esc(eur(Math.ceil(maxPrice / 5) * 5)),
   SNAPSHOT_DATE: esc(catalogue.campaign.snapshotDate),
   YEAR: String(new Date().getFullYear()),
   BUILD_STAMP: esc(stamp),

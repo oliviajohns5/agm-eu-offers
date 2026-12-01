@@ -96,8 +96,20 @@ for a year; HTML and unhashed assets revalidate, so a price change is never stra
 ## Licences and assets
 
 Page code and copy: this repository. Fonts: Archivo and IBM Plex Mono (SIL Open Font License 1.1),
-self-hosted from `src/assets/fonts/`. Product images are linked from
-`www.agmglobalvision.eu` and remain AGM's property — publishing them on this domain requires AGM's
-written permission. `data/site.json → images.strategy` documents the switch to self-hosted copies once
-that permission exists. If AGM blocks hotlinking, each card degrades to a labelled frame, not a broken
-image.
+self-hosted from `src/assets/fonts/`.
+
+**Product images are AGM's property and are included here for the authorised affiliate page only.**
+`src/assets/img/` holds copies of the official files downloaded from `www.agmglobalvision.eu` by
+`npm run fetch-images`. Hosting them on the affiliate domain requires AGM's written permission; if that
+permission is not granted:
+
+```bash
+# data/site.json -> images.strategy: "remote"   (link the official URLs instead)
+rm -rf src/assets/img && npm run verify
+```
+
+With `remote`, images may be blocked or throttled by AGM's CDN; each card then falls back to a labelled
+frame rather than a broken picture (`app.js`, 12s timeout plus the `error` handler).
+
+Fonts: Archivo and IBM Plex Mono, self-hosted, SIL OFL 1.1. `src/assets/og.jpg` is generated from
+`src/assets/_og-card.html`, which uses nothing but those fonts and CSS.

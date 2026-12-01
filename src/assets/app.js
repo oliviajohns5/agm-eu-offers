@@ -253,6 +253,18 @@
     img.style.display = 'none';
   }, true);
 
+  /* A stalled image request (blocked hotlink, flaky network) should never look
+     broken: after 12s the frame is labelled instead. */
+  window.setTimeout(function () {
+    document.querySelectorAll('.card__media img').forEach(function (img) {
+      if (img.complete && img.naturalWidth > 0) return;
+      var media = img.closest('.card__media');
+      if (!media) return;
+      media.setAttribute('data-fallback', 'Product image pending AGM approval');
+      img.style.display = 'none';
+    });
+  }, 12000);
+
   /* ---------- view_item_list ------------------------------------------- */
 
   function trackList() {

@@ -8,7 +8,8 @@
     "build": "node scripts/build.mjs",
     "check": "node scripts/check.mjs",
     "verify": "npm run build && npm run check",
-    "serve": "node scripts/serve.mjs"
+    "serve": "node scripts/serve.mjs",
+    "fetch-images": "node scripts/fetch-images.mjs"
   },
   "engines": {
     "node": ">=20"
