@@ -1,0 +1,529 @@
+{
+  "code": "pl",
+  "htmlLang": "pl",
+  "hreflang": "pl",
+  "ogLocale": "pl_PL",
+  "intlLocale": "pl-PL",
+  "prefix": "/pl",
+  "path": "/pl",
+  "label": "Polski",
+  "shortLabel": "PL",
+  "copy": {
+    "title": "Oferty AGM jesień i zima 2026: oszczędź do €670 na wybranych urządzeniach optycznych",
+    "metaDescription": "Porównaj wybrane ręczne monokulary termowizyjne i lornetki termowizyjne AGM w cenach sezonowych. Sprawdź szczegóły modeli i aktualną dostępność, a następnie przejdź do AGM EU, aby dokonać zakupu.",
+    "ogTitle": "Oferty AGM jesień i zima 2026: oszczędź do €670 na wybranych urządzeniach optycznych",
+    "ogDescription": "Porównaj wybrane ręczne monokulary termowizyjne i lornetki termowizyjne AGM w cenach sezonowych. Sprawdź szczegóły modeli i aktualną dostępność, a następnie przejdź do AGM EU, aby dokonać zakupu.",
+    "h1": "Oferty AGM jesień i zima 2026: oszczędź do €670 na wybranych urządzeniach optycznych",
+    "heroIntro": "Specjalne ceny na wybrane urządzenia optyczne AGM do polowań i obserwacji.",
+    "intro": "Wybrane ręczne monokulary termowizyjne oraz lornetki termowizyjne i cyfrowe AGM w cenach specjalnych od 15 października do 31 grudnia 2026. Wybierz urządzenie, sprawdź oszczędność na każdej karcie, a następnie przejdź do AGM EU, aby sprawdzić dostępność i dokonać zakupu.",
+    "heroKicker": "AGM Global Vision · Jesień / Zima 2026",
+    "heroHeadline": "Gotowi na<br>sezon.",
+    "heroDates": "15 października – 31 grudnia 2026, lub do wyczerpania zapasów.",
+    "heroAlt": "AGM Global Vision jesień i zima 2026. Gotowi na sezon. Specjalne ceny na wybrane urządzenia optyczne AGM do polowań i obserwacji. 15 października – 31 grudnia 2026, lub do wyczerpania zapasów.",
+    "disclosureFull": "Ten serwis internetowy jest prowadzony przez [AFFILIATE LEGAL ENTITY], autoryzowanego partnera afiliacyjnego AGM. Udostępniamy informacje o produktach oraz ich porównania. Po wybraniu opcji „Zobacz produkt w AGM EU” opuszczają Państwo ten serwis i przechodzą do AGM EU. Zakup, płatność, dostawa, zwroty oraz obowiązujące warunki sprzedawcy są obsługiwane przez AGM EU. Możemy otrzymać prowizję afiliacyjną z tytułu kwalifikujących się zakupów. Nie wpływa to na cenę prezentowaną przez AGM EU.",
+    "disclosureLine": "Autoryzowany partner afiliacyjny AGM. Zakupy są finalizowane w AGM EU.",
+    "finderHeading": "Wyszukiwarka ofert",
+    "finderIntro": "Filtruj według formatu urządzenia, rozdzielczości detektora i maksymalnej ceny. Filtry odczytują wyłącznie oficjalne oznaczenie modelu oraz publikowaną cenę ofertową.",
+    "compareHeading": "Porównaj modele",
+    "compareIntro": "Porównaj dostępne konfiguracje obok siebie, korzystając z publikowanych specyfikacji. Właściwy wybór zależy od potrzebnych funkcji i ustalonego budżetu. Otwórz stronę produktu w AGM EU, aby przed zakupem zapoznać się z pełną specyfikacją i aktualną dostępnością.",
+    "chooseHeading": "Jak wybrać model",
+    "chooseIntro": "Zacznij od formatu urządzenia i sposobu, w jaki zamierzasz go używać. Porównaj rozdzielczość detektora, parametry obiektywu, powiększenie, pole widzenia, wyświetlacz oraz dostępność dalmierza, jeśli są podane. Parametry te różnią się w zależności od modelu, dlatego użyj narzędzia porównania do wstępnej selekcji i potwierdź wszystkie szczegóły na oficjalnej stronie produktu AGM EU.",
+    "choosePoints": [
+      {
+        "title": "Najpierw format",
+        "body": "Monokular to urządzenie jednooczne: mniejsze, lżejsze i zwykle wybierane do obserwacji jedną ręką. Lornetka termowizyjna i cyfrowa łączy kanał termowizyjny z kanałem cyfrowym i jest trzymana obiema rękami. Wybierz format, zanim porównasz cokolwiek innego."
+      },
+      {
+        "title": "Rozdzielczość detektora wyznacza punkt odniesienia",
+        "body": "Druga liczba w oznaczeniu modelu to rozdzielczość detektora: 256, 384, 640 lub 1280 pikseli szerokości. Przy tym samym obiektywie detektor o wyższej rozdzielczości odwzorowuje więcej szczegółów w tym samym polu widzenia. Nie jest to jedyny czynnik, ale to on wyznacza ramy każdego innego porównania."
+      },
+      {
+        "title": "Długość obiektywu to kompromis między polem widzenia a zasięgiem",
+        "body": "Pierwsza liczba to ogniskowa w milimetrach: 10, 19, 25, 35, 50 lub 60 mm w tym wyborze. Krótsze obiektywy pokazują szersze pole widzenia, dłuższe umieszczają więcej pikseli na odległym obiekcie. Pole widzenia i powiększenie są podawane dla każdego modelu na AGM EU — nie są tu powtarzane, ponieważ należy je odczytać ze strony dokładnego SKU."
+      },
+      {
+        "title": "Dalmierz laserowy tylko wtedy, gdy potrzebna jest odległość",
+        "body": "Modele z oznaczeniem LRF w nazwie mają zintegrowany dalmierz laserowy. Jeśli zmierzona odległość nie wchodzi w zakres Twojego zastosowania, ta sama konfiguracja optyczna jest zwykle dostępna bez dalmierza w niższej cenie."
+      },
+      {
+        "title": "Cena i oszczędność to nie to samo pytanie",
+        "body": "Oszczędność 27% na urządzeniu za 1460 € to większa kwota bezwzględna niż oszczędność 22% na urządzeniu za 1575 €, ale oba mogą być dla Ciebie niewłaściwym urządzeniem. Sortuj według oszczędności, aby znaleźć największą obniżkę w ofercie; sortuj według ceny, aby najpierw wyznaczyć granicę budżetu, a następnie przeczytaj specyfikacje."
+      }
+    ],
+    "offerHeading": "Szczegóły oferty",
+    "offerBody": "Podane ceny dotyczą wybranych konfiguracji wymienionych na tej stronie. Wskazany okres promocji to 15 października – 31 grudnia 2026, lub do wyczerpania zapasów. Ceny zawierają 20% VAT zgodnie ze stroną oferty AGM. Dostępność, ostateczną cenę, wysyłkę, gwarancję oraz warunki zwrotu należy potwierdzić w AGM EU przed zakupem.",
+    "shippingStatement": "Aktualne koszty wysyłki i warunki dostawy znajdują się w AGM EU.",
+    "faqHeading": "Najczęściej zadawane pytania",
+    "faq": [
+      {
+        "q": "Kiedy kończy się oferta?",
+        "a": "Strona AGM podaje sezonowy okres oferty jako 15 października – 31 grudnia 2026, lub do wyczerpania zapasów. Przed prezentacją cen potwierdź, że oferta jest nadal aktywna."
+      },
+      {
+        "q": "Gdzie można złożyć zamówienie?",
+        "a": "Wybierz opcję „Zobacz produkt w AGM EU”, aby otworzyć odpowiednią stronę produktu. Zakup jest finalizowany w AGM EU."
+      },
+      {
+        "q": "Czy te ceny są ostateczne?",
+        "a": "Prezentowane tu ceny pochodzą ze strony oferty AGM. Aktualną dostępność, konfigurację, ostateczną cenę oraz warunki zakupu sprawdź na powiązanej stronie produktu w AGM EU."
+      },
+      {
+        "q": "Czy ten serwis jest prowadzony przez AGM?",
+        "a": "Ten serwis internetowy jest prowadzony przez [AFFILIATE LEGAL ENTITY] i jest autoryzowanym partnerem afiliacyjnym AGM. Zakupy produktów są finalizowane w AGM EU."
+      },
+      {
+        "q": "Gdzie znaleźć pełną specyfikację produktu?",
+        "a": "Otwórz odpowiednią stronę produktu w AGM EU, korzystając z linku do produktu na jego karcie."
+      },
+      {
+        "q": "Dlaczego niektórych modeli z oferty AGM nie ma na tej stronie?",
+        "a": "Ta strona zawiera wyłącznie ręczne monokulary termowizyjne oraz lornetki termowizyjne i cyfrowe. Urządzenia montowane na broni, systemy typu clip-on oraz celowniki termowizyjne prezentowane w innych częściach AGM EU są poza zakresem tej strony i celowo nie zostały tu uwzględnione."
+      },
+      {
+        "q": "Czy obsługujecie płatność, dostawę lub zwroty?",
+        "a": "Nie. Zamówienia, płatność, dostawę, gwarancję i zwroty obsługuje AGM EU na własnych warunkach."
+      }
+    ],
+    "aboutHeading": "O serwisie",
+    "aboutBody": "Ten serwis internetowy to autoryzowany serwis afiliacyjny AGM prowadzony przez [AFFILIATE LEGAL ENTITY]. Udostępnia informacje o produktach oraz ich porównania. Zamówienia i płatności są realizowane w AGM EU, zgodnie z warunkami AGM EU. Linki afiliacyjne są oznaczone i tagowane na potrzeby pomiaru.",
+    "navCompareTitle": "Porównaj modele",
+    "navCompareBody": "Wszystkie 17 wybranych modeli obok siebie, z detektorem, obiektywem, dalmierzem i oszczędnością dla każdego z nich.",
+    "navCompareKicker": "Obok siebie",
+    "navCompareCta": "Porównaj modele"
+  },
+  "campaign": {
+    "offerPeriod": "15 października – 31 grudnia 2026, lub do wyczerpania zapasów.",
+    "periodShort": "15 paź – 31 gru",
+    "vatNote": "Ceny zawierają 20% VAT zgodnie ze stroną oferty AGM."
+  },
+  "ui": {
+    "skip": "Przejdź do ofert",
+    "affiliateBadge": "Autoryzowany partner afiliacyjny AGM",
+    "langAria": "Język",
+    "disclosureLabel": "Informacja o programie afiliacyjnym.",
+    "disclosureMore": "Jak ta strona zarabia",
+    "termsLink": "Regulamin",
+    "offerNavAria": "Poznaj oferty AGM",
+    "shopSection": "Sklep: {title}",
+    "finderKicker": "Filtruj ofertę",
+    "fmtLabel": "Format urządzenia",
+    "fmtAll": "Wszystkie formaty",
+    "fmtMono": "Ręczny monokular termowizyjny",
+    "fmtBino": "Lornetka termowizyjna i cyfrowa",
+    "detLabel": "Rozdzielczość detektora",
+    "detAll": "Dowolna rozdzielczość",
+    "lrfLabel": "Dalmierz laserowy",
+    "lrfAll": "Dowolnie",
+    "lrfYes": "Z LRF",
+    "lrfNo": "Bez LRF",
+    "maxPrice": "Cena maksymalna",
+    "sortLabel": "Sortuj według",
+    "sortSource": "Kolejność oferty",
+    "sortSaving": "Największa oszczędność",
+    "sortPrice": "Najniższa aktualna cena",
+    "sortName": "Nazwa modelu",
+    "reset": "Wyczyść filtry",
+    "jumpToCards": "Zobacz je na kartach ofert powyżej ↑",
+    "finderFineprint": "Rozdzielczość detektora, długość obiektywu i dalmierz są odczytywane z oficjalnego oznaczenia modelu AGM. Powiększenie i pole widzenia są publikowane dla każdego SKU na AGM EU.",
+    "compareNote": "Zaznacz do trzech modeli, aby je porównać, lub pozostaw pola niezaznaczone, aby porównać wszystko, co jest aktualnie wyświetlane.",
+    "thModel": "Model",
+    "thFormat": "Format",
+    "thCurrent": "Cena aktualna",
+    "thPrevious": "Cena poprzednia",
+    "thSaving": "Oszczędność",
+    "thDetector": "Detektor",
+    "thLens": "Obiektyw",
+    "thLrf": "LRF",
+    "thSpecs": "Specyfikacja",
+    "specLink": "Zobacz stronę produktu AGM",
+    "compareFineprint": "Powiększenie, pole widzenia i parametry wyświetlacza nie są tu powtarzane, ponieważ należy je odczytać ze strony każdego konkretnego SKU. „Zobacz stronę produktu AGM” otwiera oficjalną specyfikację na AGM EU.",
+    "chooseKicker": "Poradnik wyboru",
+    "termsKicker": "Warunki",
+    "dtOfferPeriod": "Okres oferty",
+    "dtCurrency": "Waluta",
+    "ddCurrency": "EUR, z VAT",
+    "dtSeller": "Sprzedawca",
+    "ddSeller": "AGM EU — zamówienia, płatność, dostawa, zwroty i gwarancja są obsługiwane przez AGM EU",
+    "dtScope": "Zakres",
+    "ddScope": "Wyłącznie ręczne urządzenia termowizyjne — urządzenia montowane na broni nie są wymienione",
+    "faqKicker": "Pytania",
+    "aboutExtra": "Nazwy produktów, ceny i zdjęcia pochodzą z AGM Global Vision EU i są publikowane za zgodą AGM. Żadne stwierdzenie na tej stronie nie jest twierdzeniem o wydajności produktu; każda wartość techniczna należy do powiązanej strony produktu AGM EU.",
+    "footerText": "Autoryzowana strona afiliacyjna oferty AGM jesień i zima 2026. To nie jest sklep AGM EU.",
+    "footerAria": "Informacje prawne i kontakt",
+    "footerLegal": "© {year} {entity}. Niezależny serwis afiliacyjny; to nie jest sklep AGM EU. Podane ceny to ceny publikowane przez AGM EU i mogą się zmienić. Linki afiliacyjne są oznaczone parametrami kampanii na potrzeby pomiaru.",
+    "navPrivacy": "Polityka prywatności",
+    "navCookie": "Polityka plików cookie",
+    "navDisclosure": "Informacja o programie afiliacyjnym",
+    "navTerms": "Regulamin",
+    "navContact": "Kontakt",
+    "navSource": "Strona źródłowa AGM EU",
+    "compareLabel": "Porównaj",
+    "viewProduct": "Zobacz produkt w AGM EU",
+    "cardAria": "{name} — zobacz w AGM EU",
+    "savePill": "Oszczędzasz {amount} · {pct}%",
+    "groupCountOne": "w ofercie: {n}",
+    "groupCountMany": "w ofercie: {n}",
+    "savingUpTo": "Oszczędź do {amount}",
+    "countOne": "Wyświetlany model: {n}",
+    "countMany": "Wyświetlane modele: {n}",
+    "legalSkip": "Przejdź do treści polityki",
+    "legalBack": "← Powrót do ofert",
+    "legalUpdated": "Ostatnia aktualizacja: {date}",
+    "policyNavAria": "Zasady serwisu",
+    "legalFoot": "Pytania dotyczące tej strony? Napisz na adres {email}. W sprawie zamówień, dostawy, zwrotów i gwarancji skontaktuj się z AGM Global Vision EU — ten serwis nie sprzedaje produktów.",
+    "legalFootLink": "AGM Global Vision EU",
+    "aboutLabel": "Operator"
+  },
+  "sections": {
+    "agm-special-promotion": {
+      "kicker": "Promocja specjalna",
+      "title": "Oferty sezonowe",
+      "body": "Wybrane urządzenia optyczne termowizyjne i cyfrowe do polowań i obserwacji w cenach sezonowych.",
+      "validity": "15 października – 31 grudnia 2026, lub do wyczerpania zapasów",
+      "spotlightCta": "Zobacz oferty sezonowe",
+      "bannerAlt": "Promocja specjalna AGM — specjalne ceny na wybrane urządzenia optyczne termowizyjne i cyfrowe AGM"
+    },
+    "agm-stock-clearance": {
+      "kicker": "Wyprzedaż zapasów",
+      "title": "Wyprzedaż zapasów",
+      "body": "Pozostałe ręczne monokulary termowizyjne AGM w cenach specjalnych. Gdy model zostanie wyprzedany, oferta się kończy.",
+      "validity": "Od 15 października 2026, do wyczerpania zapasów",
+      "spotlightCta": "",
+      "bannerAlt": ""
+    }
+  },
+  "groupLabels": {
+    "monocular": "Monokulary termowizyjne",
+    "binocular": "Lornetki termowizyjne i cyfrowe"
+  },
+  "typeLabels": {
+    "monocular": "Ręczny monokular termowizyjny",
+    "binocular": "Lornetka termowizyjna i cyfrowa"
+  },
+  "typeShort": {
+    "monocular": "Monokular",
+    "binocular": "Lornetka"
+  },
+  "js": {
+    "countOne": "Wyświetlany model: {n}",
+    "countMany": "Wyświetlane modele: {n}",
+    "compareEmptyNote": "Zaznacz do trzech modeli, aby je porównać, lub pozostaw pola niezaznaczone, aby porównać wszystko, co jest aktualnie wyświetlane.",
+    "comparePinnedNote": "Porównujesz {n} {modelWord}. Odznacz pola, aby porównać wszystko, co jest aktualnie wyświetlane.",
+    "modelWordOne": "wybrany model",
+    "modelWordMany": "wybrane modele",
+    "imageFallback": "Zdjęcie produktu oczekuje na zatwierdzenie przez AGM",
+    "analyticsListName": "Oferty AGM jesień / zima 2026"
+  },
+  "pages": {
+    "privacy-policy": {
+      "kicker": "Informacje prawne",
+      "title": "Polityka prywatności",
+      "metaDescription": "Jak {siteName} przetwarza dane osobowe w serwisie {domain}: jakie dane są zbierane, w jakim celu, jak długo i jak realizować przysługujące prawa.",
+      "intro": "Niniejsza polityka wyjaśnia, co dzieje się z danymi osobowymi w momencie odwiedzenia serwisu {domain}. Ten serwis internetowy jest niezależnym serwisem afiliacyjnym prowadzonym przez {siteName}. Nie sprzedajemy produktów, nie przyjmujemy płatności i nie prowadzimy kont użytkowników, dlatego przetwarzamy bardzo niewiele danych osobowych — chcemy jednak precyzyjnie opisać je wszystkie.",
+      "blocks": [
+        {
+          "h2": "Kto jest administratorem danych",
+          "p": [
+            "Administratorem danych opisanych w niniejszej polityce jest {siteName}, operator serwisu {domain}. Kontakt: {email}. W sprawach dotyczących ochrony danych prosimy o pisanie na adres {privacyEmail}.",
+            "AGM Global Vision EU jest odrębną spółką. Jest sprzedawcą każdego produktu prezentowanego w tym serwisie oraz administratorem danych, które zbiera, gdy odwiedzają Państwo jego sklep, składają zamówienie, dokonują płatności lub uzgadniają dostawę i zwroty."
+          ]
+        },
+        {
+          "h2": "Jakie dane zbieramy podczas wizyty",
+          "p": [
+            "Nie wymagamy rejestracji, logowania ani wypełniania formularzy. Otrzymujemy wyłącznie dane przesyłane przez przeglądarkę oraz te wynikające z działań podejmowanych na stronie:"
+          ],
+          "list": [
+            "Dane techniczne żądania — adres IP, typ i wersja przeglądarki, system operacyjny, żądana strona, strona odsyłająca oraz godzina żądania. Nasz dostawca hostingu zapisuje je w celu udostępnienia strony, zapewnienia bezpieczeństwa serwisu i diagnozowania usterek.",
+            "Dane o interakcjach — informacje, które filtry i opcje porównania są używane oraz czy kliknięto link wychodzący do AGM Global Vision EU. Są one mierzone wewnątrz strony, na Państwa urządzeniu, i przekazywane do warstwy pomiarowej dopiero po zaakceptowaniu prośby o zgodę.",
+            "Korespondencja — wszelkie informacje zawarte w wiadomości e-mail skierowanej do nas, przechowywane w celu udzielenia odpowiedzi."
+          ]
+        },
+        {
+          "h2": "Czego nie zbieramy",
+          "p": [
+            "Nie zbieramy danych konta, haseł, danych płatności, adresów pocztowych, historii zamówień ani dokładnej lokalizacji. Nie stosujemy pikseli reklamowych, nie tworzymy profili między witrynami i nie sprzedajemy ani nie wynajmujemy danych osobowych nikomu."
+          ]
+        },
+        {
+          "h2": "Pliki cookie i pamięć lokalna",
+          "p": [
+            "Ten serwis nie ustawia plików cookie i nie zapisuje niczego w pamięci przeglądarki. Wybór dotyczący zgody pozostaje na otwartej stronie i jest ponownie pytany przy kolejnej wizycie. Pełne zestawienie znajduje się na stronie Polityka plików cookie."
+          ]
+        },
+        {
+          "h2": "Na jakiej podstawie przetwarzamy te dane",
+          "p": [
+            "W zakresie, w jakim przetwarzamy techniczne dane żądania, opieramy się na naszym prawnie uzasadnionym interesie polegającym na prowadzeniu bezpiecznego i funkcjonalnego serwisu oraz na ustaleniu, czy jego treść jest użyteczna. W zakresie, w jakim przekazujemy dane o interakcjach do warstwy pomiarowej, opieramy się na Państwa zgodzie, której można odmówić lub którą można w każdej chwili wycofać, nie tracąc dostępu do ofert.",
+            "Udzielenie odpowiedzi na wiadomość e-mail jest przetwarzaniem na Państwa żądanie, abyśmy mogli odpowiedzieć."
+          ]
+        },
+        {
+          "h2": "Linki afiliacyjne i sklep AGM",
+          "p": [
+            "Każdy link do produktu w tym serwisie prowadzi do oficjalnego sklepu AGM Global Vision EU i zawiera parametry kampanii, aby polecenie mogło zostać przypisane do nas. Parametry te identyfikują kampanię i miejsce na stronie; nie identyfikują Państwa osobiście.",
+            "Z chwilą opuszczenia tego serwisu i przejścia do sklepu AGM obowiązują zasady AGM. AGM może ustawiać własne pliki cookie, w tym analityczne oraz niezbędne do finalizacji zamówienia, i przetwarzać dane w własnych celach. Nie mamy dostępu do danych zbieranych przez AGM w związku z Państwa zamówieniem i nie możemy ich usunąć ani wyeksportować w Państwa imieniu."
+          ]
+        },
+        {
+          "h2": "Komu przekazujemy dane",
+          "p": [
+            "Nasz dostawca hostingu i sieci dostarczania treści przetwarza techniczne dane żądania na nasze polecenie. Jeżeli podłączona jest warstwa pomiarowa, dostawca pomiarów przetwarza objęte zgodą dane o interakcjach na nasze polecenie. Poza tymi podmiotami przetwarzającymi oraz poza przypadkami, w których jesteśmy prawnie zobowiązani do przekazania danych, dane nie są udostępniane.",
+            "Nie przekazujemy danych osobowych poza Europejski Obszar Gospodarczy. Gdyby któryś z podmiotów przetwarzających tego wymagał, oparlibyśmy się na decyzji stwierdzającej odpowiedni stopień ochrony lub na standardowych klauzulach umownych Komisji Europejskiej."
+          ]
+        },
+        {
+          "h2": "Jak długo przechowujemy dane",
+          "p": [
+            "Logi serwera przechowujemy przez krótki okres operacyjny, zazwyczaj trzydzieści dni, a następnie są usuwane lub agregowane. Objęte zgodą dane o interakcjach są przechowywane w formie zagregowanej do czternastu miesięcy. Wiadomości e-mail przechowujemy tak długo, jak jest to potrzebne do rozpatrzenia sprawy i wykazania, że ją rozpatrzyliśmy — zwykle nie dłużej niż dwa lata."
+          ]
+        },
+        {
+          "h2": "Prawa osób, których dane dotyczą",
+          "p": [
+            "Zgodnie z ogólnym rozporządzeniem o ochronie danych (RODO) przysługuje Państwu prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania oraz otrzymania przenośnej kopii danych dostarczonych przez Państwa. Mogą Państwo wnieść sprzeciw wobec przetwarzania opartego na prawnie uzasadnionym interesie oraz w każdej chwili wycofać zgodę. Prosimy o kontakt na adres {privacyEmail} — odpowiemy w ciągu miesiąca.",
+            "Jeżeli uznają Państwo, że przetwarzaliśmy Państwa dane niezgodnie z prawem, przysługuje Państwu prawo wniesienia skargi do organu nadzorczego w państwie członkowskim UE, w którym mają Państwo miejsce zamieszkania, miejsce pracy lub w którym doszło do domniemanego naruszenia. Skargę można również wnieść do organu w państwie członkowskim, w którym ma siedzibę operator. W większości przypadków pomocny jest wcześniejszy kontakt z nami."
+          ]
+        },
+        {
+          "h2": "Dzieci",
+          "p": [
+            "Ten serwis jest skierowany do osób dorosłych zainteresowanych sprzętem termowizyjnym do polowań, obserwacji przyrody, bezpieczeństwa i zastosowań plenerowych. Nie jest skierowany do dzieci i nie zbieramy świadomie ich danych. Jeżeli uznają Państwo, że dziecko przesłało nam dane osobowe, prosimy o kontakt — dane zostaną usunięte."
+          ]
+        },
+        {
+          "h2": "Bezpieczeństwo i zmiany",
+          "p": [
+            "Serwis jest udostępniany wyłącznie przez TLS, jest statyczny i wolny od skryptów zewnętrznych, co eliminuje większość typowych wektorów ataku. Żaden system nie jest doskonały, dlatego ograniczamy przechowywane dane do minimum opisanego powyżej.",
+            "W przypadku istotnej zmiany niniejszej polityki zaktualizujemy tę stronę oraz datę jej wersji. Prosimy o jej sprawdzenie, jeśli chcą Państwo dokładnie wiedzieć, co stanowi aktualna wersja."
+          ]
+        }
+      ]
+    },
+    "cookie-policy": {
+      "kicker": "Informacje prawne",
+      "title": "Polityka plików cookie",
+      "metaDescription": "{domain} nie ustawia plików cookie. Co to oznacza, co i gdzie jest przechowywane oraz jakie pliki cookie obowiązują po przejściu do sklepu AGM.",
+      "intro": "Ta strona wyjaśnia w prostych słowach sytuację dotyczącą plików cookie w serwisie {domain}. W skrócie: ten serwis nie ustawia plików cookie i nie zapisuje niczego w pamięci urządzenia. Szersze wyjaśnienie znajduje się poniżej.",
+      "blocks": [
+        {
+          "h2": "Pliki cookie, które ustawiamy",
+          "p": [
+            "Żadnych. Na żadnej stronie tego serwisu nie są tworzone pliki cookie własne i nie są zapisywane dane w localStorage, sessionStorage ani IndexedDB.",
+            "Ponieważ nie ustawiamy żadnych plików cookie, nie ma banera cookie do zamknięcia ani niczego, na co trzeba wyrazić zgodę, aby przeglądać serwis."
+          ]
+        },
+        {
+          "h2": "Co dzieje się z wybraną zgodą",
+          "p": [
+            "Prośba o zgodę na pomiar, którą mogą Państwo zobaczyć, dotyczy wyłącznie bieżącej wizyty. Odpowiedź jest przechowywana na stronie, dopóki jest ona otwarta, i nie jest zapisywana w przeglądarce, dlatego zostanie zadana ponownie przy kolejnej wizycie. Odmowa pozostawia całą stronę w pełni funkcjonalną, wraz z ofertami, filtrami i porównaniem."
+          ]
+        },
+        {
+          "h2": "Pomiary bez plików cookie",
+          "p": [
+            "Po zaakceptowaniu prośby strona rejestruje dwa zdarzenia — wyświetlenie strony oraz kliknięcie wychodzącego linku do produktu — i umieszcza je w warstwie pomiarowej działającej na stronie. Nie przekazuje ich do zewnętrznej sieci reklamowej, nie odczytuje ani nie zapisuje plików cookie i nie próbuje rozpoznać Państwa w innej witrynie. Jeżeli operator nie skonfigurował warstwy pomiarowej, zdarzenia pozostają na stronie i są usuwane po jej zamknięciu."
+          ]
+        },
+        {
+          "h2": "Pliki cookie osób trzecich, które mogą Państwo napotkać po kliknięciu",
+          "p": [
+            "Linki do produktów prowadzą do oficjalnego sklepu AGM Global Vision EU, który jest odrębnym operatorem. AGM ustawia tam własne pliki cookie — zazwyczaj w celu utrzymania koszyka, zapamiętania preferencji, pomiaru ruchu oraz zapewnienia bezpieczeństwa finalizacji zamówienia. Te pliki cookie podlegają politykom cookie i prywatności AGM, z którymi należy się zapoznać przed złożeniem zamówienia.",
+            "Nie mamy nad nimi kontroli ani dostępu do informacji, które zapisują o Państwu."
+          ]
+        },
+        {
+          "h2": "Pliki cookie pochodzące z samej treści",
+          "p": [
+            "Zdjęcia produktów i grafiki kampanii są udostępniane z tej domeny, więc ich wyświetlanie nie powoduje żądań do podmiotów trzecich ani nie tworzy plików cookie osób trzecich. Serwis nie ładuje żadnych czcionek, skryptów, ramek ani pikseli z innych domen."
+          ]
+        },
+        {
+          "h2": "Jak kontrolować pliki cookie w przeglądarce",
+          "p": [
+            "Pliki cookie można blokować lub usuwać w ustawieniach przeglądarki, a w większości przeglądarek można również poprosić o powiadomienie przed zapisaniem pliku cookie. Blokowanie plików cookie sklepu AGM może wpłynąć na działanie koszyka i finalizacji zamówienia. Strony pomocy przeglądarki opisują dokładne kroki dla danej wersji; usunięcie danych witryny usuwa także wszystko, co witryna zapisała o Państwu wcześniej."
+          ]
+        },
+        {
+          "h2": "Pytania",
+          "p": [
+            "W razie wątpliwości prosimy o kontakt na adres {email}, a w sprawach ochrony danych — na adres {privacyEmail}. Pozostałe informacje o przetwarzaniu danych zawiera nasza Polityka prywatności."
+          ]
+        }
+      ]
+    },
+    "affiliate-disclosure": {
+      "kicker": "Informacje prawne",
+      "title": "Informacja o programie afiliacyjnym",
+      "metaDescription": "{siteName} jest autoryzowanym partnerem afiliacyjnym AGM. Jak działa prowizja, czego nie zmienia i kto faktycznie sprzedaje produkt.",
+      "intro": "Ten serwis zarabia na poleceniach i ta strona dokładnie wyjaśnia, w jaki sposób. Została napisana tak, aby przeczytać ją w trzydzieści sekund, ponieważ informacja, której nikt nie czyta, nie jest informacją.",
+      "blocks": [
+        {
+          "h2": "Relacja w jednym akapicie",
+          "p": [
+            "{siteName} prowadzi serwis {domain} jako autoryzowany partner afiliacyjny AGM Global Vision EU. Gdy klikną Państwo link do produktu i sfinalizują zakup w sklepie AGM, AGM może wypłacić nam prowizję. Cena, którą Państwo płacą, jest taka sama jak przy bezpośrednim zakupie u AGM: polecenie nie powoduje dodatkowej opłaty i nie zmienia cen, rabatów ani warunków dostawy AGM."
+          ]
+        },
+        {
+          "h2": "Kto sprzedaje produkt",
+          "p": [
+            "Sprzedawcą każdego produktu prezentowanego na tej stronie jest AGM Global Vision EU. Umowa sprzedaży jest zawierana między Państwem a AGM. AGM obsługuje płatność, faktury, dostawę, zwroty, gwarancję oraz wsparcie dla konsumentów. Nie przyjmujemy zamówień, nie przyjmujemy płatności, nie posiadamy zapasów i nie wysyłamy towaru; nie możemy też zmienić zamówienia złożonego u AGM."
+          ]
+        },
+        {
+          "h2": "Jak oznaczane są linki",
+          "p": [
+            "Wychodzące linki do produktów zawierają parametry kampanii, które informują AGM, która kampania i które miejsce na stronie spowodowały wizytę. Identyfikują one kampanię i stronę, a nie Państwa jako osobę. Linki do AGM są oznaczone w kodzie strony jako sponsorowane, a żaden link nie przekierowuje automatycznie — o każdym kliknięciu decydują Państwo."
+          ]
+        },
+        {
+          "h2": "Jak wybierane są modele",
+          "p": [
+            "Modele na tej stronie to ręczne monokulary termowizyjne oraz lornetki termowizyjne i cyfrowe z oferty AGM na jesień i zimę 2026. Urządzenia optyczne montowane na broni są celowo wyłączone z tego serwisu. W ramach tego wyboru kolejność domyślnie odpowiada kolejności oferty AGM; filtry i tabela porównania pozwalają uszeregować modele według ceny, oszczędności, rozdzielczości detektora, obiektywu lub dalmierza.",
+            "Nie przyjmujemy opłat za wyższą pozycję, nie ukrywamy modelu, ponieważ generuje niższą prowizję, i nie wymyślamy specyfikacji. Każda wartość techniczna pochodzi ze strony produktu AGM, do której prowadzi link."
+          ]
+        },
+        {
+          "h2": "Informacje o produktach i ceny",
+          "p": [
+            "Nazwy, ceny, ceny poprzednie, oszczędności i zdjęcia pochodzą od AGM i są publikowane za zgodą AGM. Ceny się zmieniają; oferta trwa od 15 października do 31 grudnia 2026 lub do wyczerpania zapasów. Przed zakupem należy zawsze potwierdzić aktualną cenę, dostępność i specyfikację na stronie produktu AGM."
+          ]
+        },
+        {
+          "h2": "Czym ten serwis nie jest",
+          "p": [
+            "Nie jesteśmy AGM, nie wypowiadamy się w imieniu AGM i nie jest to sklep AGM. To niezależny przewodnik po jednej kampanii. Nic na tej stronie nie stanowi twierdzenia o wydajności produktu, gwarancji ani obietnicy, że urządzenie nadaje się do określonego zastosowania; nie jest to również porada prawna, dotycząca bezpieczeństwa ani łowiecka. Należy postępować zgodnie z instrukcjami producenta oraz przepisami prawa obowiązującymi w miejscu użytkowania urządzenia."
+          ]
+        },
+        {
+          "h2": "Pytania dotyczące niniejszej informacji",
+          "p": [
+            "Prosimy o kontakt na adres {email}. Jeżeli chcą Państwo wiedzieć, jak strona zarabia, zanim z niej skorzystają, jest to uzasadnione pytanie i na nie odpowiemy."
+          ]
+        }
+      ]
+    },
+    "terms-and-conditions": {
+      "kicker": "Informacje prawne",
+      "title": "Regulamin",
+      "metaDescription": "Warunki korzystania z serwisu {domain}, w tym dokładność informacji o ofercie, własność intelektualna, odpowiedzialność oraz prawa konsumentów.",
+      "intro": "Niniejszy regulamin określa zasady korzystania z serwisu {domain}. Korzystając z serwisu, akceptują Państwo jego postanowienia. Dotyczą one wyłącznie tego serwisu — zakup każdego produktu podlega warunkom AGM Global Vision EU.",
+      "blocks": [
+        {
+          "h2": "Czym jest ten serwis",
+          "p": [
+            "{domain} to serwis informacyjno-porównawczy prowadzony przez {siteName}. Prezentuje ręczne urządzenia termowizyjne z oferty AGM Global Vision EU na jesień i zimę 2026, wraz z cenami i linkami do oficjalnych stron produktów AGM.",
+            "Nie jest to sklep AGM, nie jest to sklep internetowy i nie zawiera umów sprzedaży."
+          ]
+        },
+        {
+          "h2": "Zamówienia, płatność i dostawa",
+          "p": [
+            "Każdy zakup odbywa się w serwisie AGM Global Vision EU. Ceny, dostępność, dostawę, metody płatności, zwroty, gwarancję oraz serwis posprzedażowy ustala i realizuje wyłącznie AGM, na podstawie własnych warunków. Wszelkie roszczenia dotyczące zakupionego produktu należy zgłaszać do AGM."
+          ]
+        },
+        {
+          "h2": "Dokładność informacji",
+          "p": [
+            "Publikujemy informacje o ofercie udostępnione przez AGM i staramy się je aktualizować, jednak ceny i stany magazynowe zmieniają się bez powiadomienia, a oferta może zakończyć się lub zostać wycofana wcześniej. Wartość podana na tej stronie może więc być nieaktualna w chwili jej czytania.",
+            "Wiążące są informacje prezentowane na stronie produktu AGM w momencie finalizacji zamówienia. Z tego powodu specyfikacje nie są tu szczegółowo powtarzane; gdy dana wartość techniczna ma znaczenie, należy skorzystać z linku i przeczytać stronę producenta."
+          ]
+        },
+        {
+          "h2": "Dozwolone korzystanie",
+          "p": [
+            "Mogą Państwo czytać, drukować i udostępniać strony do własnego użytku prywatnego i niekomercyjnego. Zabronione jest masowe pobieranie lub ponowne publikowanie treści, tworzenie kopii lustrzanej serwisu ani wykorzystywanie treści do szkolenia lub zapełniania konkurencyjnej bazy danych produktów bez naszej pisemnej zgody. Zautomatyzowany dostęp, który pogarsza działanie serwisu dla innych użytkowników, jest niedozwolony."
+          ]
+        },
+        {
+          "h2": "Własność intelektualna",
+          "p": [
+            "Nazwy produktów, oznaczenia modeli, ceny oraz zdjęcia produktów i kampanii należą do AGM Global Vision EU i są publikowane za zgodą AGM. AGM i logo AGM są znakami towarowymi ich właściciela. Projekt stron, ich struktura, opis tekstowy oraz narzędzia porównawcze w tym serwisie należą do {siteName}.",
+            "Nic w tym serwisie nie udziela licencji na znaki towarowe ani materiały graficzne AGM poza możliwością przeczytania strony."
+          ]
+        },
+        {
+          "h2": "Linki do innych serwisów",
+          "p": [
+            "Linki wychodzące prowadzą do witryn, nad którymi nie sprawujemy kontroli. Nie odpowiadamy za ich treść, dostępność ani praktyki w zakresie danych. Link nie oznacza akceptacji wszystkiego, co publikuje witryna osoby trzeciej."
+          ]
+        },
+        {
+          "h2": "Dostępność i odpowiedzialność",
+          "p": [
+            "Dążymy do tego, aby serwis był dostępny i poprawny, jednak jest udostępniany w stanie, w jakim się znajduje. W zakresie dopuszczalnym przez prawo nie odpowiadamy za szkody pośrednie ani następcze, ani za szkody wynikające z oparcia się na cenie lub informacji o dostępności, która zmieniła się po stronie sprzedawcy.",
+            "Żadne postanowienie niniejszego regulaminu nie ogranicza odpowiedzialności, której nie można ograniczyć prawnie, w tym odpowiedzialności za śmierć lub uszkodzenie ciała spowodowane zaniedbaniem, ani ustawowych praw konsumenta."
+          ]
+        },
+        {
+          "h2": "Prawa konsumenta i spory",
+          "p": [
+            "Jeżeli są Państwo konsumentem w Unii Europejskiej, do zakupu u AGM mają zastosowanie bezwzględnie obowiązujące przepisy o ochronie konsumentów, których niniejszy regulamin nie może wyłączyć. Spór dotyczący zakupionego produktu jest sprawą między Państwem a AGM i stosuje się procedurę reklamacyjną AGM.",
+            "W przypadku reklamacji dotyczącej samego serwisu — jego treści, niedziałającego linku, błędu w powtórzonej przez nas cenie — prosimy o kontakt na adres {email}; zgłoszenie zostanie rozpatrzone. Konsumenci w UE mogą również skorzystać z krajowego organu właściwego do spraw alternatywnego rozstrzygania sporów."
+          ]
+        },
+        {
+          "h2": "Zmiany i prawo właściwe",
+          "p": [
+            "Możemy aktualizować niniejszy regulamin w miarę zmian oferty lub serwisu; obowiązuje wersja opublikowana na tej stronie. Jeżeli któreś postanowienie okaże się niewykonalne, pozostałe pozostają w mocy.",
+            "Niniejszy regulamin podlega prawu Unii Europejskiej oraz prawu państwa członkowskiego, w którym ma siedzibę operator, bez uszczerbku dla bezwzględnie obowiązujących przepisów o ochronie konsumentów obowiązujących w kraju Państwa zamieszkania."
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "kicker": "Kontakt",
+      "title": "Kontakt",
+      "metaDescription": "Jak skontaktować się z {siteName} w sprawie tego serwisu oraz gdzie zgłaszać sprawy zamówień, dostawy, zwrotów i gwarancji produktów AGM.",
+      "intro": "Ten serwis prowadzi niewielki zespół, a wiadomości e-mail trafiają bezpośrednio do nas. Poniżej wskazujemy, do kogo napisać w zależności od sprawy.",
+      "blocks": [
+        {
+          "h2": "Ogólne pytania dotyczące tego serwisu",
+          "p": [
+            "Prosimy o kontakt na adres {email}. Dotyczy to treści strony, ceny lub modelu, które wydają się nieprawidłowe, niedziałającego linku, sugestii albo pytania o ofertę w naszym przedstawieniu.",
+            "Zwykle odpowiadamy w ciągu dwóch dni roboczych. Jeśli wiadomość dotyczy konkretnego modelu, prosimy o podanie pełnego oznaczenia — na przykład AGM Taipan V2 19-384 — abyśmy mogli szybko go odnaleźć."
+          ]
+        },
+        {
+          "h2": "Wnioski dotyczące ochrony danych",
+          "p": [
+            "Prosimy o kontakt na adres {privacyEmail}, aby zażądać dostępu do swoich danych, ich sprostowania lub usunięcia, wnieść sprzeciw wobec przetwarzania albo wycofać udzieloną zgodę. Odpowiadamy w ciągu miesiąca, zgodnie z wymogami RODO. Polityka prywatności wyjaśnia, jakie dane przechowujemy."
+          ]
+        },
+        {
+          "h2": "Zamówienia, dostawa, zwroty i gwarancja",
+          "p": [
+            "Nie możemy w tych sprawach pomóc, ponieważ nie sprzedajemy produktów. Każde zamówienie jest składane u AGM Global Vision EU i przez nią realizowane. Prosimy zachować potwierdzenie zamówienia i kontaktować się z obsługą klienta AGM za pośrednictwem sklepu, w którym dokonano zakupu: tylko ten podmiot może zbadać sprawę płatności, przesyłki, zwrotu lub naprawy.",
+            "Prosimy nie przesyłać numerów zamówień, danych płatności ani dokumentów tożsamości na wskazane powyżej adresy — nie są one potrzebne w sprawie pytania o ten serwis, a wolimy ich nie przechowywać."
+          ]
+        },
+        {
+          "h2": "Program afiliacyjny, współpraca i media",
+          "p": [
+            "W sprawie pytania o relację afiliacyjną, propozycji współpracy lub prośby o ponowne wykorzystanie materiałów z tego serwisu prosimy o wiadomość na adres {email} z krótkim opisem — przekażemy ją właściwej osobie."
+          ]
+        },
+        {
+          "h2": "Adres pocztowy",
+          "p": [
+            "Adres pocztowy operatora jest udostępniany na żądanie w celu prowadzenia formalnej korespondencji oraz obsługi zapytań konsumentów; prosimy o kontakt z adresu e-mail, na który ma zostać przesłana odpowiedź. Ten serwis jest publikacją wyłącznie internetową i nie przyjmuje odwiedzających ani zwrotów."
+          ]
+        },
+        {
+          "h2": "Zanim napiszą Państwo",
+          "p": [
+            "Strony Polityka prywatności, Polityka plików cookie, Informacja o programie afiliacyjnym oraz Regulamin odpowiadają na większość pytań o działanie serwisu i sposób zarabiania. Jeżeli pytanie dotyczy samej oferty AGM, wiążącym źródłem jest oficjalna strona oferty AGM, do której link znajduje się w tym serwisie."
+          ]
+        }
+      ]
+    }
+  },
+  "pageNav": {
+    "privacy-policy": "Polityka prywatności",
+    "cookie-policy": "Polityka plików cookie",
+    "affiliate-disclosure": "Informacja o programie afiliacyjnym",
+    "terms-and-conditions": "Regulamin",
+    "contact": "Kontakt"
+  },
+  "updated": "1 grudnia 2026"
+}

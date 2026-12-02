@@ -1,0 +1,529 @@
+{
+  "code": "de",
+  "htmlLang": "de",
+  "hreflang": "de",
+  "ogLocale": "de_DE",
+  "intlLocale": "de-DE",
+  "prefix": "/de",
+  "path": "/de",
+  "label": "Deutsch",
+  "shortLabel": "DE",
+  "copy": {
+    "title": "AGM Herbst- & Winter-Angebote 2026: Bis zu €670 sparen bei ausgewählten Optiken",
+    "metaDescription": "Vergleichen Sie ausgewählte handgeführte AGM-Wärmebildmonokulare und Wärmebildferngläser zu Saisonpreisen. Prüfen Sie Modelldetails und aktuelle Verfügbarkeit und wechseln Sie dann zum Kauf zu AGM EU.",
+    "ogTitle": "AGM Herbst- & Winter-Angebote 2026: Bis zu €670 sparen bei ausgewählten Optiken",
+    "ogDescription": "Vergleichen Sie ausgewählte handgeführte AGM-Wärmebildmonokulare und Wärmebildferngläser zu Saisonpreisen. Prüfen Sie Modelldetails und aktuelle Verfügbarkeit und wechseln Sie dann zum Kauf zu AGM EU.",
+    "h1": "AGM Herbst- & Winter-Angebote 2026: Bis zu €670 sparen bei ausgewählten Optiken",
+    "heroIntro": "Sonderpreise auf ausgewählte AGM-Optiken für Jagd und Beobachtung.",
+    "intro": "Ausgewählte handgeführte AGM-Wärmebildmonokulare sowie Wärmebild- und Digitalferngläser zu Sonderpreisen vom 15. Oktober bis 31. Dezember 2026. Wählen Sie Ihre Optik, prüfen Sie die Ersparnis auf jeder Karte und wechseln Sie dann für Verfügbarkeit und Kauf zu AGM EU.",
+    "heroKicker": "AGM Global Vision · Herbst / Winter 2026",
+    "heroHeadline": "Bereit für<br>die Saison.",
+    "heroDates": "15. Oktober – 31. Dezember 2026, solange der Vorrat reicht.",
+    "heroAlt": "AGM Global Vision Herbst und Winter 2026. Bereit für die Saison. Sonderpreise auf ausgewählte AGM-Optiken für Jagd und Beobachtung. 15. Oktober – 31. Dezember 2026, solange der Vorrat reicht.",
+    "disclosureFull": "Diese Website wird von [AFFILIATE LEGAL ENTITY] betrieben, einem autorisierten Affiliate von AGM. Wir stellen Produktinformationen und Vergleiche bereit. Wenn Sie „Produkt bei AGM EU ansehen“ wählen, verlassen Sie diese Website und wechseln zu AGM EU. Kauf, Zahlung, Lieferung, Rücksendungen und die geltenden Verkäuferbedingungen werden von AGM EU abgewickelt. Für qualifizierte Käufe erhalten wir möglicherweise eine Affiliate-Provision. Das ändert den von AGM EU angezeigten Preis nicht.",
+    "disclosureLine": "Autorisierter AGM-Affiliate. Käufe werden auf AGM EU abgeschlossen.",
+    "finderHeading": "Angebotsfinder",
+    "finderIntro": "Filtern Sie nach Geräteformat, Detektorauflösung und Höchstpreis. Die Filter lesen ausschließlich die offizielle Modellbezeichnung und den veröffentlichten Angebotspreis.",
+    "compareHeading": "Modelle vergleichen",
+    "compareIntro": "Vergleichen Sie die verfügbaren Konfigurationen anhand ihrer veröffentlichten technischen Daten Seite an Seite. Die richtige Wahl hängt von den Funktionen ab, die Sie benötigen, und vom Budget, das Sie festgelegt haben. Öffnen Sie vor dem Kauf die AGM EU-Produktseite, um die vollständigen technischen Daten und die aktuelle Verfügbarkeit zu prüfen.",
+    "chooseHeading": "So wählen Sie ein Modell",
+    "chooseIntro": "Beginnen Sie mit dem Geräteformat und der Art, wie Sie das Gerät nutzen möchten. Vergleichen Sie, soweit angegeben, Detektorauflösung, Objektivdaten, Vergrößerung, Sehfeld, Display und die Verfügbarkeit eines Entfernungsmessers. Diese Angaben unterscheiden sich je Modell; nutzen Sie daher das Vergleichswerkzeug für eine erste Vorauswahl und prüfen Sie alle Details auf der offiziellen AGM EU-Produktseite.",
+    "choosePoints": [
+      {
+        "title": "Zuerst das Format",
+        "body": "Ein Monokular ist ein Gerät für ein Auge: kleiner, leichter und die übliche Wahl für das Absuchen mit einer Hand. Ein Wärmebild- und Digitalfernglas verbindet einen Wärmebildkanal mit einem digitalen Kanal und wird mit beiden Händen gehalten. Entscheiden Sie sich für das Format, bevor Sie irgendetwas anderes vergleichen."
+      },
+      {
+        "title": "Die Detektorauflösung setzt den Ausgangspunkt",
+        "body": "Die zweite Zahl in jeder Modellbezeichnung ist die Detektorauflösung: 256, 384, 640 oder 1280 Pixel Breite. Bei gleichem Objektiv löst ein Detektor mit höherer Auflösung über dasselbe Sehfeld mehr Details auf. Das ist nicht der einzige Faktor, aber derjenige, der jeden weiteren Vergleich rahmt."
+      },
+      {
+        "title": "Objektivlänge tauscht Sehfeld gegen Reichweite",
+        "body": "Die erste Zahl ist die Brennweite in Millimetern: 10, 19, 25, 35, 50 oder 60 mm in dieser Auswahl. Kürzere Objektive zeigen ein weiteres Sehfeld, längere Objektive legen mehr Pixel auf ein entferntes Motiv. Sehfeld und Vergrößerung werden je Modell auf AGM EU veröffentlicht – sie werden hier nicht wiedergegeben, weil sie von der Seite der exakten SKU gelesen werden müssen."
+      },
+      {
+        "title": "Laserentfernungsmesser, nur wenn Sie eine Distanz brauchen",
+        "body": "Modelle mit LRF in der Bezeichnung enthalten einen integrierten Laserentfernungsmesser. Wenn eine gemessene Entfernung für Ihren Einsatzzweck keine Rolle spielt, ist die gleiche optische Konfiguration in der Regel günstiger ohne ihn erhältlich."
+      },
+      {
+        "title": "Preis und Ersparnis sind nicht dieselbe Frage",
+        "body": "Eine Ersparnis von 27 % bei einem Gerät für €1.460 ist ein größerer absoluter Rabatt als eine Ersparnis von 22 % bei einem Gerät für €1.575, doch beide können für Sie das falsche Gerät sein. Sortieren Sie nach Ersparnis, um den tiefsten Abschlag im Angebot zu finden; sortieren Sie nach Preis, um zuerst Ihre Budgetgrenze zu finden, und lesen Sie dann die technischen Daten."
+      }
+    ],
+    "offerHeading": "Angebotsdetails",
+    "offerBody": "Die angezeigten Preise gelten für die auf dieser Seite aufgeführten ausgewählten Konfigurationen. Der angegebene Aktionszeitraum ist der 15. Oktober – 31. Dezember 2026 oder solange der Vorrat reicht. Die Preise enthalten 20 % MwSt. gemäß der AGM-Angebotsseite. Verfügbarkeit, Endpreis, Versand, Gewährleistung und Rückgabebedingungen sind vor dem Kauf auf AGM EU zu bestätigen.",
+    "shippingStatement": "Aktuelle Versandkosten und Lieferbedingungen finden Sie bei AGM EU.",
+    "faqHeading": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Wann endet das Angebot?",
+        "a": "Die AGM-Seite nennt als Aktionszeitraum den 15. Oktober – 31. Dezember 2026 oder solange der Vorrat reicht. Bestätigen Sie, dass das Angebot noch aktiv ist, bevor Sie die Preise ausspielen."
+      },
+      {
+        "q": "Wo gebe ich eine Bestellung auf?",
+        "a": "Wählen Sie „Produkt bei AGM EU ansehen“, um die entsprechende Produktseite zu öffnen. Der Kauf wird auf AGM EU abgeschlossen."
+      },
+      {
+        "q": "Sind diese Preise endgültig?",
+        "a": "Die hier angezeigten Preise stammen von der AGM-Angebotsseite. Prüfen Sie die verlinkte AGM EU-Produktseite auf aktuelle Verfügbarkeit, Konfiguration, Endpreis und Kaufbedingungen."
+      },
+      {
+        "q": "Wird diese Website von AGM betrieben?",
+        "a": "Diese Website wird von [AFFILIATE LEGAL ENTITY] betrieben und ist ein autorisierter Affiliate von AGM. Produktkäufe werden auf AGM EU abgeschlossen."
+      },
+      {
+        "q": "Wo finde ich die vollständigen technischen Daten?",
+        "a": "Öffnen Sie die betreffende Produktseite auf AGM EU über den Produktlink auf der jeweiligen Karte."
+      },
+      {
+        "q": "Warum sind einige Modelle aus dem Angebot von AGM hier nicht aufgeführt?",
+        "a": "Diese Seite führt ausschließlich handgeführte Wärmebildmonokulare sowie Wärmebild- und Digitalferngläser auf. Waffenmontierte Geräte, Aufsatzsysteme und Wärmebildzielfernrohre, die an anderer Stelle auf AGM EU gezeigt werden, liegen außerhalb des Umfangs dieser Seite und sind bewusst nicht enthalten."
+      },
+      {
+        "q": "Wickeln Sie Zahlung, Lieferung oder Rücksendungen ab?",
+        "a": "Nein. Bestellungen, Zahlung, Lieferung, Gewährleistung und Rücksendungen werden von AGM EU nach deren eigenen Bedingungen abgewickelt."
+      }
+    ],
+    "aboutHeading": "Über uns",
+    "aboutBody": "Diese Website ist eine autorisierte Affiliate-Website von AGM, betrieben von [AFFILIATE LEGAL ENTITY]. Sie stellt Produktinformationen und Vergleiche bereit. Bestellungen und Zahlungen werden auf AGM EU nach den Bedingungen von AGM EU abgeschlossen. Affiliate-Links sind gekennzeichnet und zur Messung getaggt.",
+    "navCompareTitle": "Modelle vergleichen",
+    "navCompareBody": "Alle 17 ausgewählten Modelle Seite an Seite – mit Detektor, Objektiv, Entfernungsmesser und der jeweiligen Ersparnis.",
+    "navCompareKicker": "Seite an Seite",
+    "navCompareCta": "Modelle vergleichen"
+  },
+  "campaign": {
+    "offerPeriod": "15. Oktober – 31. Dezember 2026, solange der Vorrat reicht.",
+    "periodShort": "15. Okt. – 31. Dez.",
+    "vatNote": "Die Preise enthalten 20 % MwSt. gemäß der AGM-Angebotsseite."
+  },
+  "ui": {
+    "skip": "Zu den Angeboten springen",
+    "affiliateBadge": "Autorisierter AGM-Affiliate",
+    "langAria": "Sprache",
+    "disclosureLabel": "Affiliate-Offenlegung.",
+    "disclosureMore": "Wie diese Seite Geld verdient",
+    "termsLink": "Allgemeine Geschäftsbedingungen",
+    "offerNavAria": "AGM-Angebote entdecken",
+    "shopSection": "{title} entdecken",
+    "finderKicker": "Angebot filtern",
+    "fmtLabel": "Geräteformat",
+    "fmtAll": "Alle Formate",
+    "fmtMono": "Handgeführtes Wärmebildmonokular",
+    "fmtBino": "Wärmebild- & Digitalfernglas",
+    "detLabel": "Detektorauflösung",
+    "detAll": "Alle Auflösungen",
+    "lrfLabel": "Laserentfernungsmesser",
+    "lrfAll": "Alle",
+    "lrfYes": "Mit LRF",
+    "lrfNo": "Ohne LRF",
+    "maxPrice": "Höchstpreis",
+    "sortLabel": "Sortieren nach",
+    "sortSource": "Angebotsreihenfolge",
+    "sortSaving": "Größte Ersparnis",
+    "sortPrice": "Niedrigster aktueller Preis",
+    "sortName": "Modellname",
+    "reset": "Filter zurücksetzen",
+    "jumpToCards": "In den Angebotskarten oben ansehen ↑",
+    "finderFineprint": "Detektorauflösung, Objektivlänge und Entfernungsmesser werden aus der offiziellen AGM-Modellbezeichnung gelesen. Vergrößerung und Sehfeld werden je SKU auf AGM EU veröffentlicht.",
+    "compareNote": "Wählen Sie bis zu drei Modelle zum Vergleich aus oder lassen Sie die Kästchen leer, um alle derzeit angezeigten Modelle zu vergleichen.",
+    "thModel": "Modell",
+    "thFormat": "Format",
+    "thCurrent": "Aktueller Preis",
+    "thPrevious": "Vorheriger Preis",
+    "thSaving": "Ersparnis",
+    "thDetector": "Detektor",
+    "thLens": "Objektiv",
+    "thLrf": "LRF",
+    "thSpecs": "Technische Daten",
+    "specLink": "AGM-Produktseite ansehen",
+    "compareFineprint": "Vergrößerung, Sehfeld und Displaydaten werden hier nicht wiedergegeben, weil sie von der Seite der jeweiligen exakten SKU gelesen werden müssen. „AGM-Produktseite ansehen“ öffnet die offiziellen technischen Daten auf AGM EU.",
+    "chooseKicker": "Auswahlhilfe",
+    "termsKicker": "Konditionen",
+    "dtOfferPeriod": "Angebotszeitraum",
+    "dtCurrency": "Währung",
+    "ddCurrency": "EUR, inkl. MwSt.",
+    "dtSeller": "Verkäufer",
+    "ddSeller": "AGM EU – Bestellungen, Zahlung, Lieferung, Rücksendungen und Gewährleistung werden von AGM EU abgewickelt",
+    "dtScope": "Umfang",
+    "ddScope": "Nur handgeführte Wärmebildtechnik – waffenmontierte Geräte sind nicht aufgeführt",
+    "faqKicker": "Fragen",
+    "aboutExtra": "Produktnamen, Preise und Bilder stammen von AGM Global Vision EU und werden mit Genehmigung von AGM wiedergegeben. Nichts auf dieser Seite ist eine Aussage zur Produktleistung; jede technische Angabe gehört zur verlinkten AGM EU-Produktseite.",
+    "footerText": "Autorisierte Affiliate-Seite für das AGM Herbst- & Winter-Angebot 2026. Nicht der AGM EU-Store.",
+    "footerAria": "Rechtliches und Kontakt",
+    "footerLegal": "© {year} {entity}. Unabhängige Affiliate-Website; nicht der AGM EU-Store. Die angezeigten Preise sind die von AGM EU veröffentlichten Preise und können sich ändern. Affiliate-Links sind zur Messung mit Kampagnenparametern getaggt.",
+    "navPrivacy": "Datenschutzerklärung",
+    "navCookie": "Cookie-Richtlinie",
+    "navDisclosure": "Affiliate-Offenlegung",
+    "navTerms": "Allgemeine Geschäftsbedingungen",
+    "navContact": "Kontakt",
+    "navSource": "Quellseite bei AGM EU",
+    "compareLabel": "Vergleichen",
+    "viewProduct": "Produkt bei AGM EU ansehen",
+    "cardAria": "{name} – bei AGM EU ansehen",
+    "savePill": "{amount} sparen · {pct} %",
+    "groupCountOne": "{n} Modell",
+    "groupCountMany": "{n} Modelle",
+    "savingUpTo": "Bis zu {amount} sparen",
+    "countOne": "{n} Modell angezeigt",
+    "countMany": "{n} Modelle angezeigt",
+    "legalSkip": "Zum Richtlinientext springen",
+    "legalBack": "← Zurück zu den Angeboten",
+    "legalUpdated": "Zuletzt aktualisiert am {date}",
+    "policyNavAria": "Website-Richtlinien",
+    "legalFoot": "Fragen zu dieser Seite? Schreiben Sie an {email}. Für Bestellungen, Lieferung, Rücksendungen und Gewährleistung wenden Sie sich an AGM Global Vision EU – diese Website verkauft die Produkte nicht.",
+    "legalFootLink": "AGM Global Vision EU",
+    "aboutLabel": "Betreiber"
+  },
+  "sections": {
+    "agm-special-promotion": {
+      "kicker": "Sonderaktion",
+      "title": "Saisonangebote",
+      "body": "Ausgewählte Wärmebild- und Digitaloptiken für Jagd und Beobachtung zu Saisonpreisen.",
+      "validity": "15. Oktober – 31. Dezember 2026, solange der Vorrat reicht",
+      "spotlightCta": "Die Saisonangebote ansehen",
+      "bannerAlt": "AGM Sonderaktion – Sonderpreise auf ausgewählte AGM-Wärmebild- und Digitaloptiken"
+    },
+    "agm-stock-clearance": {
+      "kicker": "Restbestände",
+      "title": "Abverkauf",
+      "body": "Verbleibende handgeführte AGM-Wärmebildmonokulare zu Sonderpreisen. Sobald ein Modell ausverkauft ist, endet das Angebot.",
+      "validity": "Ab 15. Oktober 2026, solange der Vorrat reicht",
+      "spotlightCta": "",
+      "bannerAlt": ""
+    }
+  },
+  "groupLabels": {
+    "monocular": "Wärmebildmonokulare",
+    "binocular": "Wärmebild- & Digitalferngläser"
+  },
+  "typeLabels": {
+    "monocular": "Handgeführtes Wärmebildmonokular",
+    "binocular": "Wärmebild- & Digitalfernglas"
+  },
+  "typeShort": {
+    "monocular": "Monokular",
+    "binocular": "Fernglas"
+  },
+  "js": {
+    "countOne": "{n} Modell angezeigt",
+    "countMany": "{n} Modelle angezeigt",
+    "compareEmptyNote": "Wählen Sie bis zu drei Modelle zum Vergleich aus oder lassen Sie die Kästchen leer, um alle derzeit angezeigten Modelle zu vergleichen.",
+    "comparePinnedNote": "Vergleich von {n} ausgewählten {modelWord}. Leeren Sie die Kästchen, um alle derzeit angezeigten Modelle zu vergleichen.",
+    "modelWordOne": "Modell",
+    "modelWordMany": "Modelle",
+    "imageFallback": "Produktbild ausstehend – Freigabe durch AGM",
+    "analyticsListName": "AGM Herbst-/Winter-Angebote 2026"
+  },
+  "pages": {
+    "privacy-policy": {
+      "kicker": "Rechtliches",
+      "title": "Datenschutzerklärung",
+      "metaDescription": "Wie {siteName} personenbezogene Daten auf {domain} verarbeitet: welche Daten erhoben werden, warum, wie lange und wie Sie Ihre Rechte ausüben.",
+      "intro": "Diese Erklärung beschreibt, was mit personenbezogenen Daten geschieht, wenn Sie {domain} besuchen. Diese Website ist eine unabhängige Affiliate-Website, betrieben von {siteName}. Wir verkaufen keine Produkte, nehmen keine Zahlungen entgegen und führen keine Benutzerkonten; deshalb verarbeiten wir nur sehr wenige personenbezogene Daten – möchten aber alle davon genau darstellen.",
+      "blocks": [
+        {
+          "h2": "Wer für Ihre Daten verantwortlich ist",
+          "p": [
+            "{siteName}, Betreiber von {domain}, ist Verantwortlicher für die in dieser Erklärung beschriebenen Daten. Sie erreichen uns unter {email}. In allen Angelegenheiten des Datenschutzes schreiben Sie an {privacyEmail}.",
+            "AGM Global Vision EU ist ein separates Unternehmen. Es ist Verkäufer aller auf dieser Website gezeigten Produkte und Verantwortlicher für die Daten, die es erhebt, wenn Sie seinen Store besuchen, eine Bestellung aufgeben, bezahlen oder Lieferung und Rücksendung veranlassen."
+          ]
+        },
+        {
+          "h2": "Welche Daten wir bei Ihrem Besuch erheben",
+          "p": [
+            "Wir verlangen weder Registrierung noch Anmeldung oder Formular. Die Daten, die wir erhalten, beschränken sich auf das, was Ihr Browser übermittelt, und auf das, was Sie auf der Seite tun:"
+          ],
+          "list": [
+            "Technische Anfragedaten – IP-Adresse, Browsertyp und -version, Betriebssystem, die angeforderte Seite, die verweisende Seite und der Zeitpunkt der Anfrage. Unser Hosting-Anbieter protokolliert diese Daten, um die Seite auszuliefern, die Website sicher zu halten und Störungen zu diagnostizieren.",
+            "Interaktionsdaten – welche Filter und Vergleichsoptionen genutzt werden und ob ein ausgehender Link zu AGM Global Vision EU angeklickt wurde. Dies wird innerhalb der Seite auf Ihrem Gerät gemessen und erst an eine Messschicht weitergegeben, nachdem Sie die Einwilligungsabfrage angenommen haben.",
+            "Korrespondenz – alles, was Sie in einer E-Mail an uns mitteilen; wir speichern es, um Ihnen antworten zu können."
+          ]
+        },
+        {
+          "h2": "Welche Daten wir nicht erheben",
+          "p": [
+            "Keine Kontodaten, keine Passwörter, keine Zahlungsdaten, keine Postanschriften, keine Bestellhistorie und keinen genauen Standort. Wir setzen keine Werbe-Pixel ein, erstellen keine websiteübergreifenden Profile und verkaufen oder vermieten personenbezogene Daten an niemanden."
+          ]
+        },
+        {
+          "h2": "Cookies und lokaler Speicher",
+          "p": [
+            "Diese Website setzt keine Cookies und schreibt nichts in den Speicher Ihres Browsers. Ihre Einwilligungsentscheidung bleibt in der geöffneten Seite und wird bei Ihrem nächsten Besuch erneut abgefragt. Die vollständige Übersicht finden Sie auf der Seite Cookie-Richtlinie."
+          ]
+        },
+        {
+          "h2": "Rechtsgrundlage der Verarbeitung",
+          "p": [
+            "Rechtsgrundlage für die Verarbeitung technischer Anfragedaten ist unser berechtigtes Interesse am Betrieb einer sicheren, funktionsfähigen Website und an der Feststellung, ob ihre Inhalte nützlich sind. Bei der Weitergabe von Interaktionsdaten an eine Messschicht stützen wir uns auf Ihre Einwilligung, die Sie jederzeit verweigern oder widerrufen können, ohne den Zugang zu den Angeboten zu verlieren.",
+            "Die Beantwortung einer E-Mail von Ihnen erfolgt auf Ihre Anfrage hin, damit wir antworten können."
+          ]
+        },
+        {
+          "h2": "Affiliate-Links und der AGM-Store",
+          "p": [
+            "Jeder Produktlink auf dieser Website verweist auf den offiziellen Store von AGM Global Vision EU und enthält Kampagnenparameter, damit die Empfehlung uns zugeordnet werden kann. Diese Parameter bezeichnen die Kampagne und die Platzierung der Seite; sie identifizieren Sie nicht persönlich.",
+            "Sobald Sie diese Website verlassen und den AGM-Store aufrufen, gelten die eigenen Richtlinien von AGM. AGM kann eigene Cookies setzen, einschließlich Analyse- und Checkout-Cookies, und Ihre Daten für eigene Zwecke verarbeiten. Wir haben keinen Zugriff auf die Daten, die AGM zu Ihrer Bestellung erhebt, und können sie weder in Ihrem Auftrag löschen noch exportieren."
+          ]
+        },
+        {
+          "h2": "An wen wir Daten weitergeben",
+          "p": [
+            "Unser Hosting- und Content-Delivery-Anbieter verarbeitet technische Anfragedaten nach unseren Weisungen. Ist eine Messschicht angebunden, verarbeitet der Messanbieter die einwilligungsabhängigen Interaktionsdaten nach unseren Weisungen. Über diese Auftragsverarbeiter hinaus werden keine Daten weitergegeben, es sei denn, wir sind gesetzlich zur Herausgabe verpflichtet.",
+            "Wir übermitteln keine personenbezogenen Daten außerhalb des Europäischen Wirtschaftsraums. Sollte ein Auftragsverarbeiter dies jemals erfordern, würden wir uns auf einen Angemessenheitsbeschluss oder auf die Standardvertragsklauseln der Europäischen Kommission stützen."
+          ]
+        },
+        {
+          "h2": "Wie lange wir die Daten speichern",
+          "p": [
+            "Server-Logs werden für ein kurzes operatives Zeitfenster von in der Regel dreißig Tagen gespeichert und danach gelöscht oder aggregiert. Einwilligungsabhängige Interaktionsdaten werden in aggregierter Form bis zu vierzehn Monate gespeichert. E-Mails, die Sie uns senden, werden so lange gespeichert, wie es zur Bearbeitung Ihrer Anfrage und zum Nachweis der Bearbeitung erforderlich ist – in der Regel nicht länger als zwei Jahre."
+          ]
+        },
+        {
+          "h2": "Ihre Betroffenenrechte",
+          "p": [
+            "Nach der Datenschutz-Grundverordnung (DSGVO) können Sie Auskunft über Ihre Daten, die Berichtigung unrichtiger Daten, die Löschung, die Einschränkung der Verarbeitung sowie eine übertragbare Kopie der von Ihnen bereitgestellten Daten verlangen. Sie können der Verarbeitung auf Grundlage berechtigter Interessen widersprechen und eine Einwilligung jederzeit widerrufen. Schreiben Sie an {privacyEmail}, und wir antworten innerhalb eines Monats.",
+            "Wenn Sie der Ansicht sind, dass wir Ihre Daten rechtswidrig verarbeitet haben, können Sie sich bei der Aufsichtsbehörde des EU-Mitgliedstaats beschweren, in dem Sie wohnen, in dem Sie arbeiten oder in dem der behauptete Verstoß stattgefunden hat. Sie können eine Beschwerde auch bei der Behörde des Mitgliedstaats einlegen, in dem der Betreiber niedergelassen ist. In den meisten Fällen hilft es, sich zuerst an uns zu wenden."
+          ]
+        },
+        {
+          "h2": "Kinder",
+          "p": [
+            "Diese Website richtet sich an Erwachsene, die sich für Wärmebildtechnik für Jagd, Wildbeobachtung, Sicherheit und Outdoor-Nutzung interessieren. Sie richtet sich nicht an Kinder, und wir erheben wissentlich keine Daten von Kindern. Wenn Sie glauben, dass ein Kind uns personenbezogene Daten gesendet hat, schreiben Sie uns, und wir löschen diese."
+          ]
+        },
+        {
+          "h2": "Sicherheit und Änderungen",
+          "p": [
+            "Die Website wird ausschließlich über TLS ausgeliefert, ist statisch und frei von Skripten Dritter, was den größten Teil der üblichen Angriffsfläche beseitigt. Kein System ist perfekt; deshalb beschränken wir die gespeicherten Daten auf das oben beschriebene Minimum.",
+            "Bei wesentlichen Änderungen dieser Erklärung aktualisieren wir diese Seite und ihr Versionsdatum. Prüfen Sie sie, wenn Sie genau wissen möchten, was die aktuelle Fassung aussagt."
+          ]
+        }
+      ]
+    },
+    "cookie-policy": {
+      "kicker": "Rechtliches",
+      "title": "Cookie-Richtlinie",
+      "metaDescription": "{domain} setzt keine Cookies. Was das bedeutet, was wo gespeichert wird und welche Cookies gelten, wenn Sie zum AGM-Store weiterklicken.",
+      "intro": "Diese Seite erklärt die Cookie-Situation auf {domain} in verständlicher Sprache. Die Kurzfassung: Diese Website setzt keine Cookies und schreibt nichts in den Speicher Ihres Geräts. Die ausführliche Fassung folgt unten.",
+      "blocks": [
+        {
+          "h2": "Cookies, die wir setzen",
+          "p": [
+            "Keine. Auf keiner Seite dieser Website werden Erstanbieter-Cookies erstellt, und es werden keine Daten in localStorage, sessionStorage oder IndexedDB geschrieben.",
+            "Da wir keine Cookies setzen, gibt es kein Cookie-Banner zum Wegklicken, und für die einfache Nutzung der Website ist keine Einwilligung erforderlich."
+          ]
+        },
+        {
+          "h2": "Was mit Ihrer Einwilligungsentscheidung geschieht",
+          "p": [
+            "Die Messabfrage, die Sie möglicherweise sehen, wird nur für den aktuellen Besuch beantwortet. Die Antwort bleibt in der Seite, solange sie geöffnet ist, und wird nicht in Ihrem Browser gespeichert; deshalb wird sie bei Ihrem nächsten Besuch erneut abgefragt. Eine Ablehnung lässt alle Teile der Seite nutzbar, einschließlich der Angebote, Filter und des Vergleichs."
+          ]
+        },
+        {
+          "h2": "Messung ohne Cookies",
+          "p": [
+            "Wenn Sie die Abfrage annehmen, erfasst die Seite zwei Ereignisse – dass eine Seite aufgerufen und dass ein ausgehender Produktlink angeklickt wurde – und legt sie in einer seiteninternen Messschicht ab. Sie übermittelt sie nicht an ein Werbenetzwerk Dritter, liest und schreibt keine Cookies und versucht nicht, Sie auf einer anderen Website wiederzuerkennen. Ist vom Betreiber keine Messschicht konfiguriert, bleiben die Ereignisse in der Seite und werden beim Schließen verworfen."
+          ]
+        },
+        {
+          "h2": "Cookies Dritter, denen Sie nach dem Weiterklicken begegnen können",
+          "p": [
+            "Produktlinks führen zum offiziellen Store von AGM Global Vision EU, der von einem anderen Betreiber geführt wird. Dort setzt AGM eigene Cookies – in der Regel für den Warenkorb, zum Merken von Einstellungen, zur Messung des Traffics und für die Sicherheit des Checkouts. Für diese Cookies gelten die Cookie- und Datenschutzrichtlinien von AGM, die Sie vor der Bestellung lesen sollten.",
+            "Wir haben keinen Einfluss auf diese Cookies und keinen Zugriff auf die Informationen, die sie über Sie aufzeichnen."
+          ]
+        },
+        {
+          "h2": "Cookies aus den Inhalten selbst",
+          "p": [
+            "Produktfotos und Kampagnengrafiken werden von dieser Domain ausgeliefert; ihre Darstellung erzeugt daher keine Anfragen an Dritte und keine Cookies Dritter. Die Website lädt keine Schriften, Skripte, Frames oder Pixel von anderen Domains."
+          ]
+        },
+        {
+          "h2": "So steuern Sie Cookies in Ihrem Browser",
+          "p": [
+            "Sie können Cookies in den Einstellungen Ihres Browsers blockieren oder löschen, und in den meisten Browsern können Sie sich benachrichtigen lassen, bevor ein Cookie gespeichert wird. Das Blockieren von Cookies für den AGM-Store kann Warenkorb und Checkout beeinträchtigen. Die Hilfeseiten Ihres Browsers beschreiben die genauen Schritte für Ihre Version; das Löschen von Websitedaten entfernt auch alles, was eine Website früher über Sie gespeichert hat."
+          ]
+        },
+        {
+          "h2": "Fragen",
+          "p": [
+            "Schreiben Sie an {email}, wenn etwas hier unklar ist, oder an {privacyEmail} bei einer Datenschutzfrage. Unsere Datenschutzerklärung erläutert die übrige Datenlage."
+          ]
+        }
+      ]
+    },
+    "affiliate-disclosure": {
+      "kicker": "Rechtliches",
+      "title": "Affiliate-Offenlegung",
+      "metaDescription": "{siteName} ist autorisierter Affiliate von AGM. Wie die Provision funktioniert, was sie nicht verändert und wer Ihnen das Produkt tatsächlich verkauft.",
+      "intro": "Diese Website verdient Geld mit Empfehlungen, und diese Seite sagt genau, wie. Sie ist so geschrieben, dass sie in dreißig Sekunden gelesen werden kann – denn eine Offenlegung, die niemand liest, ist keine Offenlegung.",
+      "blocks": [
+        {
+          "h2": "Die Beziehung in einem Absatz",
+          "p": [
+            "{siteName} betreibt {domain} als autorisierter Affiliate von AGM Global Vision EU. Wenn Sie hier einen Produktlink anklicken und einen Kauf im AGM-Store abschließen, zahlt AGM uns möglicherweise eine Provision. Der Preis, den Sie zahlen, ist derselbe, als wären Sie direkt zu AGM gegangen: Eine Empfehlung führt zu keinem Aufschlag und verändert weder die Preise noch die Rabatte oder Lieferbedingungen von AGM."
+          ]
+        },
+        {
+          "h2": "Wer Ihnen das Produkt verkauft",
+          "p": [
+            "AGM Global Vision EU ist Verkäufer jedes hier gezeigten Produkts. Der Kaufvertrag kommt zwischen Ihnen und AGM zustande. AGM wickelt Zahlung, Rechnungsstellung, Lieferung, Rücksendungen, Gewährleistung und Verbraucherbetreuung ab. Wir nehmen keine Bestellungen und keine Zahlungen entgegen, halten keinen Bestand und versenden nichts, und wir können eine bei AGM aufgegebene Bestellung nicht ändern."
+          ]
+        },
+        {
+          "h2": "Wie Links gekennzeichnet sind",
+          "p": [
+            "Ausgehende Produktlinks enthalten Kampagnenparameter, die AGM mitteilen, welche Kampagne und welche Platzierung den Besuch erzeugt haben. Sie bezeichnen die Kampagne und die Seite, nicht Sie als Person. Links zu AGM sind im Seitenquelltext als gesponsert gekennzeichnet, und kein Link leitet Sie automatisch weiter – jeder davon wird von Ihnen angeklickt."
+          ]
+        },
+        {
+          "h2": "Wie die Modelle ausgewählt werden",
+          "p": [
+            "Die Modelle auf dieser Seite sind die handgeführten Wärmebildmonokulare sowie Wärmebild- und Digitalferngläser aus dem Angebot Herbst und Winter 2026 von AGM. Waffenmontierte Optiken sind bewusst nicht Teil dieser Website. Innerhalb der Auswahl entspricht die Reihenfolge standardmäßig der Angebotsreihenfolge von AGM; die Filter und die Vergleichstabelle gibt es, damit Sie die Modelle stattdessen nach Preis, Ersparnis, Detektorauflösung, Objektiv oder Entfernungsmesser ordnen können.",
+            "Wir nehmen keine Zahlung für einen höheren Platz an, wir blenden kein Modell aus, weil es weniger einbringt, und wir erfinden keine technischen Daten. Jede technische Angabe gehört zur AGM-Produktseite, auf die wir verlinken."
+          ]
+        },
+        {
+          "h2": "Produktinformationen und Preise",
+          "p": [
+            "Namen, Preise, vorherige Preise, Ersparnisse und Fotos stammen von AGM und werden mit Genehmigung von AGM wiedergegeben. Preise ändern sich; das Angebot läuft vom 15. Oktober bis 31. Dezember 2026 oder solange der Vorrat reicht. Prüfen Sie stets den aktuellen Preis, die Verfügbarkeit und die technischen Daten auf der AGM-Produktseite, bevor Sie kaufen."
+          ]
+        },
+        {
+          "h2": "Was diese Website nicht ist",
+          "p": [
+            "Wir sind nicht AGM, wir sprechen nicht für AGM, und dies ist nicht der AGM-Store. Es ist ein unabhängiger Ratgeber zu einer Kampagne. Nichts hier ist eine Aussage zur Produktleistung, eine Gewährleistung oder ein Versprechen, dass ein Gerät für einen bestimmten Zweck geeignet ist – und nichts hier ist rechtliche, sicherheitsbezogene oder jagdliche Beratung. Befolgen Sie die Anleitung des Herstellers und die Rechtsvorschriften an dem Ort, an dem Sie das Gerät verwenden."
+          ]
+        },
+        {
+          "h2": "Fragen zu dieser Offenlegung",
+          "p": [
+            "Schreiben Sie an {email}. Wenn Sie wissen möchten, wie eine Seite Geld verdient, bevor Sie sie nutzen, ist das eine berechtigte Frage, und wir beantworten sie."
+          ]
+        }
+      ]
+    },
+    "terms-and-conditions": {
+      "kicker": "Rechtliches",
+      "title": "Allgemeine Geschäftsbedingungen",
+      "metaDescription": "Die Bedingungen, die für Ihre Nutzung von {domain} gelten, einschließlich der Richtigkeit von Angebotsinformationen, geistigem Eigentum, Haftung und Verbraucherrechten.",
+      "intro": "Diese Bedingungen regeln die Nutzung von {domain}. Mit dem Aufruf der Website akzeptieren Sie sie. Sie betreffen ausschließlich diese Website – der Kauf von Produkten richtet sich nach den eigenen Bedingungen von AGM Global Vision EU.",
+      "blocks": [
+        {
+          "h2": "Was diese Website ist",
+          "p": [
+            "{domain} ist eine Informations- und Vergleichswebsite, betrieben von {siteName}. Sie stellt handgeführte Wärmebildprodukte aus dem Angebot Herbst und Winter 2026 von AGM Global Vision EU vor, mit Preisen und Links zu den offiziellen AGM-Produktseiten.",
+            "Sie ist nicht der AGM-Store, kein Online-Shop, und sie schließt keine Kaufverträge ab."
+          ]
+        },
+        {
+          "h2": "Bestellungen, Zahlung und Lieferung",
+          "p": [
+            "Jeder Kauf erfolgt auf der Website von AGM Global Vision EU. Preise, Verfügbarkeit, Lieferung, Zahlungsarten, Rücksendungen, Gewährleistung und Kundendienst werden allein von AGM nach den Bedingungen von AGM festgelegt und erbracht. Ansprüche zu einem gekauften Produkt sind gegenüber AGM geltend zu machen."
+          ]
+        },
+        {
+          "h2": "Richtigkeit der Informationen",
+          "p": [
+            "Wir geben die von AGM veröffentlichten Angebotsinformationen wieder und bemühen uns, sie aktuell zu halten; Preise und Bestände ändern sich jedoch ohne Ankündigung, und ein Angebot kann vorzeitig enden oder zurückgezogen werden. Eine hier angezeigte Angabe kann daher im Moment der Lektüre veraltet sein.",
+            "Verbindlich sind die Angaben, die beim Checkout auf der AGM-Produktseite angezeigt werden. Aus diesem Grund werden technische Daten auf dieser Website bewusst nicht im Detail wiedergegeben; wenn eine technische Angabe wichtig ist, folgen Sie dem Link und lesen Sie die Seite des Herstellers."
+          ]
+        },
+        {
+          "h2": "Zulässige Nutzung",
+          "p": [
+            "Sie dürfen die Seiten für Ihren eigenen privaten, nicht kommerziellen Gebrauch lesen, ausdrucken und weitergeben. Es ist nicht gestattet, die Inhalte massenhaft auszulesen oder erneut zu veröffentlichen, die Website zu spiegeln oder sie ohne unsere schriftliche Genehmigung zum Trainieren oder Befüllen einer konkurrierenden Produktdatenbank zu verwenden. Automatisierte Zugriffe, die den Dienst für andere beeinträchtigen, sind nicht zulässig."
+          ]
+        },
+        {
+          "h2": "Geistiges Eigentum",
+          "p": [
+            "Produktnamen, Modellbezeichnungen, Preise sowie Produkt- und Kampagnenfotos gehören AGM Global Vision EU und werden mit Genehmigung von AGM wiedergegeben. AGM und das AGM-Logo sind Marken ihrer Inhaber. Seitengestaltung, Struktur, schriftliche Erläuterungen und Vergleichswerkzeuge auf dieser Website gehören {siteName}.",
+            "Nichts auf dieser Website gewährt Ihnen über das Lesen der Seite hinaus eine Lizenz an den Marken oder Bildmaterialien von AGM."
+          ]
+        },
+        {
+          "h2": "Links zu anderen Websites",
+          "p": [
+            "Ausgehende Links führen zu Websites, die wir nicht kontrollieren. Wir sind nicht für deren Inhalte, deren Verfügbarkeit oder deren Datenpraktiken verantwortlich. Ein Link ist keine Billigung all dessen, was eine Website Dritter veröffentlicht."
+          ]
+        },
+        {
+          "h2": "Verfügbarkeit und Haftung",
+          "p": [
+            "Wir bemühen uns, die Website verfügbar und korrekt zu halten; sie wird jedoch so bereitgestellt, wie sie ist. Soweit gesetzlich zulässig, haften wir nicht für mittelbare Schäden oder Folgeschäden und nicht für Schäden, die daraus entstehen, dass man sich auf eine Preis- oder Verfügbarkeitsangabe verlässt, die sich auf Seiten des Verkäufers geändert hat.",
+            "Nichts in diesen Bedingungen beschränkt eine Haftung, die gesetzlich nicht beschränkt werden kann, einschließlich der Haftung für Tod oder Personenschäden infolge von Fahrlässigkeit, oder Ihre gesetzlichen Rechte als Verbraucher."
+          ]
+        },
+        {
+          "h2": "Ihre Verbraucherrechte und Streitigkeiten",
+          "p": [
+            "Wenn Sie Verbraucher in der Europäischen Union sind, gilt für Ihren Kauf bei AGM zwingendes Verbraucherschutzrecht, das durch diese Bedingungen nicht abbedungen werden kann. Eine Streitigkeit über ein gekauftes Produkt ist eine Angelegenheit zwischen Ihnen und AGM, und es gilt das Beschwerdeverfahren von AGM.",
+            "Wenn Sie eine Beschwerde über diese Website selbst haben – ihren Inhalt, einen defekten Link, einen Fehler in einem von uns wiedergegebenen Preis –, schreiben Sie an {email}, und wir sehen es uns an. Verbraucher in der EU können zudem die nationale Stelle für alternative Streitbeilegung ihres Landes nutzen."
+          ]
+        },
+        {
+          "h2": "Änderungen und anwendbares Recht",
+          "p": [
+            "Wir können diese Bedingungen ändern, wenn sich das Angebot oder die Website ändert; es gilt die hier veröffentlichte Fassung. Ist eine Bestimmung unwirksam, bleibt der übrige Teil in Kraft.",
+            "Diese Bedingungen unterliegen dem Recht der Europäischen Union und des Mitgliedstaats, in dem der Betreiber niedergelassen ist, unbeschadet der zwingenden Verbraucherschutzvorschriften des Landes, in dem Sie wohnen."
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "kicker": "Kontakt",
+      "title": "Kontakt",
+      "metaDescription": "Wie Sie {siteName} zu dieser Website erreichen und wohin Sie sich für Bestellungen, Lieferung, Rücksendungen und Gewährleistung bei AGM-Produkten wenden.",
+      "intro": "Diese Website wird von einem kleinen Team betrieben, und E-Mails erreichen uns direkt. Hier erfahren Sie, an wen Sie sich je nach Anliegen wenden.",
+      "blocks": [
+        {
+          "h2": "Allgemeine Fragen zu dieser Website",
+          "p": [
+            "Schreiben Sie an {email}. Das gilt für die Inhalte der Seite, einen Preis oder ein Modell, das falsch erscheint, einen defekten Link, einen Vorschlag oder eine Frage zum Angebot in unserer Darstellung.",
+            "Wir antworten in der Regel innerhalb von zwei Werktagen. Wenn Sie zu einem bestimmten Modell schreiben, nennen Sie bitte die vollständige Bezeichnung – zum Beispiel AGM Taipan V2 19-384 –, damit wir es schnell finden."
+          ]
+        },
+        {
+          "h2": "Datenschutzanfragen",
+          "p": [
+            "Schreiben Sie an {privacyEmail}, um Auskunft über Ihre Daten, deren Berichtigung oder Löschung zu verlangen, der Verarbeitung zu widersprechen oder eine erteilte Einwilligung zu widerrufen. Wir antworten innerhalb eines Monats, wie es die DSGVO verlangt. Die Datenschutzerklärung erläutert, welche Daten wir speichern."
+          ]
+        },
+        {
+          "h2": "Bestellungen, Lieferung, Rücksendungen und Gewährleistung",
+          "p": [
+            "Dabei können wir nicht helfen, weil wir die Produkte nicht verkaufen. Jede Bestellung wird bei AGM Global Vision EU aufgegeben und von dort erfüllt. Bewahren Sie Ihre Bestellbestätigung auf, und wenden Sie sich über den Store, in dem Sie gekauft haben, an den Kundendienst von AGM: Nur diese Stelle kann eine Zahlung, eine Sendung, eine Rücksendung oder eine Reparatur prüfen.",
+            "Bitte senden Sie keine Bestellnummern, Zahlungsdaten oder Ausweisdokumente an die oben genannten Adressen – sie sind für eine Frage zu dieser Website nicht erforderlich, und wir möchten sie nicht aufbewahren."
+          ]
+        },
+        {
+          "h2": "Affiliate, Partnerschaft und Presse",
+          "p": [
+            "Bei einer Frage zur Affiliate-Beziehung, einer Partnerschaftsanfrage oder einem Wunsch, Material dieser Website erneut zu verwenden, schreiben Sie an {email} mit einer kurzen Beschreibung; wir leiten es an die zuständige Stelle weiter."
+          ]
+        },
+        {
+          "h2": "Postanschrift",
+          "p": [
+            "Die Postanschrift des Betreibers ist auf Anfrage für formelle Korrespondenz und Verbraucheranfragen erhältlich; schreiben Sie von der E-Mail-Adresse, an die die Antwort gehen soll. Diese Website ist eine reine Online-Publikation und nimmt keine Besucher und keine Rücksendungen entgegen."
+          ]
+        },
+        {
+          "h2": "Bevor Sie schreiben",
+          "p": [
+            "Die Seiten Datenschutzerklärung, Cookie-Richtlinie, Affiliate-Offenlegung und Allgemeine Geschäftsbedingungen beantworten die meisten Fragen dazu, wie diese Website funktioniert und wie sie Geld verdient. Wenn Ihre Frage das AGM-Angebot selbst betrifft, ist die von dieser Website verlinkte offizielle AGM-Angebotsseite die maßgebliche Quelle."
+          ]
+        }
+      ]
+    }
+  },
+  "pageNav": {
+    "privacy-policy": "Datenschutzerklärung",
+    "cookie-policy": "Cookie-Richtlinie",
+    "affiliate-disclosure": "Affiliate-Offenlegung",
+    "terms-and-conditions": "Allgemeine Geschäftsbedingungen",
+    "contact": "Kontakt"
+  },
+  "updated": "1. Dezember 2026"
+}

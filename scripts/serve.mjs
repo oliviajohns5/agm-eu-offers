@@ -39,8 +39,16 @@ const HEADERS = {
 http.createServer(async (req, res) => {
   let path = decodeURIComponent((req.url || '/').split('?')[0]);
   if (path === '/') path = '/index.html';
-  /* Vercel's cleanUrls: /privacy-policy resolves to /privacy-policy.html */
-  if (!extname(path)) path = path.replace(/\/+$/, '') + '.html';
+  /* Vercel's cleanUrls: /privacy-policy -> privacy-policy.html, /es -> es/index.html */
+  if (!extname(path)) {
+    const clean = path.replace(/\/+$/, '');
+    const candidates = [clean + '.html', (clean || '') + '/index.html', clean + '/index.html'];
+    for (const candidate of candidates) {
+      try {
+        if ((await stat(join(ROOT, candidate))).isFile()) { path = candidate; break; }
+      } catch { /* try the next shape */ }
+    }
+  }
   const file = join(ROOT, normalize(path).replace(/^(\.\.[/\\])+/, ''));
 
   try {

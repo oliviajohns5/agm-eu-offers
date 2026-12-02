@@ -62,7 +62,27 @@
     if (granted) trackList();
   };
 
-  var eur = new Intl.NumberFormat('en-IE', {
+  var intlLocale = body.getAttribute('data-intl') || 'en-IE';
+
+  /* localized UI strings come from the build, English is the fallback */
+  var I18N = {
+    countOne: body.getAttribute('data-count-one') || '{n} model shown',
+    countMany: body.getAttribute('data-count-many') || '{n} models shown',
+    compareEmpty: body.getAttribute('data-compare-empty') || '',
+    comparePinned: body.getAttribute('data-compare-pinned') || '',
+    modelOne: body.getAttribute('data-model-one') || 'model',
+    modelMany: body.getAttribute('data-model-many') || 'models',
+    imageFallback: body.getAttribute('data-image-fallback') || 'Product image pending approval',
+    listName: body.getAttribute('data-list-name') || ''
+  };
+
+  function massage(str, vars) {
+    return String(str).replace(/\{(\w+)\}/g, function (m, k) {
+      return Object.prototype.hasOwnProperty.call(vars, k) ? vars[k] : m;
+    });
+  }
+
+  var eur = new Intl.NumberFormat(intlLocale, {
     style: 'currency',
     currency: currency,
     maximumFractionDigits: 0
@@ -163,12 +183,12 @@
     });
 
     if (countEl) {
-      countEl.textContent = shown + (shown === 1 ? ' model shown' : ' models shown');
+      countEl.textContent = massage(shown === 1 ? I18N.countOne : I18N.countMany, { n: shown });
     }
     if (noteEl) {
       noteEl.textContent = pinned.length
-        ? 'Comparing ' + pinned.length + (pinned.length === 1 ? ' selected model' : ' selected models') + '. Clear the tick boxes to compare everything currently shown.'
-        : 'Tick up to three models to compare them, or leave the boxes clear to compare everything currently shown.';
+        ? massage(I18N.comparePinned, { n: pinned.length, modelWord: pinned.length === 1 ? I18N.modelOne : I18N.modelMany })
+        : I18N.compareEmpty;
     }
     syncPicks();
   }
@@ -264,7 +284,7 @@
     if (!img || img.tagName !== 'IMG' || !img.closest) return;
     var media = img.closest('.ag-photo');
     if (!media) return;
-    media.setAttribute('data-fallback', 'Product image pending AGM approval');
+    media.setAttribute('data-fallback', I18N.imageFallback);
     img.style.display = 'none';
   }, true);
 
@@ -275,7 +295,7 @@
       if (img.complete && img.naturalWidth > 0) return;
       var media = img.closest('.ag-photo');
       if (!media) return;
-      media.setAttribute('data-fallback', 'Product image pending AGM approval');
+      media.setAttribute('data-fallback', I18N.imageFallback);
       img.style.display = 'none';
     });
   }, 12000);
@@ -294,7 +314,7 @@
     });
     track('view_item_list', {
       campaign: campaign,
-      item_list_name: 'AGM Autumn / Winter 2026 offers',
+      item_list_name: I18N.listName,
       currency: currency,
       items: items
     });

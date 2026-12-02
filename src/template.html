@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-consent="unset">
+<html lang="{{HTML_LANG}}" data-consent="unset">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,8 +7,10 @@
 <meta name="description" content="{{META_DESCRIPTION}}">
 <meta name="robots" content="{{ROBOTS}}">
 <link rel="canonical" href="{{CANONICAL}}">
+{{HREFLANG}}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{SITE_NAME}}">
+<meta property="og:locale" content="{{OG_LOCALE}}">
 <meta property="og:title" content="{{OG_TITLE}}">
 <meta property="og:description" content="{{OG_DESCRIPTION}}">
 <meta property="og:url" content="{{CANONICAL}}">
@@ -17,20 +19,24 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1d1d1d">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/img/campaign/hero-aw2026.jpg" as="image">
+<link rel="alternate" hreflang="{{HREFLANG_SELF}}" href="{{CANONICAL}}">
+<link rel="preload" href="{{HERO_IMAGE}}" as="image">
 <link rel="stylesheet" href="/assets/styles.css">
 <script type="application/ld+json">
 {{JSONLD}}
 </script>
 </head>
-<body>
-<a class="skip" href="#offers">Skip to the offers</a>
+<body data-locale="{{LOCALE}}" data-intl="{{INTL_LOCALE}}" data-count-one="{{UI_COUNTONE}}" data-count-many="{{UI_COUNTMANY}}" data-compare-empty="{{UI_COMPARENOTE}}" data-compare-pinned="{{JS_COMPARE_PINNED}}" data-model-one="{{JS_MODEL_ONE}}" data-model-many="{{JS_MODEL_MANY}}" data-image-fallback="{{JS_IMAGE_FALLBACK}}" data-list-name="{{JS_LIST_NAME}}">
+<a class="skip" href="#offers">{{UI_SKIP}}</a>
 
 <header class="topbar">
   <div class="ag-wrap">
     <p class="topbar__site">{{SITE_NAME}}</p>
-    <p class="topbar__badge">Authorized AGM affiliate</p>
-    <p class="topbar__dates">{{PERIOD_SHORT}} 2026</p>
+    <p class="topbar__badge">{{UI_AFFILIATEBADGE}}</p>
+    <p class="topbar__dates">{{PERIOD_SHORT}}</p>
+    <nav class="ag-lang" aria-label="{{UI_LANGARIA}}">
+{{LANG_SWITCHER}}
+    </nav>
   </div>
 </header>
 
@@ -53,34 +59,34 @@
   <p class="ag-intro">{{INTRO}}</p>
 
   <div class="ag-note ag-disclosure">
-    <p><strong>Affiliate disclosure.</strong> {{DISCLOSURE_FULL}}</p>
+    <p><strong>{{UI_DISCLOSURELABEL}}</strong> {{DISCLOSURE_FULL}}</p>
     <p class="ag-disclosure__line">{{DISCLOSURE_LINE}}</p>
-    <p class="ag-disclosure__more"><a href="{{DISCLOSURE_URL}}">How this page earns money</a> · <a href="{{TERMS_URL}}">Terms &amp; Conditions</a></p>
+    <p class="ag-disclosure__more"><a href="{{DISCLOSURE_URL}}">{{UI_DISCLOSUREMORE}}</a> · <a href="{{TERMS_URL}}">{{UI_TERMSLINK}}</a></p>
   </div>
 
-  <nav class="ag-offer-nav" aria-label="Explore AGM offers">
+  <nav class="ag-offer-nav" aria-label="{{UI_OFFERNAVARIA}}">
 {{OFFER_NAV}}
   </nav>
 
 {{SECTIONS}}
 
   <section class="ag-section" id="finder" aria-labelledby="finder-h">
-    <p class="ag-offer-kicker">Filter the offer</p>
+    <p class="ag-offer-kicker">{{UI_FINDERKICKER}}</p>
     <h2 class="ag-section-title" id="finder-h">{{FINDER_HEADING}}</h2>
     <p class="ag-intro ag-intro--tight">{{FINDER_INTRO}}</p>
     <form class="ag-finder" id="deal-finder" autocomplete="off">
       <div class="ag-field">
-        <label for="f-type">Device format</label>
+        <label for="f-type">{{UI_FMTLABEL}}</label>
         <select id="f-type" name="type">
-          <option value="all">All formats</option>
-          <option value="monocular">Handheld thermal monocular</option>
-          <option value="binocular">Thermal &amp; digital binocular</option>
+          <option value="all">{{UI_FMTALL}}</option>
+          <option value="monocular">{{UI_FMTMONO}}</option>
+          <option value="binocular">{{UI_FMTBINO}}</option>
         </select>
       </div>
       <div class="ag-field">
-        <label for="f-det">Detector resolution</label>
+        <label for="f-det">{{UI_DETLABEL}}</label>
         <select id="f-det" name="detector">
-          <option value="all">Any resolution</option>
+          <option value="all">{{UI_DETALL}}</option>
           <option value="256">256 px</option>
           <option value="384">384 px</option>
           <option value="640">640 px</option>
@@ -88,53 +94,53 @@
         </select>
       </div>
       <div class="ag-field">
-        <label for="f-lrf">Laser rangefinder</label>
+        <label for="f-lrf">{{UI_LRFLABEL}}</label>
         <select id="f-lrf" name="lrf">
-          <option value="all">Any</option>
-          <option value="1">With LRF</option>
-          <option value="0">Without LRF</option>
+          <option value="all">{{UI_LRFALL}}</option>
+          <option value="1">{{UI_LRFYES}}</option>
+          <option value="0">{{UI_LRFNO}}</option>
         </select>
       </div>
       <div class="ag-field ag-field--range">
-        <label for="f-max">Maximum price <output id="f-max-out" for="f-max">{{MAX_PRICE_LABEL}}</output></label>
+        <label for="f-max">{{UI_MAXPRICE}} <output id="f-max-out" for="f-max">{{MAX_PRICE_LABEL}}</output></label>
         <input type="range" id="f-max" name="max" min="{{MIN_PRICE}}" max="{{MAX_PRICE}}" step="5" value="{{MAX_PRICE}}">
         <div class="ag-range-scale"><span>{{MIN_PRICE_LABEL}}</span><span>{{MAX_PRICE_LABEL}}</span></div>
       </div>
       <div class="ag-field">
-        <label for="f-sort">Sort by</label>
+        <label for="f-sort">{{UI_SORTLABEL}}</label>
         <select id="f-sort" name="sort">
-          <option value="source">Offer order</option>
-          <option value="saving">Largest saving</option>
-          <option value="price">Lowest current price</option>
-          <option value="name">Model name</option>
+          <option value="source">{{UI_SORTSOURCE}}</option>
+          <option value="saving">{{UI_SORTSAVING}}</option>
+          <option value="price">{{UI_SORTPRICE}}</option>
+          <option value="name">{{UI_SORTNAME}}</option>
         </select>
       </div>
       <div class="ag-field ag-field--reset">
-        <button type="reset" class="ag-btn ag-btn--quiet" id="f-reset">Reset filters</button>
+        <button type="reset" class="ag-btn ag-btn--quiet" id="f-reset">{{UI_RESET}}</button>
       </div>
     </form>
-    <p class="ag-count"><span id="result-count" role="status" aria-live="polite">{{COUNT}} models shown</span> <a class="ag-count__jump" href="#offers">See them in the offer cards above ↑</a></p>
-    <p class="ag-fineprint">Detector resolution, lens length and rangefinder are read from the official AGM model designation. Magnification and field of view are published per SKU on AGM EU.</p>
+    <p class="ag-count"><span id="result-count" role="status" aria-live="polite">{{COUNT_TEXT}}</span> <a class="ag-count__jump" href="#offers">{{UI_JUMPTOCARDS}}</a></p>
+    <p class="ag-fineprint">{{UI_FINDERFINEPRINT}}</p>
   </section>
 
   <section class="ag-section" id="compare" aria-labelledby="compare-h">
     <p class="ag-offer-kicker">{{NAV_COMPARE_KICKER}}</p>
     <h2 class="ag-section-title" id="compare-h">{{COMPARE_HEADING}}</h2>
     <p class="ag-intro ag-intro--tight">{{COMPARE_INTRO}}</p>
-    <p class="ag-compare-note" id="compare-note">Tick up to three models to compare them, or leave the boxes clear to compare everything currently shown.</p>
+    <p class="ag-compare-note" id="compare-note">{{UI_COMPARENOTE}}</p>
     <div class="ag-table-scroll" tabindex="0" role="region" aria-labelledby="compare-h">
       <table class="ag-table">
         <thead>
           <tr>
-            <th scope="col">Model</th>
-            <th scope="col">Format</th>
-            <th scope="col" class="num">Current price</th>
-            <th scope="col" class="num">Previous price</th>
-            <th scope="col" class="num">Saving</th>
-            <th scope="col" class="num">Detector</th>
-            <th scope="col" class="num">Lens</th>
-            <th scope="col">LRF</th>
-            <th scope="col">Specifications</th>
+            <th scope="col">{{UI_THMODEL}}</th>
+            <th scope="col">{{UI_THFORMAT}}</th>
+            <th scope="col" class="num">{{UI_THCURRENT}}</th>
+            <th scope="col" class="num">{{UI_THPREVIOUS}}</th>
+            <th scope="col" class="num">{{UI_THSAVING}}</th>
+            <th scope="col" class="num">{{UI_THDETECTOR}}</th>
+            <th scope="col" class="num">{{UI_THLENS}}</th>
+            <th scope="col">{{UI_THLRF}}</th>
+            <th scope="col">{{UI_THSPECS}}</th>
           </tr>
         </thead>
         <tbody id="cmp-body">
@@ -142,11 +148,11 @@
         </tbody>
       </table>
     </div>
-    <p class="ag-fineprint">Magnification, field of view and display specifications are not reproduced here because they must be read from each exact SKU page. “See AGM product page” opens the official specification on AGM EU.</p>
+    <p class="ag-fineprint">{{UI_COMPAREFINEPRINT}}</p>
   </section>
 
   <section class="ag-section" id="choose" aria-labelledby="choose-h">
-    <p class="ag-offer-kicker">Selection guide</p>
+    <p class="ag-offer-kicker">{{UI_CHOOSEKICKER}}</p>
     <h2 class="ag-section-title" id="choose-h">{{CHOOSE_HEADING}}</h2>
     <p class="ag-intro ag-intro--tight">{{CHOOSE_INTRO}}</p>
     <ol class="ag-points">
@@ -155,20 +161,20 @@
   </section>
 
   <section class="ag-section" id="details" aria-labelledby="offer-h">
-    <p class="ag-offer-kicker">Terms</p>
+    <p class="ag-offer-kicker">{{UI_TERMSKICKER}}</p>
     <h2 class="ag-section-title" id="offer-h">{{OFFER_HEADING}}</h2>
     <p class="ag-intro ag-intro--tight">{{OFFER_BODY}}</p>
     <p class="ag-intro ag-intro--tight">{{SHIPPING_STATEMENT}}</p>
     <dl class="ag-facts">
-      <div><dt>Offer period</dt><dd>{{OFFER_PERIOD}}</dd></div>
-      <div><dt>Currency</dt><dd>EUR, VAT included</dd></div>
-      <div><dt>Seller of record</dt><dd>AGM EU — orders, payment, delivery, returns and warranty are handled by AGM EU</dd></div>
-      <div><dt>Scope</dt><dd>Handheld thermal imaging only — weapon-mounted devices are not listed</dd></div>
+      <div><dt>{{UI_DTOFFERPERIOD}}</dt><dd>{{OFFER_PERIOD}}</dd></div>
+      <div><dt>{{UI_DTCURRENCY}}</dt><dd>{{UI_DDCURRENCY}}</dd></div>
+      <div><dt>{{UI_DTSELLER}}</dt><dd>{{UI_DDSELLER}}</dd></div>
+      <div><dt>{{UI_DTSCOPE}}</dt><dd>{{UI_DDSCOPE}}</dd></div>
     </dl>
   </section>
 
   <section class="ag-section" id="faq" aria-labelledby="faq-h">
-    <p class="ag-offer-kicker">Questions</p>
+    <p class="ag-offer-kicker">{{UI_FAQKICKER}}</p>
     <h2 class="ag-section-title" id="faq-h">{{FAQ_HEADING}}</h2>
 {{FAQ}}
   </section>
@@ -176,7 +182,7 @@
   <section class="ag-section ag-about" id="about" aria-labelledby="about-h">
     <h2 class="ag-section-title" id="about-h">{{ABOUT_HEADING}}</h2>
     <p class="ag-about__text">{{ABOUT_BODY}}</p>
-    <p class="ag-about__text">Product names, prices and images originate from AGM Global Vision EU and are reproduced with AGM's permission. Nothing on this page is a product performance claim; every technical figure belongs to the linked AGM EU product page.</p>
+    <p class="ag-about__text">{{UI_ABOUTEXTRA}}</p>
   </section>
 
 </main>
@@ -186,18 +192,18 @@
     <div class="ag-footer__row">
       <div class="ag-footer__brand">
         <p class="ag-footer__title">{{SITE_NAME}}</p>
-        <p class="ag-footer__text">Authorized affiliate page for the AGM Autumn &amp; Winter 2026 offer. Not the AGM EU store.</p>
+        <p class="ag-footer__text">{{UI_FOOTERTEXT}}</p>
       </div>
-      <nav class="ag-footer__links" aria-label="Legal and contact">
-        <a href="{{PRIVACY_URL}}">Privacy Policy</a>
-        <a href="{{COOKIE_URL}}">Cookie Policy</a>
-        <a href="{{DISCLOSURE_URL}}">Affiliate Disclosure</a>
-        <a href="{{TERMS_URL}}">Terms &amp; Conditions</a>
-        <a href="{{CONTACT_URL}}">Contact</a>
-        <a href="{{SOURCE_URL}}" rel="noopener">AGM EU source page</a>
+      <nav class="ag-footer__links" aria-label="{{UI_FOOTERARIA}}">
+        <a href="{{PRIVACY_URL}}">{{UI_NAVPRIVACY}}</a>
+        <a href="{{COOKIE_URL}}">{{UI_NAVCOOKIE}}</a>
+        <a href="{{DISCLOSURE_URL}}">{{UI_NAVDISCLOSURE}}</a>
+        <a href="{{TERMS_URL}}">{{UI_NAVTERMS}}</a>
+        <a href="{{CONTACT_URL}}">{{UI_NAVCONTACT}}</a>
+        <a href="{{SOURCE_URL}}" rel="noopener">{{UI_NAVSOURCE}}</a>
       </nav>
     </div>
-    <p class="ag-footer__legal">© {{YEAR}} {{LEGAL_ENTITY}}. Independent affiliate website; not the AGM EU store. Prices shown are those published by AGM EU and may change. Affiliate links are tagged with campaign parameters for measurement.</p>
+    <p class="ag-footer__legal">{{FOOTER_LEGAL}}</p>
   </div>
 </footer>
 

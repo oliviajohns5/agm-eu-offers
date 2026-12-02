@@ -106,6 +106,21 @@ summary:focus-visible,
 }
 .topbar__dates { margin: 0 0 0 auto; color: #c9c9c9; }
 
+.ag-lang { display: flex; gap: 4px; margin-left: 4px; }
+.ag-lang a {
+  display: inline-block;
+  padding: 2px 6px;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 4px;
+  color: #d8d8d8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-decoration: none;
+}
+.ag-lang a:hover { border-color: var(--brand-bright); color: #fff; }
+.ag-lang a[aria-current="true"] { background: var(--brand-bright); border-color: var(--brand-bright); color: #1d1d1d; }
+
 /* ---------- page title (sits under the banner so the banner leads the page) ---------- */
 
 .ag-page-title {
@@ -888,6 +903,7 @@ summary:focus-visible,
 @media (max-width: 700px) {
   .ag-wrap { padding-inline: 12px; }
   .topbar__dates { margin-left: 0; }
+  .ag-lang { margin-left: 0; flex-wrap: wrap; }
   .ag-offers { padding-top: 16px; }
 
   .ag-hero-image { display: none; }

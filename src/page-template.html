@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{HTML_LANG}}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,27 +7,33 @@
 <meta name="description" content="{{META_DESCRIPTION}}">
 <meta name="robots" content="{{ROBOTS}}">
 <link rel="canonical" href="{{CANONICAL}}">
+{{HREFLANG}}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="{{SITE_NAME}}">
+<meta property="og:locale" content="{{OG_LOCALE}}">
 <meta property="og:title" content="{{TITLE}}">
 <meta property="og:description" content="{{META_DESCRIPTION}}">
 <meta property="og:url" content="{{CANONICAL}}">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#1d1d1d">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="{{HREFLANG_SELF}}" href="{{CANONICAL}}">
 <link rel="stylesheet" href="/assets/styles.css">
 <script type="application/ld+json">
 {{JSONLD}}
 </script>
 </head>
-<body class="ag-legal-page">
-<a class="skip" href="#legal">Skip to the policy text</a>
+<body class="ag-legal-page" data-locale="{{LOCALE}}">
+<a class="skip" href="#legal">{{UI_LEGALSKIP}}</a>
 
 <header class="topbar">
   <div class="ag-wrap">
-    <p class="topbar__site"><a class="topbar__home" href="/">{{SITE_NAME}}</a></p>
-    <p class="topbar__badge">Authorized AGM affiliate</p>
-    <p class="topbar__dates"><a class="topbar__back" href="/">← Back to the offers</a></p>
+    <p class="topbar__site"><a class="topbar__home" href="{{HOME_URL}}">{{SITE_NAME}}</a></p>
+    <p class="topbar__badge">{{UI_AFFILIATEBADGE}}</p>
+    <p class="topbar__dates"><a class="topbar__back" href="{{HOME_URL}}">{{UI_LEGALBACK}}</a></p>
+    <nav class="ag-lang" aria-label="{{UI_LANGARIA}}">
+{{LANG_SWITCHER}}
+    </nav>
   </div>
 </header>
 
@@ -36,10 +42,10 @@
   <section class="ag-section ag-legal" aria-labelledby="legal-h">
     <p class="ag-offer-kicker">{{KICKER}}</p>
     <h1 class="ag-legal__title" id="legal-h">{{H1}}</h1>
-    <p class="ag-legal__updated">Last updated {{UPDATED}} · {{DOMAIN}}</p>
+    <p class="ag-legal__updated">{{UPDATED_LINE}}</p>
     <p class="ag-intro ag-intro--tight">{{INTRO}}</p>
 
-    <nav class="ag-legal-nav" aria-label="Site policies">
+    <nav class="ag-legal-nav" aria-label="{{UI_POLICYNAVARIA}}">
 {{LEGAL_NAV}}
     </nav>
 
@@ -47,7 +53,7 @@
 {{BLOCKS}}
     </div>
 
-    <p class="ag-legal__foot">Questions about this page? Write to <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>. For orders, delivery, returns and warranty, contact <a href="{{SOURCE_URL}}" rel="noopener">AGM Global Vision EU</a> — this website does not sell the products.</p>
+    <p class="ag-legal__foot">{{LEGAL_FOOT}}</p>
   </section>
 
 </main>
@@ -57,18 +63,18 @@
     <div class="ag-footer__row">
       <div class="ag-footer__brand">
         <p class="ag-footer__title">{{SITE_NAME}}</p>
-        <p class="ag-footer__text">Authorized affiliate page for the AGM Autumn &amp; Winter 2026 offer. Not the AGM EU store.</p>
+        <p class="ag-footer__text">{{UI_FOOTERTEXT}}</p>
       </div>
-      <nav class="ag-footer__links" aria-label="Legal and contact">
-        <a href="{{PRIVACY_URL}}">Privacy Policy</a>
-        <a href="{{COOKIE_URL}}">Cookie Policy</a>
-        <a href="{{DISCLOSURE_URL}}">Affiliate Disclosure</a>
-        <a href="{{TERMS_URL}}">Terms &amp; Conditions</a>
-        <a href="{{CONTACT_URL}}">Contact</a>
-        <a href="{{SOURCE_URL}}" rel="noopener">AGM EU source page</a>
+      <nav class="ag-footer__links" aria-label="{{UI_FOOTERARIA}}">
+        <a href="{{PRIVACY_URL}}">{{UI_NAVPRIVACY}}</a>
+        <a href="{{COOKIE_URL}}">{{UI_NAVCOOKIE}}</a>
+        <a href="{{DISCLOSURE_URL}}">{{UI_NAVDISCLOSURE}}</a>
+        <a href="{{TERMS_URL}}">{{UI_NAVTERMS}}</a>
+        <a href="{{CONTACT_URL}}">{{UI_NAVCONTACT}}</a>
+        <a href="{{SOURCE_URL}}" rel="noopener">{{UI_NAVSOURCE}}</a>
       </nav>
     </div>
-    <p class="ag-footer__legal">© {{YEAR}} {{LEGAL_ENTITY}}. Independent affiliate website; not the AGM EU store. Prices shown are those published by AGM EU and may change. Affiliate links are tagged with campaign parameters for measurement.</p>
+    <p class="ag-footer__legal">{{FOOTER_LEGAL}}</p>
   </div>
 </footer>
 
