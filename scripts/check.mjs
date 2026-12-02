@@ -43,7 +43,7 @@ const requiredH2 = [
   'how to choose a model',
   'offer details',
   'frequently asked questions',
-  'about this affiliate website'
+  'about'
 ];
 for (const needle of requiredH2) {
   h2s.some((s) => s.includes(needle)) ? ok(`H2 present: ${needle}`) : bad(`missing H2: ${needle}`);
@@ -254,9 +254,11 @@ for (const page of pagesData.pages) {
     ? ok(`offer page links to /${page.slug}`)
     : bad(`offer page does not link to /${page.slug}`);
 }
-html.includes(`mailto:${pagesData.email}`)
-  ? ok('offer page shows a working mailto contact')
-  : bad('offer page has no mailto contact');
+html.includes(`href="${site.affiliate.contactUrl}"`)
+  ? ok('offer page links to the contact page')
+  : bad('offer page does not link to the contact page');
+if (/ag-about__text/.test(pageCss) && /font-style: italic/.test(pageCss)) ok('the closing About note is set small and italic');
+else bad('the About note styling is missing');
 
 /* every internal link on every page must resolve to a built file */
 const allDocs = [['/', html], ...Object.entries(legalHtml).map(([slug, doc]) => [`/${slug}`, doc])];

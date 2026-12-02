@@ -677,6 +677,21 @@ summary:focus-visible,
 .ag-facts dd { margin: 0; font-size: 15px; }
 .ag-facts a { color: var(--brand); }
 
+/* ---------- about (closing note, set small and italic) ---------- */
+
+.ag-about__text {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+.ag-about__text:last-child { margin-bottom: 0; }
+.ag-about__text a { color: var(--brand); }
+
 /* ---------- faq ---------- */
 
 .ag-section .ag-faq-block,
@@ -813,7 +828,8 @@ summary:focus-visible,
 
 @media (max-width: 700px) {
   /* justification only makes sense on a wide measure */
-  .ag-prose p, .ag-prose li, .ag-points p, .ag-faq p, .ag-intro--tight { text-align: left; hyphens: none; }
+  .ag-prose p, .ag-prose li, .ag-points p, .ag-faq p, .ag-intro--tight, .ag-about__text { text-align: left; hyphens: none; }
+  .ag-about__text { font-size: 13px; }
   .ag-legal { padding: 18px; }
   .ag-legal-nav { gap: 6px; padding: 12px 0; }
   .ag-legal-nav a { padding: 5px 10px; font-size: 11px; }
