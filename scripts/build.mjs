@@ -101,6 +101,8 @@ if (titleClaim) {
 function resolveUrl() {
   const explicit = process.env.SITE_URL;
   if (explicit) return explicit.replace(/\/+$/, '');
+  const configured = site.destination && site.destination.baseUrl;
+  if (configured) return configured.replace(/\/+$/, '');
   const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
   if (vercel) return 'https://' + vercel.replace(/\/+$/, '');
   return '';
@@ -261,6 +263,115 @@ const sectionsHtml = site.sections
   .map((sec) => sectionHTML(sec, live.filter((p) => p.section === sec.id)))
   .join('\n');
 
+
+/* Copy strings may still carry bracketed tokens; resolve them to the configured values. */
+const tokens = {
+  '[AFFILIATE LEGAL ENTITY]': site.affiliate.legalEntity,
+  '[AFFILIATE SITE NAME]': site.affiliate.siteName,
+  '[CONTACT EMAIL]': site.affiliate.contactEmail,
+  '[CONTACT URL]': site.affiliate.contactUrl,
+  '[PRIVACY POLICY URL]': site.affiliate.privacyUrl,
+  '[COOKIE POLICY URL]': site.affiliate.cookieUrl,
+  '[AFFILIATE DISCLOSURE URL]': site.affiliate.disclosureUrl,
+  '[AFFILIATE_LANDING_URL]': base ? canonical : '[AFFILIATE_LANDING_URL]',
+  '[AFFILIATE_DOMAIN]': base || '[AFFILIATE_DOMAIN]'
+};
+const bodyFlags = [
+  spotlightHtml ? 'has-spotlight' : '',
+  ...site.sections.map((s) => (s.spotlight ? `spotlight-${s.id}` : ''))
+].filter(Boolean).join(' ');
+
+/* ------------------------------------------------------------ legal pages */
+
+const pagesData = await read('data/pages.json');
+const pageTemplate = await readFile(join(ROOT, 'src/page-template.html'), 'utf8');
+
+const legalNav = (current) => pagesData.pages
+  .map((p) => `      <a href="/${p.slug}"${p.slug === current ? ' aria-current="page"' : ''}>${esc(p.title)}</a>`)
+  .join('\n');
+
+const pageBlocks = (page) => page.blocks.map((block) => {
+  const paras = (block.p || []).map((t) => `  <p>${esc(t)}</p>`).join('\n');
+  const list = block.list
+    ? `\n  <ul>\n${block.list.map((li) => `    <li>${esc(li)}</li>`).join('\n')}\n  </ul>`
+    : '';
+  return `  <h2>${esc(block.h2)}</h2>\n${paras}${list}`;
+}).join('\n\n');
+
+const pageFiles = [];
+for (const page of pagesData.pages) {
+  const pageUrl = `${base || '[AFFILIATE_LANDING_URL]'}/${page.slug}`;
+  const pageJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': `${base || '[AFFILIATE_DOMAIN]'}/#website`,
+        url: `${base || '[AFFILIATE_DOMAIN]'}/`,
+        name: site.affiliate.siteName,
+        inLanguage: 'en'
+      },
+      {
+        '@type': 'WebPage',
+        '@id': `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: page.title,
+        description: page.metaDescription,
+        inLanguage: 'en',
+        isPartOf: { '@id': `${base || '[AFFILIATE_DOMAIN]'}/#website` },
+        publisher: {
+          '@type': 'Organization',
+          name: site.affiliate.siteName,
+          url: `${base || '[AFFILIATE_DOMAIN]'}/`
+        },
+        dateModified: catalogue.campaign.snapshotDate
+      }
+    ]
+  };
+
+  const pageValues = {
+    TITLE: esc(`${page.title} — ${site.affiliate.siteName}`),
+    META_DESCRIPTION: esc(page.metaDescription),
+    ROBOTS: robots,
+    CANONICAL: esc(pageUrl),
+    SITE_NAME: esc(site.affiliate.siteName),
+    LEGAL_ENTITY: esc(site.affiliate.legalEntity),
+    DOMAIN: esc(site.affiliate.domain || ''),
+    KICKER: esc(page.kicker),
+    H1: esc(page.title),
+    UPDATED: esc(pagesData.updated),
+    INTRO: esc(page.intro),
+    LEGAL_NAV: legalNav(page.slug),
+    BLOCKS: pageBlocks(page),
+    EMAIL: esc(pagesData.email),
+    SOURCE_URL: esc(catalogue.campaign.sourceUrl),
+    PRIVACY_URL: esc(site.affiliate.privacyUrl),
+    COOKIE_URL: esc(site.affiliate.cookieUrl),
+    DISCLOSURE_URL: esc(site.affiliate.disclosureUrl),
+    TERMS_URL: esc(site.affiliate.termsUrl),
+    CONTACT_URL: esc(site.affiliate.contactUrl),
+    YEAR: String(new Date().getFullYear()),
+    JSONLD: JSON.stringify(pageJsonLd, null, 2)
+  };
+
+  let pageHtml = pageTemplate.replace(/\{\{([A-Z0-9_]+)\}\}/g, (m, key) => {
+    if (!(key in pageValues)) {
+      problems.push(`page template placeholder without a value: ${key}`);
+      return '';
+    }
+    return pageValues[key];
+  });
+
+  for (const [token, value] of Object.entries(tokens)) {
+    if (value && !value.startsWith('[')) pageHtml = pageHtml.split(token).join(value);
+  }
+
+  const leftovers = pageHtml.match(/\{\{[A-Z0-9_]+\}\}/g);
+  if (leftovers) problems.push(`${page.slug}: unresolved placeholders ${[...new Set(leftovers)].join(', ')}`);
+
+  pageFiles.push({ slug: page.slug, file: `${page.slug}.html`, html: pageHtml, url: pageUrl, title: page.title });
+}
+
 /* --------------------------------------------------------------- json-ld */
 
 const jsonld = {
@@ -352,6 +463,9 @@ const values = {
   PRIVACY_URL: esc(site.affiliate.privacyUrl),
   COOKIE_URL: esc(site.affiliate.cookieUrl),
   DISCLOSURE_URL: esc(site.affiliate.disclosureUrl),
+  TERMS_URL: esc(site.affiliate.termsUrl || '/terms-and-conditions'),
+  DOMAIN: esc(site.affiliate.domain || ''),
+  PRIVACY_EMAIL: esc(site.affiliate.privacyEmail || site.affiliate.contactEmail),
   SOURCE_URL: esc(catalogue.campaign.sourceUrl),
   COMMISSION_NOTE: site.affiliate.receivesCommission
     ? ' and may receive a commission from qualifying purchases'
@@ -380,26 +494,9 @@ let html = template.replace(/\{\{([A-Z0-9_]+)\}\}/g, (m, key) => {
   return values[key];
 });
 
-/* Copy strings may still carry bracketed tokens; resolve them to the configured values. */
-const tokens = {
-  '[AFFILIATE LEGAL ENTITY]': site.affiliate.legalEntity,
-  '[AFFILIATE SITE NAME]': site.affiliate.siteName,
-  '[CONTACT EMAIL]': site.affiliate.contactEmail,
-  '[CONTACT URL]': site.affiliate.contactUrl,
-  '[PRIVACY POLICY URL]': site.affiliate.privacyUrl,
-  '[COOKIE POLICY URL]': site.affiliate.cookieUrl,
-  '[AFFILIATE DISCLOSURE URL]': site.affiliate.disclosureUrl,
-  '[AFFILIATE_LANDING_URL]': base ? canonical : '[AFFILIATE_LANDING_URL]',
-  '[AFFILIATE_DOMAIN]': base || '[AFFILIATE_DOMAIN]'
-};
 for (const [token, value] of Object.entries(tokens)) {
   if (value && !value.startsWith('[')) html = html.split(token).join(value);
 }
-
-const bodyFlags = [
-  spotlightHtml ? 'has-spotlight' : '',
-  ...site.sections.map((s) => (s.spotlight ? `spotlight-${s.id}` : ''))
-].filter(Boolean).join(' ');
 
 html = html.replace('<body>', `<body class="${bodyFlags}" data-campaign="${esc(catalogue.campaign.id)}" data-currency="${esc(catalogue.campaign.currency)}" data-analytics="${site.analytics.enabled ? 'on' : 'off'}" data-consent-required="${site.analytics.requireConsent ? 'on' : 'off'}" data-layer="${esc(site.analytics.dataLayerName)}">`);
 
@@ -440,6 +537,9 @@ if (problems.length) {
 await rm(DIST, { recursive: true, force: true });
 await mkdir(DIST, { recursive: true });
 await writeFile(join(DIST, 'index.html'), html, 'utf8');
+for (const page of pageFiles) {
+  await writeFile(join(DIST, page.file), page.html, 'utf8');
+}
 await cp(join(ROOT, 'src/assets'), join(DIST, 'assets'), { recursive: true });
 
 await writeFile(join(DIST, 'robots.txt'),
@@ -462,6 +562,12 @@ if (site.publishing.indexable && base) {
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
+${pageFiles.map((p) => `  <url>
+    <loc>${p.url}</loc>
+    <lastmod>${catalogue.campaign.snapshotDate}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>`).join('\n')}
 </urlset>
 `);
 }
@@ -491,6 +597,7 @@ await writeFile(join(DIST, 'build-report.json'), JSON.stringify({
     creative: s.banner ? s.banner.src : 'gradient panel'
   })),
   excluded: blocked.map((p) => ({ sku: p.sku, name: p.name, reason: p.notes })),
+  legalPages: pageFiles.map((p) => ({ slug: p.slug, url: p.url, title: p.title })),
   approvedSkus: [...approved],
   maxSaving,
   minPrice,
@@ -499,5 +606,6 @@ await writeFile(join(DIST, 'build-report.json'), JSON.stringify({
 }, null, 2) + '\n');
 
 console.log(`✓ built dist/index.html — ${live.length} products, robots "${robots}"`);
+console.log(`  legal pages: ${pageFiles.map((p) => '/' + p.slug).join(', ')}`);
 console.log(`  canonical: ${canonical}`);
 for (const n of notices) console.log('  ! ' + n);

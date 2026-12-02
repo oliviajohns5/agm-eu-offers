@@ -2,15 +2,18 @@
   "affiliate": {
     "legalEntity": "AGMEUROPROMO",
     "siteName": "AGMEUROPROMO",
-    "contactEmail": "[CONTACT EMAIL]",
-    "contactUrl": "[CONTACT URL]",
-    "privacyUrl": "[PRIVACY POLICY URL]",
-    "cookieUrl": "[COOKIE POLICY URL]",
-    "disclosureUrl": "[AFFILIATE DISCLOSURE URL]",
-    "receivesCommission": true
+    "contactEmail": "contact@agmeuropromo.com",
+    "contactUrl": "/contact",
+    "privacyUrl": "/privacy-policy",
+    "cookieUrl": "/cookie-policy",
+    "disclosureUrl": "/affiliate-disclosure",
+    "receivesCommission": true,
+    "privacyEmail": "privacy@agmeuropromo.com",
+    "termsUrl": "/terms-and-conditions",
+    "domain": "agmeuropromo.com"
   },
   "destination": {
-    "baseUrl": "",
+    "baseUrl": "https://agmeuropromo.com",
     "canonicalPath": "/"
   },
   "publishing": {

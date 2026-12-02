@@ -13,6 +13,8 @@ const html = await readFile(join(ROOT, 'dist/index.html'), 'utf8');
 const robotsTxt = await readFile(join(ROOT, 'dist/robots.txt'), 'utf8');
 const catalogue = JSON.parse(await readFile(join(ROOT, 'data/catalog.json'), 'utf8'));
 const site = JSON.parse(await readFile(join(ROOT, 'data/site.json'), 'utf8'));
+const pagesData = JSON.parse(await readFile(join(ROOT, 'data/pages.json'), 'utf8'));
+const { existsSync } = await import('node:fs');
 
 const fails = [];
 const warns = [];
@@ -208,6 +210,76 @@ const brandHits = (html.match(new RegExp(brand.replace(/[.*+?^${}()|[\]\\]/g, '\
 brandHits >= 3 ? ok(`site name "${brand}" appears in ${brandHits} places`) : bad(`site name "${brand}" appears only ${brandHits} time(s)`);
 if (/\[AFFILIATE SITE NAME\]|\[AFFILIATE LEGAL ENTITY\]/.test(html)) bad('a site-name or legal-entity placeholder is still rendered');
 else ok('site name and operator name are filled in');
+
+/* ------------------------------------------------------------ legal pages */
+
+const legalHtml = {};
+for (const page of pagesData.pages) {
+  const file = join(ROOT, 'dist', `${page.slug}.html`);
+  if (!existsSync(file)) { bad(`legal page not built: /${page.slug}`); continue; }
+  const doc = await readFile(file, 'utf8');
+  legalHtml[page.slug] = doc;
+
+  const pageH1 = [...doc.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map((m) => text(m[1]));
+  pageH1.length === 1 && pageH1[0] === page.title
+    ? ok(`/${page.slug}: single h1 "${page.title}"`)
+    : bad(`/${page.slug}: h1 is ${JSON.stringify(pageH1)}`);
+
+  const wantCanonical = `https://${site.affiliate.domain}/${page.slug}`;
+  doc.includes(`rel="canonical" href="${wantCanonical}"`)
+    ? ok(`/${page.slug}: canonical ${wantCanonical}`)
+    : bad(`/${page.slug}: canonical missing or wrong`);
+
+  const words = text(doc.replace(/<script[\s\S]*?<\/script>/g, ' ')).split(/\s+/).filter(Boolean).length;
+  words > 250 ? ok(`/${page.slug}: ${words} words of policy text`) : warn(`/${page.slug}: only ${words} words`);
+
+  doc.includes(pagesData.email) ? ok(`/${page.slug}: contact email present`) : bad(`/${page.slug}: no contact email`);
+  doc.includes('href="/"') ? ok(`/${page.slug}: links back to the offers`) : bad(`/${page.slug}: no link back`);
+  const navMatch = doc.match(/class="ag-legal-nav"[\s\S]*?<\/nav>/);
+  const navLinks = navMatch ? (navMatch[0].match(/href="\/[a-z-]+"/g) || []).length : 0;
+  navLinks === pagesData.pages.length
+    ? ok(`/${page.slug}: policy nav links all ${navLinks} pages`)
+    : bad(`/${page.slug}: policy nav has ${navLinks} of ${pagesData.pages.length} links`);
+  /noindex,follow/.test(doc) === /noindex,follow/.test(html)
+    ? ok(`/${page.slug}: robots matches the offer page`)
+    : bad(`/${page.slug}: robots directive differs from the offer page`);
+  if (/\[[A-Z][A-Z0-9 _]{3,}\]/.test(doc)) bad(`/${page.slug}: unresolved placeholder in the output`);
+}
+
+ok(`${Object.keys(legalHtml).length} of ${pagesData.pages.length} legal pages built`);
+
+/* the offer page must link to every one of them */
+for (const page of pagesData.pages) {
+  html.includes(`href="/${page.slug}"`)
+    ? ok(`offer page links to /${page.slug}`)
+    : bad(`offer page does not link to /${page.slug}`);
+}
+html.includes(`mailto:${pagesData.email}`)
+  ? ok('offer page shows a working mailto contact')
+  : bad('offer page has no mailto contact');
+
+/* every internal link on every page must resolve to a built file */
+const allDocs = [['/', html], ...Object.entries(legalHtml).map(([slug, doc]) => [`/${slug}`, doc])];
+const broken = new Set();
+for (const [where, doc] of allDocs) {
+  for (const m of doc.matchAll(/href="(\/[^"#?]*)/g)) {
+    const href = m[1];
+    if (href === '/') continue;
+    const clean = href.replace(/\/$/, '');
+    const candidates = [
+      join(ROOT, 'dist', clean),
+      join(ROOT, 'dist', `${clean}.html`),
+      join(ROOT, 'dist', clean, 'index.html')
+    ];
+    if (!candidates.some((p) => existsSync(p))) broken.add(`${where} -> ${href}`);
+  }
+}
+broken.size === 0
+  ? ok('every internal link resolves to a built file')
+  : bad(`broken internal links: ${[...broken].join(', ')}`);
+
+if (/\[CONTACT EMAIL\]|\[PRIVACY POLICY URL\]|\[CONTACT URL\]/.test(html)) bad('offer page still shows a URL or email placeholder');
+else ok('no URL or email placeholders on the offer page');
 
 /* ---------------------------------------------------------- housekeeping */
 

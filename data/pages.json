@@ -1,0 +1,315 @@
+{
+  "domain": "agmeuropromo.com",
+  "email": "contact@agmeuropromo.com",
+  "privacyEmail": "privacy@agmeuropromo.com",
+  "updated": "1 December 2026",
+  "pages": [
+    {
+      "slug": "privacy-policy",
+      "kicker": "Legal",
+      "title": "Privacy Policy",
+      "metaDescription": "How AGMEUROPROMO handles personal data on agmeuropromo.com: what is collected, why, for how long, and how to exercise your rights.",
+      "intro": "This policy explains what happens to personal data when you visit agmeuropromo.com. This website is an independent affiliate website operated by AGMEUROPROMO. We do not sell products, we do not take payments and we do not run accounts, so we handle very little personal data — but we want to be precise about all of it.",
+      "blocks": [
+        {
+          "h2": "Who is responsible for your data",
+          "p": [
+            "AGMEUROPROMO, operator of agmeuropromo.com, is the controller for the data described in this policy. You can reach us at contact@agmeuropromo.com. For anything that concerns data protection, write to privacy@agmeuropromo.com.",
+            "AGM Global Vision EU is a separate company. It is the seller of record for every product shown on this website and is the controller for the data it collects when you visit its store, place an order, pay, or arrange delivery and returns."
+          ]
+        },
+        {
+          "h2": "What we collect when you visit",
+          "p": [
+            "We do not ask you to register, log in or submit a form. The data we receive is limited to what your browser sends and what you choose to do on the page:"
+          ],
+          "list": [
+            "Technical request data — IP address, browser type and version, operating system, the page requested, the referring page and the time of the request. Our hosting provider records this to serve the page, to keep the site secure and to diagnose faults.",
+            "Interaction data — which filters and comparison options are used, and whether an outbound link to AGM Global Vision EU was clicked. This is measured inside the page, on your device, and is only forwarded to a measurement layer after you accept the consent prompt.",
+            "Correspondence — whatever you include in an email to us, which we keep in order to answer you."
+          ]
+        },
+        {
+          "h2": "What we do not collect",
+          "p": [
+            "No account data, no passwords, no payment details, no postal addresses, no order history and no precise location. We do not run advertising pixels, we do not build cross-site profiles and we do not sell or rent personal data to anyone."
+          ]
+        },
+        {
+          "h2": "Cookies and local storage",
+          "p": [
+            "This website sets no cookies and writes nothing to your browser storage. Your consent choice stays in the open page and is asked again on your next visit. The full breakdown is on the Cookie Policy page."
+          ]
+        },
+        {
+          "h2": "Why we are allowed to process this data",
+          "p": [
+            "Where we process technical request data we rely on our legitimate interest in operating a secure, functional website and in understanding whether its content is useful. Where we forward interaction data to a measurement layer we rely on your consent, which you can refuse or withdraw at any time without losing access to the offers.",
+            "Answering an email from you is processing at your request, so that we can reply."
+          ]
+        },
+        {
+          "h2": "Affiliate links and the AGM store",
+          "p": [
+            "Every product link on this website points to the official AGM Global Vision EU store and carries campaign parameters so that the referral can be attributed to us. Those parameters identify the campaign and the page placement; they do not identify you personally.",
+            "The moment you leave this website and land on the AGM store, AGM's own policies apply. AGM may set its own cookies, including analytics and checkout cookies, and may process your data for its own purposes. We have no access to the data AGM collects about your order and cannot delete or export it on your behalf."
+          ]
+        },
+        {
+          "h2": "Who we share data with",
+          "p": [
+            "Our hosting and content-delivery provider processes technical request data on our instructions. If a measurement layer is connected, the measurement provider processes the consent-gated interaction data on our instructions. Beyond those processors, and unless we are legally obliged to hand data over, nothing is shared.",
+            "We do not transfer personal data outside the European Economic Area. If a processor ever required it, we would rely on an adequacy decision or on the European Commission's standard contractual clauses."
+          ]
+        },
+        {
+          "h2": "How long we keep it",
+          "p": [
+            "Server logs are kept for a short operational window, typically thirty days, and are then deleted or aggregated. Consent-gated interaction data is kept in aggregate for up to fourteen months. Emails you send us are kept for as long as needed to resolve your enquiry and to show that we did — usually no more than two years."
+          ]
+        },
+        {
+          "h2": "Your rights",
+          "p": [
+            "Under the General Data Protection Regulation you can ask for access to your data, correction of inaccurate data, erasure, restriction of processing, and a portable copy of data you provided. You can object to processing based on legitimate interest, and you can withdraw consent at any time. Write to privacy@agmeuropromo.com and we will respond within one month.",
+            "If you believe we have handled your data unlawfully you can complain to the supervisory authority in the EU member state where you live, where you work, or where the alleged infringement took place. You can also raise a complaint with the authority in the member state where the operator is established. In most cases it helps to contact us first."
+          ]
+        },
+        {
+          "h2": "Children",
+          "p": [
+            "This website is aimed at adults interested in thermal imaging equipment for hunting, wildlife observation, security and outdoor use. It is not directed at children and we do not knowingly collect their data. If you believe a child has sent us personal data, write to us and we will delete it."
+          ]
+        },
+        {
+          "h2": "Security and changes",
+          "p": [
+            "The site is served over TLS only, static, and free of third-party scripts, which removes most of the usual attack surface. No system is perfect, so we keep the data we hold to the minimum described above.",
+            "If this policy changes materially we will update this page and its version date. Check it if you want to know exactly what the current version says."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cookie-policy",
+      "kicker": "Legal",
+      "title": "Cookie Policy",
+      "metaDescription": "agmeuropromo.com sets no cookies. What that means, what is stored where, and which cookies apply when you click through to the AGM store.",
+      "intro": "This page explains the cookie situation on agmeuropromo.com in plain language. The short version: this website sets no cookies and writes nothing to your device's storage. The longer version is below.",
+      "blocks": [
+        {
+          "h2": "Cookies we set",
+          "p": [
+            "None. No first-party cookies are created on any page of this website, and no data is written to localStorage, sessionStorage or IndexedDB.",
+            "Because we set no cookies, there is no cookie banner to dismiss and nothing to opt in to for basic browsing."
+          ]
+        },
+        {
+          "h2": "What happens to your consent choice",
+          "p": [
+            "The measurement prompt you may see is answered for the current visit only. The answer is kept in the page while it is open and is not stored in your browser, so it is asked again on your next visit. Refusing it leaves every part of the page usable, including the offers, filters and comparison."
+          ]
+        },
+        {
+          "h2": "Measurement without cookies",
+          "p": [
+            "If you accept the prompt, the page records two events — that a page was viewed and that an outbound product link was clicked — and places them in in-page measurement layer. It does not transmit them to a third-party advertising network, does not read or write cookies, and does not attempt to recognise you on another site. If no measurement layer is configured by the operator, the events stay in the page and are discarded when you close it."
+          ]
+        },
+        {
+          "h2": "Third-party cookies you may meet after clicking through",
+          "p": [
+            "Product links take you to the official AGM Global Vision EU store, which is a different operator. AGM sets its own cookies there — typically to keep a basket, to remember preferences, to measure traffic and for checkout security. Those cookies are governed by AGM's cookie and privacy policies, which you should read before ordering.",
+            "We have no control over them and no access to what they record about you."
+          ]
+        },
+        {
+          "h2": "Cookies from the content itself",
+          "p": [
+            "Product photographs and campaign artwork are served from this domain, so displaying them creates no third-party requests and no third-party cookies. The site loads no fonts, scripts, frames or pixels from other domains."
+          ]
+        },
+        {
+          "h2": "How to control cookies in your browser",
+          "p": [
+            "You can block or delete cookies in your browser settings, and in most browsers you can ask to be told before a cookie is stored. Blocking cookies for the AGM store may affect the basket and checkout. Your browser's help pages describe the exact steps for your version; clearing site data also removes anything a site stored about you earlier."
+          ]
+        },
+        {
+          "h2": "Questions",
+          "p": [
+            "Write to contact@agmeuropromo.com if anything here is unclear, or to privacy@agmeuropromo.com for a data protection question. Our Privacy Policy explains the rest of the data picture."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "affiliate-disclosure",
+      "kicker": "Legal",
+      "title": "Affiliate Disclosure",
+      "metaDescription": "AGMEUROPROMO is an authorised AGM affiliate. How the commission works, what it does not change, and who actually sells you the product.",
+      "intro": "This website earns money from referrals, and this page says exactly how. It is written to be read in thirty seconds, because a disclosure nobody reads is not a disclosure.",
+      "blocks": [
+        {
+          "h2": "The relationship in one paragraph",
+          "p": [
+            "AGMEUROPROMO operates agmeuropromo.com as an authorised affiliate of AGM Global Vision EU. When you click a product link here and complete a purchase on the AGM store, AGM may pay us a commission. The price you pay is the same as if you had gone to AGM directly: a referral does not add a surcharge, and it does not change AGM's prices, discounts or delivery terms."
+          ]
+        },
+        {
+          "h2": "Who sells you the product",
+          "p": [
+            "AGM Global Vision EU is the seller for every product shown here. The contract of sale is between you and AGM. AGM handles payment, invoicing, delivery, returns, warranty and consumer support. We do not take orders, take payment, hold stock or ship anything, and we cannot change an order you have placed with AGM."
+          ]
+        },
+        {
+          "h2": "How links are tagged",
+          "p": [
+            "Outbound product links carry campaign parameters that tell AGM which campaign and which placement produced the visit. They identify the campaign and the page, not you as a person. Links to AGM are marked as sponsored in the page markup, and no link redirects you automatically — every one of them is clicked by you."
+          ]
+        },
+        {
+          "h2": "How models are selected",
+          "p": [
+            "The models on this page are the handheld thermal monoculars and thermal and digital binoculars in AGM's Autumn and Winter 2026 offer. Weapon-mounted optics are deliberately excluded from this website. Within the selection, ordering is AGM's own offer order by default; the filters and the comparison table exist so you can rank the models by price, saving, detector resolution, lens or rangefinder instead.",
+            "We do not take payment for a higher position, we do not hide a model because it pays less, and we do not invent specifications. Every technical figure belongs to the AGM product page we link to."
+          ]
+        },
+        {
+          "h2": "Product information and prices",
+          "p": [
+            "Names, prices, previous prices, savings and photographs come from AGM and are reproduced with AGM's permission. Prices change; the offer runs from 15 October to 31 December 2026 or while supplies last. Always confirm the current price, availability and specification on the AGM product page before you buy."
+          ]
+        },
+        {
+          "h2": "What this website is not",
+          "p": [
+            "We are not AGM, we do not speak for AGM, and this is not the AGM store. It is an independent guide to one campaign. Nothing here is a product performance claim, a warranty, or a promise that a device suits a particular use — and nothing here is legal, safety or hunting advice. Follow the manufacturer's instructions and the law where you use the device."
+          ]
+        },
+        {
+          "h2": "Questions about this disclosure",
+          "p": [
+            "Write to contact@agmeuropromo.com. If you want to know how a page earns money before you use it, that is a fair question and we will answer it."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "terms-and-conditions",
+      "kicker": "Legal",
+      "title": "Terms & Conditions",
+      "metaDescription": "The terms that apply to your use of agmeuropromo.com, including accuracy of offer information, intellectual property, liability and consumer rights.",
+      "intro": "These terms govern the use of agmeuropromo.com. By browsing the site you accept them. They concern this website only — the purchase of any product is governed by AGM Global Vision EU's own terms.",
+      "blocks": [
+        {
+          "h2": "What this website is",
+          "p": [
+            "agmeuropromo.com is an information and comparison website operated by AGMEUROPROMO. It presents handheld thermal imaging products from the AGM Global Vision EU Autumn and Winter 2026 offer, with prices and links to the official AGM product pages.",
+            "It is not the AGM store, it is not an online shop, and it does not conclude contracts of sale."
+          ]
+        },
+        {
+          "h2": "Orders, payment and delivery",
+          "p": [
+            "Every purchase happens on the AGM Global Vision EU website. Prices, availability, delivery, payment methods, returns, warranty and after-sales service are set and performed by AGM alone, under AGM's terms. Any claim about a purchased product must be raised with AGM."
+          ]
+        },
+        {
+          "h2": "Accuracy of information",
+          "p": [
+            "We reproduce the offer information published by AGM and we try to keep it current, but prices and stock change without notice and an offer can end or be withdrawn early. A figure shown here may therefore be out of date at the moment you read it.",
+            "The binding information is the one shown on the AGM product page at checkout. Specifications are deliberately not restated in detail on this website for that reason; where a technical figure matters, follow the link and read the manufacturer's page."
+          ]
+        },
+        {
+          "h2": "Permitted use",
+          "p": [
+            "You may read, print and share the pages for your own private, non-commercial use. You may not scrape or re-publish the content in bulk, mirror the site, or use it to train or populate a competing product database without our written permission. Automated access that degrades the service for others is not permitted."
+          ]
+        },
+        {
+          "h2": "Intellectual property",
+          "p": [
+            "Product names, model designations, prices and product or campaign photographs belong to AGM Global Vision EU and are reproduced with AGM's permission. AGM and the AGM logo are trademarks of their owner. The page design, structure, written explanation and comparison tools on this website belong to AGMEUROPROMO.",
+            "Nothing on this website grants you a licence to AGM's trademarks or imagery beyond reading the page."
+          ]
+        },
+        {
+          "h2": "Links to other websites",
+          "p": [
+            "Outbound links lead to sites we do not control. We are not responsible for their content, their availability or their data practices. A link is not an endorsement of everything a third-party site publishes."
+          ]
+        },
+        {
+          "h2": "Availability and liability",
+          "p": [
+            "We aim to keep the site available and correct, but it is provided as it is. To the extent permitted by law we are not liable for indirect or consequential loss, or for loss caused by reliance on a price or availability figure that has changed on the seller's side.",
+            "Nothing in these terms limits liability that cannot be limited by law, including liability for death or personal injury caused by negligence, or your statutory rights as a consumer."
+          ]
+        },
+        {
+          "h2": "Your consumer rights and disputes",
+          "p": [
+            "If you are a consumer in the European Union, mandatory consumer protection law applies to your purchase from AGM and cannot be set aside by these terms. A dispute about a purchased product is a matter between you and AGM, and AGM's complaints procedure applies.",
+            "If you have a complaint about this website itself — its content, a broken link, an error in a price we reproduced — write to contact@agmeuropromo.com and we will look at it. Consumers in the EU may also use their national alternative dispute resolution body."
+          ]
+        },
+        {
+          "h2": "Changes and governing law",
+          "p": [
+            "We may update these terms as the offer or the website changes; the version published here is the one that applies. If a provision is found to be unenforceable, the rest remains in force.",
+            "These terms are governed by the law of the European Union and of the member state in which the operator is established, without prejudice to the mandatory consumer protections of the country where you live."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "kicker": "Contact",
+      "title": "Contact",
+      "metaDescription": "How to reach AGMEUROPROMO about this website, and where to go for orders, delivery, returns and warranty on AGM products.",
+      "intro": "This website is run by a small team and email reaches us directly. Here is who to write to, depending on what you need.",
+      "blocks": [
+        {
+          "h2": "General questions about this website",
+          "p": [
+            "Write to contact@agmeuropromo.com. This covers the content of the page, a price or model that looks wrong, a broken link, a suggestion, or a question about the offer as we present it.",
+            "We usually reply within two business days. If you write about a specific model, include its full designation — for example AGM Taipan V2 19-384 — so we can find it quickly."
+          ]
+        },
+        {
+          "h2": "Data protection requests",
+          "p": [
+            "Write to privacy@agmeuropromo.com to ask for access to your data, its correction or erasure, to object to processing, or to withdraw a consent you gave. We answer within one month, as the GDPR requires. The Privacy Policy explains what we hold."
+          ]
+        },
+        {
+          "h2": "Orders, delivery, returns and warranty",
+          "p": [
+            "We cannot help with these, because we do not sell the products. Every order is placed with and fulfilled by AGM Global Vision EU. Keep your order confirmation and contact AGM's customer service through the store where you bought: that is the only party that can look into a payment, a shipment, a return or a repair.",
+            "Please do not send order numbers, payment details or identity documents to the addresses above — they are not needed for a question about this website, and we would rather not hold them."
+          ]
+        },
+        {
+          "h2": "Affiliate, partnership and press",
+          "p": [
+            "For a question about the affiliate relationship, a partnership enquiry or a request to reuse material from this website, write to contact@agmeuropromo.com with a short description and we will route it."
+          ]
+        },
+        {
+          "h2": "Postal address",
+          "p": [
+            "The operator's postal address is available on request for formal correspondence and consumer enquiries; write from the email address you want the reply sent to. This website is a purely online publication and does not receive visitors or returns."
+          ]
+        },
+        {
+          "h2": "Before you write",
+          "p": [
+            "The Privacy Policy, Cookie Policy, Affiliate Disclosure and Terms & Conditions pages answer most questions about how this site works and how it earns money. If your question is about the AGM offer itself, the official AGM offer page linked from this site is the authoritative source."
+          ]
+        }
+      ]
+    }
+  ]
+}

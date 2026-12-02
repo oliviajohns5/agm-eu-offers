@@ -39,6 +39,8 @@ const HEADERS = {
 http.createServer(async (req, res) => {
   let path = decodeURIComponent((req.url || '/').split('?')[0]);
   if (path === '/') path = '/index.html';
+  /* Vercel's cleanUrls: /privacy-policy resolves to /privacy-policy.html */
+  if (!extname(path)) path = path.replace(/\/+$/, '') + '.html';
   const file = join(ROOT, normalize(path).replace(/^(\.\.[/\\])+/, ''));
 
   try {
