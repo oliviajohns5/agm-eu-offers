@@ -290,10 +290,16 @@ const legalNav = (current) => pagesData.pages
   .map((p) => `      <a href="/${p.slug}"${p.slug === current ? ' aria-current="page"' : ''}>${esc(p.title)}</a>`)
   .join('\n');
 
+/* email addresses in policy prose become real mailto links */
+const linkify = (escaped) => escaped.replace(
+  /[\w.+-]+@[\w-]+\.[\w.-]+/g,
+  (m) => `<a href="mailto:${m}">${m}</a>`
+);
+
 const pageBlocks = (page) => page.blocks.map((block) => {
-  const paras = (block.p || []).map((t) => `  <p>${esc(t)}</p>`).join('\n');
+  const paras = (block.p || []).map((t) => `  <p>${linkify(esc(t))}</p>`).join('\n');
   const list = block.list
-    ? `\n  <ul>\n${block.list.map((li) => `    <li>${esc(li)}</li>`).join('\n')}\n  </ul>`
+    ? `\n  <ul>\n${block.list.map((li) => `    <li>${linkify(esc(li))}</li>`).join('\n')}\n  </ul>`
     : '';
   return `  <h2>${esc(block.h2)}</h2>\n${paras}${list}`;
 }).join('\n\n');

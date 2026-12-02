@@ -812,6 +812,8 @@ summary:focus-visible,
 .ag-disclosure__more a { color: var(--brand-dark); font-weight: 700; }
 
 @media (max-width: 700px) {
+  /* justification only makes sense on a wide measure */
+  .ag-prose p, .ag-prose li, .ag-points p, .ag-faq p, .ag-intro--tight { text-align: left; hyphens: none; }
   .ag-legal { padding: 18px; }
   .ag-legal-nav { gap: 6px; padding: 12px 0; }
   .ag-legal-nav a { padding: 5px 10px; font-size: 11px; }

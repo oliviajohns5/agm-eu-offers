@@ -16,6 +16,8 @@ no framework, no runtime, no third-party scripts, no cookies.
 | Selection guide, full-width justified text | `docs/03-guide.jpg` |
 | Mobile 390 px — gradient hero | `docs/04-mobile.jpg` |
 | Mobile 390 px — product rows | `docs/05-mobile-cards.jpg` |
+| Policy page — desktop | `docs/07-legal-page.jpg` |
+| Policy page — mobile | `docs/06-legal-mobile.jpg` |
 
 Page order: banner → title → intro → disclosure → offer cards → Special Promotion → Stock Clearance →
 Deal Finder → comparison → terms → selection guide → FAQ → about. The banner leads the page (no title
@@ -44,7 +46,9 @@ the brief's product count was wrong.
 | Path | What it is |
 | --- | --- |
 | `data/catalog.json` | The catalogue: 18 product records, prices, official URLs, images, publish status |
-| `data/site.json` | Copy, offer sections (incl. campaign creative), affiliate placeholders, publishing gates, analytics switches |
+| `data/site.json` | Copy, offer sections (incl. campaign creative), affiliate identity and policy URLs, publishing gates, analytics switches |
+| `data/pages.json` | Text of the five policy pages (privacy, cookies, disclosure, terms, contact) |
+| `src/page-template.html` | Shell for the policy pages: top strip, single panel, policy nav, footer |
 | `src/template.html` | The page shell with `{{PLACEHOLDERS}}` |
 | `src/assets/styles.css` | Design system, mobile-first, no inline styles (strict CSP) |
 | `src/assets/app.js` | Deal Finder, comparison pinning, consent-gated measurement |
@@ -158,3 +162,30 @@ The site name and operator name are a single config value — `affiliate.siteNam
 `affiliate.legalEntity` in `data/site.json`, both `AGMEUROPROMO`. It is rendered in the top strip, the
 footer, the about panel, the disclosure, the FAQ, the JSON-LD organization, `og:site_name` and the 404
 page. Change it in one place.
+
+## Policy pages
+
+Five standalone pages are built from `data/pages.json`, each with its own `h1`, description, canonical,
+policy nav, `mailto` contacts and a link back to the offers:
+
+| Page | URL |
+| --- | --- |
+| Privacy Policy | `/privacy-policy` |
+| Cookie Policy | `/cookie-policy` |
+| Affiliate Disclosure | `/affiliate-disclosure` |
+| Terms & Conditions | `/terms-and-conditions` |
+| Contact | `/contact` |
+
+They are real files in `dist/` (`privacy-policy.html` etc.), resolved by Vercel's `cleanUrls`, so the URLs
+work without an extension. The offer page footer, the About panel and the disclosure note all link to
+them; `npm run check` resolves every internal `href` against the built files and fails if a link points at
+something that does not exist.
+
+The text is written to match what the build actually does: no cookies are set, no third-party scripts run,
+interaction events are consent-gated, and AGM EU is the seller for every product. Edit `data/pages.json`
+and the pages rebuild — nothing is hardcoded in the templates.
+
+**Before publishing**, have a lawyer in the operator's jurisdiction review `/terms-and-conditions` and
+`/privacy-policy`: they identify the operator by trade name only, state that the postal address is
+available on request, and defer to the law of the operator's member state. Those three points should be
+replaced with the registered entity details once known.
