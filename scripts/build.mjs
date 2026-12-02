@@ -147,15 +147,15 @@ function hreflangBlock(slug) {
 const IMAGE_MODE = process.env.IMAGE_MODE === 'placeholder' ? 'placeholder' : 'remote';
 if (IMAGE_MODE === 'placeholder') notices.push('IMAGE_MODE=placeholder — product images swapped for the local frame. Do not deploy this build.');
 
-const localeSuffix = (loc) => (loc.code === 'en' ? '' : `-${loc.code}`);
+/* Campaign artwork: AGM's own regional pages reuse the English creatives in every
+   language (it.agmglobalvision.eu, es.…, fr.…, pl.…, de.… all show the same English
+   banners), so we do the same. Only the alt text is translated. */
 const heroImage = (loc) => (IMAGE_MODE === 'placeholder' && loc.code === 'en'
   ? '/assets/placeholder.svg'
-  : `/assets/img/campaign/hero-aw2026${localeSuffix(loc)}.jpg`);
+  : '/assets/img/campaign/hero-aw2026.jpg');
 const promoImage = (loc, fallback) => {
   if (IMAGE_MODE === 'placeholder') return '/assets/placeholder.svg';
-  if (!fallback) return '';
-  const localized = `/assets/img/campaign/special-promotion${localeSuffix(loc)}.jpg`;
-  return existsSync(join(ROOT, 'src', localized)) ? localized : fallback;
+  return fallback || '';
 };
 
 const imgSrc = (p) => (IMAGE_MODE === 'placeholder' ? '/assets/placeholder.svg'
@@ -184,7 +184,6 @@ for (const loc of locales) {
   });
   const eur = (n) => money.format(n).replace(/\u00a0/g, ' ');
 
-  const suffix = localeSuffix(loc);
   const langSwitcher = locales.map((other) => {
     const target = homePath(other);
     const current = other.code === loc.code;

@@ -176,15 +176,29 @@ for (const loc of locales) {
     }
   }
 
-  /* campaign artwork per locale */
+  /* campaign artwork: the English creatives in every language, translated alt text */
   const heroSrc = (html.match(/class="ag-hero-image">\s*<img src="([^"]+)"/) || [])[1] || '';
-  const heroFile = join(DIST, heroSrc.replace(/^\//, ''));
-  if (heroSrc) { existsSync(heroFile) ? ok(`${tag} hero artwork ${heroSrc}`) : bad(`${tag} hero artwork missing: ${heroSrc}`); }
+  heroSrc === '/assets/img/campaign/hero-aw2026.jpg'
+    ? ok(`${tag} hero uses the AGM English creative`)
+    : bad(`${tag} hero artwork is ${heroSrc || 'missing'}`);
+  existsSync(join(DIST, 'assets/img/campaign/hero-aw2026.jpg'))
+    ? ok(`${tag} hero creative on disk`) : bad(`${tag} hero creative missing from dist`);
   const spot = (html.match(/class="ag-spotlight"[\s\S]{0,400}?<img[^>]+src="([^"]+)"/) || [])[1];
   if (spot) {
-    existsSync(join(DIST, spot.replace(/^\//, ''))) ? ok(`${tag} spotlight artwork ${spot}`) : bad(`${tag} spotlight artwork missing`);
-    if (loc.code !== 'en' && spot.includes('special-promotion-') === false) warn(`${tag} spotlight uses the English creative`);
-    else if (loc.code !== 'en') ok(`${tag} localized spotlight creative`);
+    spot === '/assets/img/campaign/special-promotion.jpg'
+      ? ok(`${tag} spotlight uses the AGM English creative`)
+      : bad(`${tag} spotlight artwork is ${spot}`);
+    existsSync(join(DIST, spot.replace(/^\//, ''))) ? ok(`${tag} spotlight creative on disk`) : bad(`${tag} spotlight creative missing from dist`);
+  }
+  const heroAlt = (html.match(/class="ag-hero-image">\s*<img[^>]+alt="([^"]*)"/) || [])[1] || '';
+  const spotAlt = (html.match(/class="ag-spotlight"[\s\S]{0,400}?<img[^>]+alt="([^"]*)"/) || [])[1] || '';
+  heroAlt === loc.copy.heroAlt ? ok(`${tag} hero alt text from the locale file`) : bad(`${tag} hero alt text wrong`);
+  if (spot) {
+    spotAlt === loc.sections['agm-special-promotion'].bannerAlt
+      ? ok(`${tag} spotlight alt text from the locale file`) : bad(`${tag} spotlight alt text wrong`);
+  }
+  if (loc.code !== 'en') {
+    heroAlt !== en.copy.heroAlt ? ok(`${tag} hero alt translated`) : bad(`${tag} hero alt still English`);
   }
 
   /* housekeeping */
