@@ -13,7 +13,52 @@
   var noteEl = document.getElementById('compare-note');
   var grids = Array.prototype.slice.call(document.querySelectorAll('.ag-grid'));
 
+  /* ---------- consent banner -------------------------------------------
+     The Google tag is loaded by /assets/gtm.js with Consent Mode defaults
+     set to denied. This only flips storage to granted after an explicit
+     "Accept", and remembers the answer so we do not ask on every page.
+     ------------------------------------------------------------------- */
+
+  function consentUpdate(granted) {
+    if (typeof window.agmConsentUpdate === 'function') window.agmConsentUpdate(granted);
+  }
+
+  (function consentBanner() {
+    var KEY = document.body.getAttribute('data-consent-key') || 'agm-consent';
+    var banner = document.getElementById('ag-consent');
+    if (!banner) return;
+    var accept = banner.querySelector('[data-consent-accept]');
+    var decline = banner.querySelector('[data-consent-decline]');
+
+    function stored() {
+      try { return window.localStorage.getItem(KEY); } catch (e) { return null; }
+    }
+    function remember(value) {
+      try { window.localStorage.setItem(KEY, value); } catch (e) {}
+    }
+    function apply(granted) {
+      root.setAttribute('data-consent', granted ? 'granted' : 'denied');
+      consentUpdate(granted);
+      banner.hidden = true;
+      if (granted && form) trackList();
+    }
+
+    var prior = stored();
+    if (prior === 'granted') {
+      root.setAttribute('data-consent', 'granted');
+      consentUpdate(true);
+    } else if (prior === 'denied') {
+      root.setAttribute('data-consent', 'denied');
+    } else {
+      banner.hidden = false;
+    }
+
+    if (accept) accept.addEventListener('click', function () { remember('granted'); apply(true); });
+    if (decline) decline.addEventListener('click', function () { remember('denied'); apply(false); });
+  })();
+
   if (!form || !cards.length) return;
+
 
   var els = {
     type: document.getElementById('f-type'),

@@ -172,7 +172,12 @@
     "policyNavAria": "Politiques du site",
     "legalFoot": "Des questions sur cette page ? Écrivez à {email}. Pour les commandes, la livraison, les retours et la garantie, contactez AGM Global Vision EU — ce site web ne vend pas les produits.",
     "legalFootLink": "AGM Global Vision EU",
-    "aboutLabel": "Exploitant"
+    "aboutLabel": "Exploitant",
+    "consentTitle": "Cookies et mesure",
+    "consentBody": "Ce site charge un tag Google pour mesurer la performance des offres. Rien n’est enregistré sur votre appareil tant que vous n’avez pas accepté. Vous pouvez refuser et continuer à parcourir toutes les offres.",
+    "consentAccept": "Accepter",
+    "consentDecline": "Refuser",
+    "consentLink": "Politique de cookies"
   },
   "sections": {
     "agm-special-promotion": {
@@ -248,7 +253,7 @@
         {
           "h2": "Cookies et stockage local",
           "p": [
-            "Ce site web ne dépose aucun cookie et n’écrit rien dans le stockage de votre navigateur. Votre choix de consentement reste dans la page ouverte et vous est demandé à nouveau lors de votre prochaine visite. Le détail complet figure sur la page Politique de cookies."
+            "Le code de la page ne dépose aucun cookie. Google Tag Manager est chargé sur chaque page : tant que vous n’avez pas répondu au bandeau de consentement, il s’exécute avec le stockage analytique et publicitaire refusé, et après votre acceptation, Google peut déposer les cookies de mesure répertoriés sur la page Politique de cookies. Votre choix de consentement est conservé dans votre navigateur afin que nous ne vous le demandions pas à chaque page ; l’effacement des données de site le retire."
           ]
         },
         {
@@ -268,7 +273,7 @@
         {
           "h2": "Destinataires des données",
           "p": [
-            "Notre prestataire d’hébergement et de diffusion de contenu traite les données techniques de requête sur nos instructions. Si une couche de mesure est connectée, le prestataire de mesure traite les données d’interaction soumises à consentement sur nos instructions. En dehors de ces sous-traitants, et sauf obligation légale de transmettre des données, aucune donnée n’est partagée.",
+            "Notre prestataire d’hébergement et de diffusion de contenu traite les données techniques de requête sur nos instructions. Google Ireland Limited traite les données d’interaction soumises à consentement en qualité de sous-traitant, via Google Tag Manager. En dehors de ces sous-traitants, et sauf obligation légale de transmettre des données, aucune donnée n’est partagée.",
             "Nous ne transférons pas de données personnelles en dehors de l’Espace économique européen. Si un sous-traitant l’exigeait un jour, nous nous appuierions sur une décision d’adéquation ou sur les clauses contractuelles types de la Commission européenne."
           ]
         },
@@ -294,7 +299,7 @@
         {
           "h2": "Sécurité et modifications",
           "p": [
-            "Le site n’est servi qu’en TLS, sous forme statique et sans scripts tiers, ce qui élimine l’essentiel de la surface d’attaque habituelle. Aucun système n’étant parfait, nous limitons les données détenues au minimum décrit ci-dessus.",
+            "Le site n’est servi qu’en TLS et est par ailleurs statique. Le seul script tiers est Google Tag Manager, chargé sous le bandeau de consentement et sous Google Consent Mode, ce qui maintient la surface d’attaque habituelle à un niveau réduit. Aucun système n’étant parfait, nous limitons les données détenues au minimum décrit ci-dessus.",
             "En cas de modification substantielle de la présente politique, nous mettrons à jour cette page ainsi que sa date de version. Consultez-la si vous souhaitez savoir exactement ce que dit la version en vigueur."
           ]
         }
@@ -304,25 +309,33 @@
       "kicker": "Mentions légales",
       "title": "Politique de cookies",
       "metaDescription": "{domain} ne dépose aucun cookie. Ce que cela signifie, ce qui est stocké et où, et quels cookies s’appliquent lorsque vous cliquez vers la boutique AGM.",
-      "intro": "Cette page explique simplement la situation en matière de cookies sur {domain}. En bref : ce site web ne dépose aucun cookie et n’écrit rien dans le stockage de votre appareil. La version détaillée suit.",
+      "intro": "Cette page explique en des termes simples les cookies et les tags présents sur {domain}. En bref : le code de la page ne dépose lui-même aucun cookie, et le tag Google exécuté sur chaque page reste désactivé pour tout stockage tant que vous n’avez pas répondu au bandeau de consentement. La version détaillée suit.",
       "blocks": [
         {
           "h2": "Cookies que nous déposons",
           "p": [
-            "Aucun. Aucun cookie propre n’est créé sur aucune page de ce site web, et aucune donnée n’est écrite dans localStorage, sessionStorage ou IndexedDB.",
-            "Comme nous ne déposons aucun cookie, il n’y a aucun bandeau cookie à fermer et rien à accepter pour la navigation de base."
+            "Aucun cookie propre n’est créé par le code de la page, et rien n’est écrit dans sessionStorage ni dans IndexedDB. Une seule exception : votre réponse au bandeau de consentement, conservée dans localStorage sous la clé agm-consent afin que nous ne vous la redemandions pas à chaque page.",
+            "Le bandeau s’affiche parce qu’un tag Google est chargé sur chaque page. Refuser maintient le stockage Google désactivé et laisse toute la page utilisable, y compris les offres, les filtres et la comparaison."
           ]
         },
         {
           "h2": "Ce qu’il advient de votre choix de consentement",
           "p": [
-            "L’invitation à la mesure que vous pouvez voir ne reçoit de réponse que pour la visite en cours. La réponse est conservée dans la page tant que celle-ci est ouverte et n’est pas enregistrée dans votre navigateur : elle vous sera donc redemandée lors de votre prochaine visite. La refuser laisse toute la page utilisable, y compris les offres, les filtres et la comparaison."
+            "Votre réponse est conservée dans votre navigateur et appliquée automatiquement lors de votre prochaine visite. Accepter autorise le stockage Google pour la mesure ; refuser le maintient refusé. L’effacement des données de site dans votre navigateur retire ce choix, et le bandeau vous sera présenté à nouveau."
           ]
         },
         {
           "h2": "Mesure sans cookies",
           "p": [
-            "Si vous acceptez l’invitation, la page enregistre deux événements — la consultation d’une page et le clic sur un lien produit sortant — et les place dans la couche de mesure intégrée à la page. Elle ne les transmet pas à un réseau publicitaire tiers, ne lit et n’écrit aucun cookie et ne tente pas de vous reconnaître sur un autre site. Si aucune couche de mesure n’est configurée par l’exploitant, les événements restent dans la page et sont perdus à sa fermeture."
+            "Les consultations de page et les clics sur les liens produits sortants sont placés dans une couche de données. Google Tag Manager (conteneur GTM-53488JGJ) s’exécute sur chaque page et reçoit ces événements. Tant que vous n’avez pas accepté, Google Consent Mode maintient le stockage analytique et publicitaire refusé : le conteneur s’exécute donc sans cookie ni identifiant. Si vous acceptez, Google peut enregistrer des identifiants comme décrit dans la section suivante."
+          ]
+        },
+        {
+          "h2": "Cookies que Google peut déposer après votre acceptation",
+          "p": [
+            "_ga et _ga_* — distinguent les visites et les sessions à des fins de mesure, pendant une durée maximale de treize mois.",
+            "_gcl_au — enregistre qu’un lien de campagne vous a conduit jusqu’ici, pendant une durée maximale de trois mois.",
+            "Ces cookies sont déposés par Google Ireland Limited en qualité de sous-traitant, et non par ce site web. Refuser le bandeau les empêche."
           ]
         },
         {
@@ -335,7 +348,7 @@
         {
           "h2": "Cookies issus du contenu lui-même",
           "p": [
-            "Les photographies de produits et les visuels de campagne sont servis depuis ce domaine : leur affichage ne génère donc aucune requête tierce ni aucun cookie tiers. Le site ne charge aucune police, aucun script, aucune iframe et aucun pixel depuis d’autres domaines."
+            "Les photographies de produits et les visuels de campagne sont servis depuis ce domaine : leur affichage ne génère donc aucune requête tierce. Le seul script tiers du site est Google Tag Manager, chargé depuis googletagmanager.com ; aucune police, aucun cadre et aucun pixel n’est chargé depuis ailleurs."
           ]
         },
         {

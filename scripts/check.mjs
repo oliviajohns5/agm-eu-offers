@@ -201,6 +201,26 @@ for (const loc of locales) {
     heroAlt !== en.copy.heroAlt ? ok(`${tag} hero alt translated`) : bad(`${tag} hero alt still English`);
   }
 
+  /* Google tag on every page, consent-gated */
+  const shouldTag = Boolean(site.analytics && site.analytics.gtmId);
+  const gtmId = shouldTag ? site.analytics.gtmId : '';
+  if (shouldTag) {
+    html.includes('<script src="/assets/gtm.js"></script>')
+      ? ok(`${tag} loads /assets/gtm.js`) : bad(`${tag} missing the Google tag loader`);
+    html.includes(`ns.html?id=${gtmId}`)
+      ? ok(`${tag} GTM noscript fallback`) : bad(`${tag} missing the GTM noscript fallback`);
+    html.includes('id="ag-consent"')
+      ? ok(`${tag} consent banner present`) : bad(`${tag} consent banner missing`);
+    html.includes(`data-consent-accept`) && html.includes(`data-consent-decline`)
+      ? ok(`${tag} banner has accept + decline`) : bad(`${tag} banner buttons missing`);
+    html.includes(text(loc.ui.consentAccept)) && html.includes(text(loc.ui.consentTitle))
+      ? ok(`${tag} banner copy localized`) : bad(`${tag} banner copy not localized`);
+    html.includes(`href="${prefix(loc)}/cookie-policy"`) && html.includes(text(loc.ui.consentLink))
+      ? ok(`${tag} banner links the cookie policy`) : bad(`${tag} banner cookie link missing`);
+    if (loc.code !== 'en' && text(loc.ui.consentAccept) === text(en.ui.consentAccept))
+      bad(`${tag} consent button still English`);
+  }
+
   /* housekeeping */
   if (/\{\{[A-Z0-9_]+\}\}/.test(html)) bad(`${tag} template placeholder left in output`);
   if (/\[[A-Z][A-Z0-9 _]{3,}\]/.test(html)) bad(`${tag} bracketed placeholder left in output`);
@@ -247,6 +267,27 @@ const badNoopener = ctas.filter((a) => !/noopener/.test(a)).length;
 badRel === 0 ? ok(`${ctas.length} CTA links, all rel="sponsored"`) : bad(`${badRel} CTA links missing sponsored`);
 badUtm === 0 ? ok('all CTA links carry the four UTM parameters') : bad(`${badUtm} CTA links missing UTMs`);
 badNoopener === 0 ? ok('all CTA links carry noopener') : bad(`${badNoopener} CTA links missing noopener`);
+
+if (site.analytics && site.analytics.gtmId) {
+  const gtmFile = join(DIST, 'assets/gtm.js');
+  if (!existsSync(gtmFile)) bad('dist/assets/gtm.js was not generated');
+  else {
+    const asset = await readFile(gtmFile, 'utf8');
+    asset.includes(site.analytics.gtmId) ? ok(`gtm.js carries ${site.analytics.gtmId}`) : bad('gtm.js has the wrong container id');
+    /ad_storage:\s*'denied'/.test(asset) && /analytics_storage:\s*'denied'/.test(asset)
+      ? ok('Consent Mode defaults are denied before the container loads')
+      : bad('Consent Mode defaults are not denied');
+    asset.indexOf("gtag('consent', 'default'") < asset.indexOf('googletagmanager.com/gtm.js')
+      ? ok('consent defaults set before the container request') : bad('container loads before the consent defaults');
+    /granted/.test(asset) ? ok('gtm.js honours a stored grant') : warn('gtm.js never grants storage');
+  }
+  const conf = JSON.parse(await readFile(join(ROOT, 'vercel.json'), 'utf8'));
+  const cspHeader = (conf.headers?.[0]?.headers || []).find((h) => h.key === 'Content-Security-Policy');
+  const csp = cspHeader ? cspHeader.value : '';
+  csp.includes('googletagmanager.com') ? ok('CSP allows the Google tag hosts') : bad('CSP blocks the Google tag');
+  csp.includes("script-src 'self'") ? ok('CSP keeps a script-src allowlist') : warn('CSP script-src missing');
+  /frame-src[^;]*googletagmanager/.test(csp) ? ok('CSP frame-src allows the GTM noscript frame') : bad('CSP blocks the GTM frame');
+}
 
 if (!/User-agent: (Googlebot|AdsBot)/i.test(robotsTxt)) ok('robots.txt does not single out Googlebot/AdsBot');
 if (!/meta http-equiv="refresh"/i.test(await readFile(join(DIST, landingFile(en)), 'utf8'))) ok('no meta refresh');

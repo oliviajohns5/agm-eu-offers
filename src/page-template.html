@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{{GTM_HEAD}}
 <title>{{TITLE}}</title>
 <meta name="description" content="{{META_DESCRIPTION}}">
 <meta name="robots" content="{{ROBOTS}}">
@@ -24,6 +25,8 @@
 </script>
 </head>
 <body class="ag-legal-page" data-locale="{{LOCALE}}">
+{{GTM_BODY}}
+{{CONSENT_BANNER}}
 <a class="skip" href="#legal">{{UI_LEGALSKIP}}</a>
 
 <header class="topbar">
@@ -78,5 +81,6 @@
   </div>
 </footer>
 
+<script src="/assets/app.js" defer></script>
 </body>
 </html>

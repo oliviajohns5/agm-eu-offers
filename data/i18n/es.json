@@ -172,7 +172,12 @@
     "policyNavAria": "Políticas del sitio",
     "legalFoot": "¿Tiene preguntas sobre esta página? Escriba a {email}. Para pedidos, entregas, devoluciones y garantía, diríjase a AGM Global Vision EU: este sitio web no vende los productos.",
     "legalFootLink": "AGM Global Vision EU",
-    "aboutLabel": "Operador"
+    "aboutLabel": "Operador",
+    "consentTitle": "Cookies y medición",
+    "consentBody": "Este sitio web carga una etiqueta de Google para medir el rendimiento de la oferta. No se almacena nada en su dispositivo hasta que usted acepte. Puede rechazarlo y seguir navegando por todas las ofertas.",
+    "consentAccept": "Aceptar",
+    "consentDecline": "Rechazar",
+    "consentLink": "Política de cookies"
   },
   "sections": {
     "agm-special-promotion": {
@@ -248,7 +253,7 @@
         {
           "h2": "Cookies y almacenamiento local",
           "p": [
-            "Este sitio web no instala cookies ni escribe nada en el almacenamiento de su navegador. Su elección de consentimiento permanece en la página abierta y se le volverá a preguntar en su próxima visita. El desglose completo figura en la página de la Política de cookies."
+            "El código de la página no instala cookies. Google Tag Manager se carga en todas las páginas: hasta que usted responda al aviso de consentimiento se ejecuta con el almacenamiento de analítica y de publicidad denegado, y una vez que acepte, Google podrá instalar las cookies de medición enumeradas en la página de la Política de cookies. Su elección de consentimiento se guarda en su navegador para no preguntárselo en cada página; si borra los datos del sitio, se retira."
           ]
         },
         {
@@ -268,7 +273,7 @@
         {
           "h2": "Con quién compartimos los datos",
           "p": [
-            "Nuestro proveedor de alojamiento y distribución de contenidos trata datos técnicos de la solicitud siguiendo nuestras instrucciones. Si se conecta una capa de medición, el proveedor de medición trata los datos de interacción sujetos a consentimiento siguiendo nuestras instrucciones. Más allá de esos encargados del tratamiento, y salvo que estemos legalmente obligados a ceder datos, no se comparte nada.",
+            "Nuestro proveedor de alojamiento y distribución de contenidos trata datos técnicos de la solicitud siguiendo nuestras instrucciones. Google Ireland Limited trata los datos de interacción sujetos a consentimiento como nuestro encargado del tratamiento a través de Google Tag Manager. Más allá de esos encargados del tratamiento, y salvo que estemos legalmente obligados a ceder datos, no se comparte nada.",
             "No transferimos datos personales fuera del Espacio Económico Europeo. Si algún encargado del tratamiento lo exigiera, nos basaríamos en una decisión de adecuación o en las cláusulas contractuales tipo de la Comisión Europea."
           ]
         },
@@ -294,7 +299,7 @@
         {
           "h2": "Seguridad y cambios",
           "p": [
-            "El sitio se sirve únicamente a través de TLS, es estático y no contiene scripts de terceros, lo que elimina la mayor parte de la superficie de ataque habitual. Ningún sistema es perfecto, por lo que mantenemos los datos que conservamos en el mínimo descrito anteriormente.",
+            "El sitio se sirve únicamente a través de TLS y por lo demás es estático. El único script de terceros es Google Tag Manager, cargado bajo el aviso de consentimiento y Google Consent Mode, lo que mantiene pequeña la superficie de ataque habitual. Ningún sistema es perfecto, por lo que mantenemos los datos que conservamos en el mínimo descrito anteriormente.",
             "Si esta política cambia de forma sustancial, actualizaremos esta página y la fecha de su versión. Consúltela si desea saber exactamente qué dice la versión vigente."
           ]
         }
@@ -304,25 +309,33 @@
       "kicker": "Legal",
       "title": "Política de cookies",
       "metaDescription": "{domain} no instala cookies. Qué significa esto, qué se almacena y dónde, y qué cookies se aplican cuando usted accede a la tienda de AGM.",
-      "intro": "Esta página explica en un lenguaje sencillo la situación de las cookies en {domain}. La versión breve: este sitio web no instala cookies ni escribe nada en el almacenamiento de su dispositivo. La versión extensa figura a continuación.",
+      "intro": "Esta página explica en un lenguaje sencillo las cookies y las etiquetas de {domain}. La versión breve: el código de la página no instala cookies por sí mismo y la etiqueta de Google que se ejecuta en todas las páginas permanece desactivada en cuanto al almacenamiento hasta que usted responda al aviso de consentimiento. La versión extensa figura a continuación.",
       "blocks": [
         {
           "h2": "Cookies que instalamos",
           "p": [
-            "Ninguna. No se crean cookies propias en ninguna página de este sitio web y no se escriben datos en localStorage, sessionStorage ni IndexedDB.",
-            "Dado que no instalamos cookies, no hay ningún banner de cookies que cerrar ni nada que aceptar para la navegación básica."
+            "El código de la página no crea cookies propias y no escribe nada en sessionStorage ni en IndexedDB. La única excepción es su respuesta al aviso de consentimiento, que se guarda en localStorage con la clave agm-consent para no volver a preguntárselo en cada página.",
+            "El aviso aparece porque se carga una etiqueta de Google en todas las páginas. Si lo rechaza, el almacenamiento de Google permanece desactivado y todas las partes de la página siguen siendo utilizables, incluidas las ofertas, los filtros y la comparación."
           ]
         },
         {
           "h2": "Qué ocurre con su elección de consentimiento",
           "p": [
-            "El aviso de medición que puede ver se responde únicamente para la visita actual. La respuesta se mantiene en la página mientras está abierta y no se almacena en su navegador, por lo que se le volverá a preguntar en su próxima visita. Si lo rechaza, todas las partes de la página siguen siendo utilizables, incluidas las ofertas, los filtros y la comparación."
+            "Su respuesta se guarda en su navegador y se aplica automáticamente en su próxima visita. Si acepta, se permite el almacenamiento de Google con fines de medición; si rechaza, se mantiene denegado. Si borra los datos del sitio en su navegador, retira esa elección y el aviso volverá a preguntárselo."
           ]
         },
         {
           "h2": "Medición sin cookies",
           "p": [
-            "Si acepta el aviso, la página registra dos eventos —que se ha visto una página y que se ha hecho clic en un enlace de producto de salida— y los coloca en la capa de medición integrada en la página. No los transmite a una red publicitaria de terceros, no lee ni escribe cookies y no intenta reconocerle en otro sitio. Si el operador no ha configurado ninguna capa de medición, los eventos permanecen en la página y se descartan al cerrarla."
+            "Las páginas vistas y los clics en enlaces de producto de salida se colocan en una capa de datos. Google Tag Manager (contenedor GTM-53488JGJ) se ejecuta en todas las páginas y recibe esos eventos. Hasta que usted acepte, Google Consent Mode mantiene denegado el almacenamiento de analítica y de publicidad, por lo que el contenedor funciona sin cookies ni identificadores. Si acepta, Google podrá almacenar identificadores tal como se describe en el apartado siguiente."
+          ]
+        },
+        {
+          "h2": "Cookies que Google puede instalar después de que usted acepte",
+          "p": [
+            "_ga y _ga_* — distinguen visitas y sesiones con fines de medición, durante un máximo de 13 meses.",
+            "_gcl_au — registra que un enlace de campaña le trajo hasta aquí, durante un máximo de 3 meses.",
+            "Estas cookies las instala Google Ireland Limited como nuestro encargado del tratamiento, no este sitio web. Rechazar el aviso las impide."
           ]
         },
         {
@@ -335,7 +348,7 @@
         {
           "h2": "Cookies procedentes del propio contenido",
           "p": [
-            "Las fotografías de producto y los materiales gráficos de la campaña se sirven desde este dominio, por lo que su visualización no genera solicitudes ni cookies de terceros. El sitio no carga fuentes, scripts, marcos ni píxeles de otros dominios."
+            "Las fotografías de producto y los materiales gráficos de la campaña se sirven desde este dominio, por lo que su visualización no genera solicitudes de terceros. El único script de terceros del sitio es Google Tag Manager, cargado desde googletagmanager.com; no se cargan fuentes, marcos ni píxeles desde ningún otro lugar."
           ]
         },
         {

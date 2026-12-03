@@ -172,7 +172,12 @@
     "policyNavAria": "Site policies",
     "legalFoot": "Questions about this page? Write to {email}. For orders, delivery, returns and warranty, contact AGM Global Vision EU — this website does not sell the products.",
     "legalFootLink": "AGM Global Vision EU",
-    "aboutLabel": "Operator"
+    "aboutLabel": "Operator",
+    "consentTitle": "Cookies and measurement",
+    "consentBody": "This site loads a Google tag to measure offer performance. Nothing is stored on your device until you accept. You can decline and still browse every offer.",
+    "consentAccept": "Accept",
+    "consentDecline": "Decline",
+    "consentLink": "Cookie Policy"
   },
   "sections": {
     "agm-special-promotion": {
@@ -248,7 +253,7 @@
         {
           "h2": "Cookies and local storage",
           "p": [
-            "This website sets no cookies and writes nothing to your browser storage. Your consent choice stays in the open page and is asked again on your next visit. The full breakdown is on the Cookie Policy page."
+            "The page code sets no cookies. Google Tag Manager is loaded on every page: until you answer the consent banner it runs with analytics and advertising storage denied, and after you accept, Google may set the measurement cookies listed on the Cookie Policy page. Your consent choice is stored in your browser so that we do not ask on every page; clearing site data withdraws it."
           ]
         },
         {
@@ -268,7 +273,7 @@
         {
           "h2": "Who we share data with",
           "p": [
-            "Our hosting and content-delivery provider processes technical request data on our instructions. If a measurement layer is connected, the measurement provider processes the consent-gated interaction data on our instructions. Beyond those processors, and unless we are legally obliged to hand data over, nothing is shared.",
+            "Our hosting and content-delivery provider processes technical request data on our instructions. Google Ireland Limited processes the consent-gated interaction data as our processor through Google Tag Manager. Beyond those processors, and unless we are legally obliged to hand data over, nothing is shared.",
             "We do not transfer personal data outside the European Economic Area. If a processor ever required it, we would rely on an adequacy decision or on the European Commission's standard contractual clauses."
           ]
         },
@@ -294,7 +299,7 @@
         {
           "h2": "Security and changes",
           "p": [
-            "The site is served over TLS only, static, and free of third-party scripts, which removes most of the usual attack surface. No system is perfect, so we keep the data we hold to the minimum described above.",
+            "The site is served over TLS only and is otherwise static. The single third-party script is Google Tag Manager, loaded under the consent banner and Google Consent Mode, which keeps the usual attack surface small. No system is perfect, so we keep the data we hold to the minimum described above.",
             "If this policy changes materially we will update this page and its version date. Check it if you want to know exactly what the current version says."
           ]
         }
@@ -304,25 +309,33 @@
       "kicker": "Legal",
       "title": "Cookie Policy",
       "metaDescription": "{domain} sets no cookies. What that means, what is stored where, and which cookies apply when you click through to the AGM store.",
-      "intro": "This page explains the cookie situation on {domain} in plain language. The short version: this website sets no cookies and writes nothing to your device's storage. The longer version is below.",
+      "intro": "This page explains the cookies and tags on {domain} in plain language. The short version: the page code itself sets no cookies, and the Google tag that runs on every page is kept switched off for storage until you answer the consent banner. The longer version is below.",
       "blocks": [
         {
           "h2": "Cookies we set",
           "p": [
-            "None. No first-party cookies are created on any page of this website, and no data is written to localStorage, sessionStorage or IndexedDB.",
-            "Because we set no cookies, there is no cookie banner to dismiss and nothing to opt in to for basic browsing."
+            "No first-party cookies are created by the page code, and nothing is written to sessionStorage or IndexedDB. The one exception is your answer to the consent banner, which is kept in localStorage under the key agm-consent so that we do not ask again on every page.",
+            "The banner appears because a Google tag is loaded on every page. Declining keeps Google storage switched off and leaves every part of the page usable, including the offers, the filters and the comparison."
           ]
         },
         {
           "h2": "What happens to your consent choice",
           "p": [
-            "The measurement prompt you may see is answered for the current visit only. The answer is kept in the page while it is open and is not stored in your browser, so it is asked again on your next visit. Refusing it leaves every part of the page usable, including the offers, filters and comparison."
+            "Your answer is stored in your browser and applied automatically on your next visit. Accepting allows Google storage for measurement; declining keeps it denied. Clearing site data in your browser withdraws the choice, and the banner will ask again."
           ]
         },
         {
           "h2": "Measurement without cookies",
           "p": [
-            "If you accept the prompt, the page records two events — that a page was viewed and that an outbound product link was clicked — and places them in in-page measurement layer. It does not transmit them to a third-party advertising network, does not read or write cookies, and does not attempt to recognise you on another site. If no measurement layer is configured by the operator, the events stay in the page and are discarded when you close it."
+            "Page views and clicks on outbound product links are placed in a data layer. Google Tag Manager (container GTM-53488JGJ) runs on every page and receives those events. Until you accept, Google Consent Mode keeps analytics and advertising storage denied, so the container runs without cookies or identifiers. If you accept, Google may store identifiers as described in the next section."
+          ]
+        },
+        {
+          "h2": "Cookies Google may set after you accept",
+          "p": [
+            "_ga and _ga_* — distinguish visits and sessions for measurement, for up to 13 months.",
+            "_gcl_au — records that a campaign link brought you here, for up to 3 months.",
+            "These cookies are set by Google Ireland Limited as our processor, not by this website. Declining the banner prevents them."
           ]
         },
         {
@@ -335,7 +348,7 @@
         {
           "h2": "Cookies from the content itself",
           "p": [
-            "Product photographs and campaign artwork are served from this domain, so displaying them creates no third-party requests and no third-party cookies. The site loads no fonts, scripts, frames or pixels from other domains."
+            "Product photographs and campaign artwork are served from this domain, so displaying them creates no third-party requests. The only third-party script on the site is Google Tag Manager, loaded from googletagmanager.com; no fonts, frames or pixels are loaded from anywhere else."
           ]
         },
         {

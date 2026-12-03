@@ -172,7 +172,12 @@
     "policyNavAria": "Zasady serwisu",
     "legalFoot": "Pytania dotyczące tej strony? Napisz na adres {email}. W sprawie zamówień, dostawy, zwrotów i gwarancji skontaktuj się z AGM Global Vision EU — ten serwis nie sprzedaje produktów.",
     "legalFootLink": "AGM Global Vision EU",
-    "aboutLabel": "Operator"
+    "aboutLabel": "Operator",
+    "consentTitle": "Pliki cookie i pomiar",
+    "consentBody": "Ten serwis ładuje tag Google, aby mierzyć skuteczność oferty. Do chwili zaakceptowania nic nie jest zapisywane na Państwa urządzeniu. Mogą Państwo odmówić i nadal przeglądać wszystkie oferty.",
+    "consentAccept": "Akceptuj",
+    "consentDecline": "Odrzuć",
+    "consentLink": "Polityka plików cookie"
   },
   "sections": {
     "agm-special-promotion": {
@@ -248,7 +253,7 @@
         {
           "h2": "Pliki cookie i pamięć lokalna",
           "p": [
-            "Ten serwis nie ustawia plików cookie i nie zapisuje niczego w pamięci przeglądarki. Wybór dotyczący zgody pozostaje na otwartej stronie i jest ponownie pytany przy kolejnej wizycie. Pełne zestawienie znajduje się na stronie Polityka plików cookie."
+            "Kod strony nie ustawia żadnych plików cookie. Google Tag Manager jest ładowany na każdej stronie: dopóki nie odpowiedzą Państwo na baner zgody, działa przy braku zgody na przechowywanie danych analitycznych i reklamowych, a po akceptacji Google może ustawić pliki cookie do pomiaru wymienione na stronie Polityka plików cookie. Wybór dotyczący zgody jest zapisywany w Państwa przeglądarce, abyśmy nie pytali o niego na każdej stronie; usunięcie danych witryny wycofuje go."
           ]
         },
         {
@@ -268,7 +273,7 @@
         {
           "h2": "Komu przekazujemy dane",
           "p": [
-            "Nasz dostawca hostingu i sieci dostarczania treści przetwarza techniczne dane żądania na nasze polecenie. Jeżeli podłączona jest warstwa pomiarowa, dostawca pomiarów przetwarza objęte zgodą dane o interakcjach na nasze polecenie. Poza tymi podmiotami przetwarzającymi oraz poza przypadkami, w których jesteśmy prawnie zobowiązani do przekazania danych, dane nie są udostępniane.",
+            "Nasz dostawca hostingu i sieci dostarczania treści przetwarza techniczne dane żądania na nasze polecenie. Google Ireland Limited przetwarza objęte zgodą dane o interakcjach jako nasz podmiot przetwarzający, za pośrednictwem Google Tag Manager. Poza tymi podmiotami przetwarzającymi oraz poza przypadkami, w których jesteśmy prawnie zobowiązani do przekazania danych, dane nie są udostępniane.",
             "Nie przekazujemy danych osobowych poza Europejski Obszar Gospodarczy. Gdyby któryś z podmiotów przetwarzających tego wymagał, oparlibyśmy się na decyzji stwierdzającej odpowiedni stopień ochrony lub na standardowych klauzulach umownych Komisji Europejskiej."
           ]
         },
@@ -294,7 +299,7 @@
         {
           "h2": "Bezpieczeństwo i zmiany",
           "p": [
-            "Serwis jest udostępniany wyłącznie przez TLS, jest statyczny i wolny od skryptów zewnętrznych, co eliminuje większość typowych wektorów ataku. Żaden system nie jest doskonały, dlatego ograniczamy przechowywane dane do minimum opisanego powyżej.",
+            "Serwis jest udostępniany wyłącznie przez TLS i poza tym jest statyczny. Jedynym skryptem zewnętrznym jest Google Tag Manager, ładowany pod kontrolą banera zgody i Google Consent Mode, co ogranicza typową powierzchnię ataku. Żaden system nie jest doskonały, dlatego ograniczamy przechowywane dane do minimum opisanego powyżej.",
             "W przypadku istotnej zmiany niniejszej polityki zaktualizujemy tę stronę oraz datę jej wersji. Prosimy o jej sprawdzenie, jeśli chcą Państwo dokładnie wiedzieć, co stanowi aktualna wersja."
           ]
         }
@@ -304,25 +309,33 @@
       "kicker": "Informacje prawne",
       "title": "Polityka plików cookie",
       "metaDescription": "{domain} nie ustawia plików cookie. Co to oznacza, co i gdzie jest przechowywane oraz jakie pliki cookie obowiązują po przejściu do sklepu AGM.",
-      "intro": "Ta strona wyjaśnia w prostych słowach sytuację dotyczącą plików cookie w serwisie {domain}. W skrócie: ten serwis nie ustawia plików cookie i nie zapisuje niczego w pamięci urządzenia. Szersze wyjaśnienie znajduje się poniżej.",
+      "intro": "Ta strona wyjaśnia w prostych słowach, jakie pliki cookie i tagi występują w serwisie {domain}. W skrócie: sam kod strony nie ustawia żadnych plików cookie, a tag Google działający na każdej stronie ma wyłączone przechowywanie danych, dopóki nie odpowiedzą Państwo na baner zgody. Szersze wyjaśnienie znajduje się poniżej.",
       "blocks": [
         {
           "h2": "Pliki cookie, które ustawiamy",
           "p": [
-            "Żadnych. Na żadnej stronie tego serwisu nie są tworzone pliki cookie własne i nie są zapisywane dane w localStorage, sessionStorage ani IndexedDB.",
-            "Ponieważ nie ustawiamy żadnych plików cookie, nie ma banera cookie do zamknięcia ani niczego, na co trzeba wyrazić zgodę, aby przeglądać serwis."
+            "Kod strony nie tworzy żadnych plików cookie własnych i nie zapisuje niczego w sessionStorage ani IndexedDB. Jedynym wyjątkiem jest Państwa odpowiedź na baner zgody, przechowywana w localStorage pod kluczem agm-consent, abyśmy nie pytali o nią ponownie na każdej stronie.",
+            "Baner pojawia się, ponieważ na każdej stronie ładowany jest tag Google. Odmowa pozostawia przechowywanie danych przez Google wyłączone, a cała strona pozostaje w pełni funkcjonalna, wraz z ofertami, filtrami i porównaniem."
           ]
         },
         {
           "h2": "Co dzieje się z wybraną zgodą",
           "p": [
-            "Prośba o zgodę na pomiar, którą mogą Państwo zobaczyć, dotyczy wyłącznie bieżącej wizyty. Odpowiedź jest przechowywana na stronie, dopóki jest ona otwarta, i nie jest zapisywana w przeglądarce, dlatego zostanie zadana ponownie przy kolejnej wizycie. Odmowa pozostawia całą stronę w pełni funkcjonalną, wraz z ofertami, filtrami i porównaniem."
+            "Państwa odpowiedź jest zapisywana w przeglądarce i stosowana automatycznie przy następnej wizycie. Akceptacja zezwala Google na przechowywanie danych w celach pomiarowych; odmowa utrzymuje brak zgody. Usunięcie danych witryny w przeglądarce wycofuje ten wybór, a baner zapyta ponownie."
           ]
         },
         {
           "h2": "Pomiary bez plików cookie",
           "p": [
-            "Po zaakceptowaniu prośby strona rejestruje dwa zdarzenia — wyświetlenie strony oraz kliknięcie wychodzącego linku do produktu — i umieszcza je w warstwie pomiarowej działającej na stronie. Nie przekazuje ich do zewnętrznej sieci reklamowej, nie odczytuje ani nie zapisuje plików cookie i nie próbuje rozpoznać Państwa w innej witrynie. Jeżeli operator nie skonfigurował warstwy pomiarowej, zdarzenia pozostają na stronie i są usuwane po jej zamknięciu."
+            "Wyświetlenia stron oraz kliknięcia wychodzących linków do produktów są umieszczane w warstwie danych. Google Tag Manager (kontener GTM-53488JGJ) działa na każdej stronie i otrzymuje te zdarzenia. Dopóki nie zaakceptują Państwo banera, Google Consent Mode utrzymuje brak zgody na przechowywanie danych analitycznych i reklamowych, więc kontener działa bez plików cookie i identyfikatorów. Po akceptacji Google może przechowywać identyfikatory w sposób opisany w następnym punkcie."
+          ]
+        },
+        {
+          "h2": "Pliki cookie, które Google może ustawić po akceptacji",
+          "p": [
+            "_ga i _ga_* — rozróżniają wizyty i sesje na potrzeby pomiaru, przez maksymalnie 13 miesięcy.",
+            "_gcl_au — zapisuje, że link kampanii sprowadził Państwa na tę stronę, przez maksymalnie 3 miesiące.",
+            "Te pliki cookie ustawia Google Ireland Limited jako nasz podmiot przetwarzający, a nie ten serwis internetowy. Odmowa w banerze im zapobiega."
           ]
         },
         {
@@ -335,7 +348,7 @@
         {
           "h2": "Pliki cookie pochodzące z samej treści",
           "p": [
-            "Zdjęcia produktów i grafiki kampanii są udostępniane z tej domeny, więc ich wyświetlanie nie powoduje żądań do podmiotów trzecich ani nie tworzy plików cookie osób trzecich. Serwis nie ładuje żadnych czcionek, skryptów, ramek ani pikseli z innych domen."
+            "Zdjęcia produktów i grafiki kampanii są udostępniane z tej domeny, więc ich wyświetlanie nie powoduje żądań do podmiotów trzecich. Jedynym skryptem zewnętrznym w serwisie jest Google Tag Manager, ładowany z googletagmanager.com; żadne czcionki, ramki ani piksele nie są ładowane z innych miejsc."
           ]
         },
         {

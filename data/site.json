@@ -24,7 +24,10 @@
   "analytics": {
     "enabled": true,
     "requireConsent": true,
-    "dataLayerName": "dataLayer"
+    "dataLayerName": "dataLayer",
+    "gtmId": "GTM-53488JGJ",
+    "consentBanner": true,
+    "consentStorageKey": "agm-consent"
   },
   "images": {
     "strategy": "local",
