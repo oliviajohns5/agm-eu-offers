@@ -207,6 +207,9 @@ for (const loc of locales) {
   if (shouldTag) {
     html.includes('<script src="/assets/gtm.js"></script>')
       ? ok(`${tag} loads /assets/gtm.js`) : bad(`${tag} missing the Google tag loader`);
+    /<head>\s*<script src="\/assets\/gtm\.js"><\/script>/.test(html)
+      ? ok(`${tag} tag loader is the first element inside <head>`)
+      : bad(`${tag} tag loader is not immediately after <head>`);
     html.includes(`ns.html?id=${gtmId}`)
       ? ok(`${tag} GTM noscript fallback`) : bad(`${tag} missing the GTM noscript fallback`);
     !html.includes('id="ag-consent"')
