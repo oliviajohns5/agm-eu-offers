@@ -240,7 +240,7 @@
           ],
           "list": [
             "Données techniques de requête — adresse IP, type et version du navigateur, système d’exploitation, page demandée, page de provenance et heure de la requête. Notre prestataire d’hébergement enregistre ces données pour servir la page, sécuriser le site et diagnostiquer les pannes.",
-            "Données d’interaction — filtres et options de comparaison utilisés, et clic éventuel sur un lien sortant vers AGM Global Vision EU. Ces données sont mesurées dans la page, sur votre appareil, et ne sont transmises à une couche de mesure qu’après votre acceptation de la demande de consentement.",
+            "Données d’interaction — filtres et options de comparaison utilisés, et clic éventuel sur un lien sortant vers AGM Global Vision EU. Ces données sont enregistrées sur votre appareil et transmises à Google Analytics via Google Tag Manager, sur nos instructions.",
             "Correspondance — tout ce que vous incluez dans un e-mail que vous nous envoyez, que nous conservons afin de vous répondre."
           ]
         },
@@ -253,13 +253,13 @@
         {
           "h2": "Cookies et stockage local",
           "p": [
-            "Le code de la page ne dépose aucun cookie. Google Tag Manager est chargé sur chaque page : tant que vous n’avez pas répondu au bandeau de consentement, il s’exécute avec le stockage analytique et publicitaire refusé, et après votre acceptation, Google peut déposer les cookies de mesure répertoriés sur la page Politique de cookies. Votre choix de consentement est conservé dans votre navigateur afin que nous ne vous le demandions pas à chaque page ; l’effacement des données de site le retire."
+            "Le code de la page ne dépose aucun cookie et n’écrit rien dans le stockage de votre navigateur. Google Tag Manager et Google Analytics se chargent sur chaque page et déposent les cookies de mesure répertoriés sur la page Politique de cookies. Vous pouvez les bloquer dans votre navigateur à tout moment."
           ]
         },
         {
           "h2": "Pourquoi nous sommes autorisés à traiter ces données",
           "p": [
-            "Lorsque nous traitons des données techniques de requête, nous nous fondons sur notre intérêt légitime à exploiter un site web sécurisé et fonctionnel et à savoir si son contenu est utile. Lorsque nous transmettons des données d’interaction à une couche de mesure, nous nous fondons sur votre consentement, que vous pouvez refuser ou retirer à tout moment sans perdre l’accès aux offres.",
+            "Lorsque nous traitons des données techniques de requête et des données de mesure, nous nous fondons sur notre intérêt légitime à exploiter un site web sécurisé et fonctionnel et à savoir si son contenu est utile. Vous pouvez vous y opposer à tout moment, et bloquer les scripts dans votre navigateur ne vous prive d’aucune partie de la page.",
             "Répondre à un e-mail que vous nous envoyez constitue un traitement effectué à votre demande, afin de pouvoir vous répondre."
           ]
         },
@@ -273,14 +273,14 @@
         {
           "h2": "Destinataires des données",
           "p": [
-            "Notre prestataire d’hébergement et de diffusion de contenu traite les données techniques de requête sur nos instructions. Google Ireland Limited traite les données d’interaction soumises à consentement en qualité de sous-traitant, via Google Tag Manager. En dehors de ces sous-traitants, et sauf obligation légale de transmettre des données, aucune donnée n’est partagée.",
+            "Notre prestataire d’hébergement et de diffusion de contenu traite les données techniques de requête sur nos instructions. Google Ireland Limited traite les données de mesure en qualité de sous-traitant, via Google Tag Manager et Google Analytics. En dehors de ces sous-traitants, et sauf obligation légale de transmettre des données, aucune donnée n’est partagée.",
             "Nous ne transférons pas de données personnelles en dehors de l’Espace économique européen. Si un sous-traitant l’exigeait un jour, nous nous appuierions sur une décision d’adéquation ou sur les clauses contractuelles types de la Commission européenne."
           ]
         },
         {
           "h2": "Durées de conservation",
           "p": [
-            "Les journaux serveur sont conservés pendant une courte période opérationnelle, généralement trente jours, puis supprimés ou agrégés. Les données d’interaction soumises à consentement sont conservées sous forme agrégée pendant quatorze mois au maximum. Les e-mails que vous nous envoyez sont conservés le temps nécessaire au traitement de votre demande et à la preuve de ce traitement — généralement pas plus de deux ans."
+            "Les journaux serveur sont conservés pendant une courte période opérationnelle, généralement trente jours, puis supprimés ou agrégés. Les données de mesure sont conservées sous forme agrégée pendant quatorze mois au maximum. Les e-mails que vous nous envoyez sont conservés le temps nécessaire au traitement de votre demande et à la preuve de ce traitement — généralement pas plus de deux ans."
           ]
         },
         {
@@ -299,7 +299,7 @@
         {
           "h2": "Sécurité et modifications",
           "p": [
-            "Le site n’est servi qu’en TLS et est par ailleurs statique. Le seul script tiers est Google Tag Manager, chargé sous le bandeau de consentement et sous Google Consent Mode, ce qui maintient la surface d’attaque habituelle à un niveau réduit. Aucun système n’étant parfait, nous limitons les données détenues au minimum décrit ci-dessus.",
+            "Le site n’est servi qu’en TLS et est par ailleurs statique. Le seul script tiers est Google Tag Manager, chargé sur chaque page pour la mesure, ce qui maintient la surface d’attaque habituelle à un niveau réduit. Aucun système n’étant parfait, nous limitons les données détenues au minimum décrit ci-dessus.",
             "En cas de modification substantielle de la présente politique, nous mettrons à jour cette page ainsi que sa date de version. Consultez-la si vous souhaitez savoir exactement ce que dit la version en vigueur."
           ]
         }
@@ -309,33 +309,33 @@
       "kicker": "Mentions légales",
       "title": "Politique de cookies",
       "metaDescription": "{domain} ne dépose aucun cookie. Ce que cela signifie, ce qui est stocké et où, et quels cookies s’appliquent lorsque vous cliquez vers la boutique AGM.",
-      "intro": "Cette page explique en des termes simples les cookies et les tags présents sur {domain}. En bref : le code de la page ne dépose lui-même aucun cookie, et le tag Google exécuté sur chaque page reste désactivé pour tout stockage tant que vous n’avez pas répondu au bandeau de consentement. La version détaillée suit.",
+      "intro": "Cette page explique en des termes simples les cookies et les tags présents sur {domain}. En bref : le code de la page ne dépose lui-même aucun cookie, et Google Analytics s’exécute sur chaque page via Google Tag Manager, en déposant les cookies de mesure habituels. La version détaillée suit.",
       "blocks": [
         {
           "h2": "Cookies que nous déposons",
           "p": [
-            "Aucun cookie propre n’est créé par le code de la page, et rien n’est écrit dans sessionStorage ni dans IndexedDB. Une seule exception : votre réponse au bandeau de consentement, conservée dans localStorage sous la clé agm-consent afin que nous ne vous la redemandions pas à chaque page.",
-            "Le bandeau s’affiche parce qu’un tag Google est chargé sur chaque page. Refuser maintient le stockage Google désactivé et laisse toute la page utilisable, y compris les offres, les filtres et la comparaison."
+            "Aucun cookie propre n’est créé par le code de la page, et rien n’est écrit dans sessionStorage ni dans IndexedDB. Les cookies de mesure décrits ci-dessous sont déposés par Google au chargement de la page.",
+            "Google Tag Manager se charge sur chaque page dès son ouverture : la mesure démarre donc sans aucune action de votre part. Bloquer les scripts ou les cookies tiers pour ce site dans votre navigateur l’empêche."
           ]
         },
         {
-          "h2": "Ce qu’il advient de votre choix de consentement",
+          "h2": "Désactiver la mesure",
           "p": [
-            "Votre réponse est conservée dans votre navigateur et appliquée automatiquement lors de votre prochaine visite. Accepter autorise le stockage Google pour la mesure ; refuser le maintient refusé. L’effacement des données de site dans votre navigateur retire ce choix, et le bandeau vous sera présenté à nouveau."
+            "La mesure démarre dès le chargement de la page. Vous pouvez l’arrêter à tout moment en bloquant les scripts ou les cookies tiers pour ce site, ou en utilisant un navigateur ou une extension qui bloque Google Analytics. Les offres, les filtres et la comparaison continuent de fonctionner dans les deux cas."
           ]
         },
         {
-          "h2": "Mesure sans cookies",
+          "h2": "Ce qui est mesuré",
           "p": [
-            "Les consultations de page et les clics sur les liens produits sortants sont placés dans une couche de données. Google Tag Manager (conteneur GTM-53488JGJ) s’exécute sur chaque page et reçoit ces événements. Tant que vous n’avez pas accepté, Google Consent Mode maintient le stockage analytique et publicitaire refusé : le conteneur s’exécute donc sans cookie ni identifiant. Si vous acceptez, Google peut enregistrer des identifiants comme décrit dans la section suivante."
+            "Les consultations de page et les clics sur les liens produits sortants sont transmis à Google Analytics via Google Tag Manager (conteneur GTM-53488JGJ), qui s’exécute sur chaque page. Nous n’utilisons pas de pixels publicitaires et nous ne construisons pas de profils transsites. Google traite ces données sur nos instructions."
           ]
         },
         {
-          "h2": "Cookies que Google peut déposer après votre acceptation",
+          "h2": "Cookies que Google dépose sur ce site",
           "p": [
             "_ga et _ga_* — distinguent les visites et les sessions à des fins de mesure, pendant une durée maximale de treize mois.",
             "_gcl_au — enregistre qu’un lien de campagne vous a conduit jusqu’ici, pendant une durée maximale de trois mois.",
-            "Ces cookies sont déposés par Google Ireland Limited en qualité de sous-traitant, et non par ce site web. Refuser le bandeau les empêche."
+            "Ces cookies sont déposés par Google Ireland Limited en qualité de sous-traitant, et non par ce site web."
           ]
         },
         {

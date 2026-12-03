@@ -240,7 +240,7 @@
           ],
           "list": [
             "Dane techniczne żądania — adres IP, typ i wersja przeglądarki, system operacyjny, żądana strona, strona odsyłająca oraz godzina żądania. Nasz dostawca hostingu zapisuje je w celu udostępnienia strony, zapewnienia bezpieczeństwa serwisu i diagnozowania usterek.",
-            "Dane o interakcjach — informacje, które filtry i opcje porównania są używane oraz czy kliknięto link wychodzący do AGM Global Vision EU. Są one mierzone wewnątrz strony, na Państwa urządzeniu, i przekazywane do warstwy pomiarowej dopiero po zaakceptowaniu prośby o zgodę.",
+            "Dane o interakcjach — informacje, które filtry i opcje porównania są używane oraz czy kliknięto link wychodzący do AGM Global Vision EU. Są one zapisywane na Państwa urządzeniu i przekazywane do Google Analytics za pośrednictwem Google Tag Manager na nasze polecenie.",
             "Korespondencja — wszelkie informacje zawarte w wiadomości e-mail skierowanej do nas, przechowywane w celu udzielenia odpowiedzi."
           ]
         },
@@ -253,13 +253,13 @@
         {
           "h2": "Pliki cookie i pamięć lokalna",
           "p": [
-            "Kod strony nie ustawia żadnych plików cookie. Google Tag Manager jest ładowany na każdej stronie: dopóki nie odpowiedzą Państwo na baner zgody, działa przy braku zgody na przechowywanie danych analitycznych i reklamowych, a po akceptacji Google może ustawić pliki cookie do pomiaru wymienione na stronie Polityka plików cookie. Wybór dotyczący zgody jest zapisywany w Państwa przeglądarce, abyśmy nie pytali o niego na każdej stronie; usunięcie danych witryny wycofuje go."
+            "Kod strony nie ustawia żadnych plików cookie i nie zapisuje niczego w pamięci przeglądarki. Google Tag Manager i Google Analytics wczytują się na każdej stronie i ustawiają pliki cookie do pomiaru wymienione na stronie Polityka plików cookie. Mogą Państwo zablokować je w przeglądarce w każdej chwili."
           ]
         },
         {
           "h2": "Na jakiej podstawie przetwarzamy te dane",
           "p": [
-            "W zakresie, w jakim przetwarzamy techniczne dane żądania, opieramy się na naszym prawnie uzasadnionym interesie polegającym na prowadzeniu bezpiecznego i funkcjonalnego serwisu oraz na ustaleniu, czy jego treść jest użyteczna. W zakresie, w jakim przekazujemy dane o interakcjach do warstwy pomiarowej, opieramy się na Państwa zgodzie, której można odmówić lub którą można w każdej chwili wycofać, nie tracąc dostępu do ofert.",
+            "W zakresie, w jakim przetwarzamy techniczne dane żądania oraz dane z pomiaru, opieramy się na naszym prawnie uzasadnionym interesie polegającym na prowadzeniu bezpiecznego i funkcjonalnego serwisu oraz na ustaleniu, czy jego treść jest użyteczna. Mogą Państwo w każdej chwili wnieść sprzeciw, a zablokowanie skryptów w przeglądarce nie odbiera dostępu do żadnej części strony.",
             "Udzielenie odpowiedzi na wiadomość e-mail jest przetwarzaniem na Państwa żądanie, abyśmy mogli odpowiedzieć."
           ]
         },
@@ -273,14 +273,14 @@
         {
           "h2": "Komu przekazujemy dane",
           "p": [
-            "Nasz dostawca hostingu i sieci dostarczania treści przetwarza techniczne dane żądania na nasze polecenie. Google Ireland Limited przetwarza objęte zgodą dane o interakcjach jako nasz podmiot przetwarzający, za pośrednictwem Google Tag Manager. Poza tymi podmiotami przetwarzającymi oraz poza przypadkami, w których jesteśmy prawnie zobowiązani do przekazania danych, dane nie są udostępniane.",
+            "Nasz dostawca hostingu i sieci dostarczania treści przetwarza techniczne dane żądania na nasze polecenie. Google Ireland Limited przetwarza dane z pomiaru jako nasz podmiot przetwarzający, za pośrednictwem Google Tag Manager i Google Analytics. Poza tymi podmiotami przetwarzającymi oraz poza przypadkami, w których jesteśmy prawnie zobowiązani do przekazania danych, dane nie są udostępniane.",
             "Nie przekazujemy danych osobowych poza Europejski Obszar Gospodarczy. Gdyby któryś z podmiotów przetwarzających tego wymagał, oparlibyśmy się na decyzji stwierdzającej odpowiedni stopień ochrony lub na standardowych klauzulach umownych Komisji Europejskiej."
           ]
         },
         {
           "h2": "Jak długo przechowujemy dane",
           "p": [
-            "Logi serwera przechowujemy przez krótki okres operacyjny, zazwyczaj trzydzieści dni, a następnie są usuwane lub agregowane. Objęte zgodą dane o interakcjach są przechowywane w formie zagregowanej do czternastu miesięcy. Wiadomości e-mail przechowujemy tak długo, jak jest to potrzebne do rozpatrzenia sprawy i wykazania, że ją rozpatrzyliśmy — zwykle nie dłużej niż dwa lata."
+            "Logi serwera przechowujemy przez krótki okres operacyjny, zazwyczaj trzydzieści dni, a następnie są usuwane lub agregowane. Dane z pomiaru są przechowywane w formie zagregowanej do czternastu miesięcy. Wiadomości e-mail przechowujemy tak długo, jak jest to potrzebne do rozpatrzenia sprawy i wykazania, że ją rozpatrzyliśmy — zwykle nie dłużej niż dwa lata."
           ]
         },
         {
@@ -299,7 +299,7 @@
         {
           "h2": "Bezpieczeństwo i zmiany",
           "p": [
-            "Serwis jest udostępniany wyłącznie przez TLS i poza tym jest statyczny. Jedynym skryptem zewnętrznym jest Google Tag Manager, ładowany pod kontrolą banera zgody i Google Consent Mode, co ogranicza typową powierzchnię ataku. Żaden system nie jest doskonały, dlatego ograniczamy przechowywane dane do minimum opisanego powyżej.",
+            "Serwis jest udostępniany wyłącznie przez TLS i poza tym jest statyczny. Jedynym skryptem zewnętrznym jest Google Tag Manager, ładowany na każdej stronie na potrzeby pomiaru, co ogranicza typową powierzchnię ataku. Żaden system nie jest doskonały, dlatego ograniczamy przechowywane dane do minimum opisanego powyżej.",
             "W przypadku istotnej zmiany niniejszej polityki zaktualizujemy tę stronę oraz datę jej wersji. Prosimy o jej sprawdzenie, jeśli chcą Państwo dokładnie wiedzieć, co stanowi aktualna wersja."
           ]
         }
@@ -309,33 +309,33 @@
       "kicker": "Informacje prawne",
       "title": "Polityka plików cookie",
       "metaDescription": "{domain} nie ustawia plików cookie. Co to oznacza, co i gdzie jest przechowywane oraz jakie pliki cookie obowiązują po przejściu do sklepu AGM.",
-      "intro": "Ta strona wyjaśnia w prostych słowach, jakie pliki cookie i tagi występują w serwisie {domain}. W skrócie: sam kod strony nie ustawia żadnych plików cookie, a tag Google działający na każdej stronie ma wyłączone przechowywanie danych, dopóki nie odpowiedzą Państwo na baner zgody. Szersze wyjaśnienie znajduje się poniżej.",
+      "intro": "Ta strona wyjaśnia w prostych słowach, jakie pliki cookie i tagi występują w serwisie {domain}. W skrócie: sam kod strony nie ustawia żadnych plików cookie, a Google Analytics działa na każdej stronie za pośrednictwem Google Tag Manager, ustawiając standardowe pliki cookie do pomiaru. Szersze wyjaśnienie znajduje się poniżej.",
       "blocks": [
         {
           "h2": "Pliki cookie, które ustawiamy",
           "p": [
-            "Kod strony nie tworzy żadnych plików cookie własnych i nie zapisuje niczego w sessionStorage ani IndexedDB. Jedynym wyjątkiem jest Państwa odpowiedź na baner zgody, przechowywana w localStorage pod kluczem agm-consent, abyśmy nie pytali o nią ponownie na każdej stronie.",
-            "Baner pojawia się, ponieważ na każdej stronie ładowany jest tag Google. Odmowa pozostawia przechowywanie danych przez Google wyłączone, a cała strona pozostaje w pełni funkcjonalna, wraz z ofertami, filtrami i porównaniem."
+            "Kod strony nie tworzy żadnych plików cookie własnych i nie zapisuje niczego w sessionStorage ani IndexedDB. Opisane poniżej pliki cookie do pomiaru są ustawiane przez Google w momencie wczytania strony.",
+            "Google Tag Manager wczytuje się na każdej stronie zaraz po jej otwarciu, więc pomiar rozpoczyna się bez żadnego działania z Państwa strony. Zablokowanie skryptów lub plików cookie osób trzecich dla tego serwisu w przeglądarce to zatrzymuje."
           ]
         },
         {
-          "h2": "Co dzieje się z wybraną zgodą",
+          "h2": "Jak wyłączyć pomiar",
           "p": [
-            "Państwa odpowiedź jest zapisywana w przeglądarce i stosowana automatycznie przy następnej wizycie. Akceptacja zezwala Google na przechowywanie danych w celach pomiarowych; odmowa utrzymuje brak zgody. Usunięcie danych witryny w przeglądarce wycofuje ten wybór, a baner zapyta ponownie."
+            "Pomiar działa od chwili wczytania strony. Mogą Państwo zatrzymać go w każdej chwili, blokując skrypty lub pliki cookie osób trzecich dla tego serwisu albo korzystając z przeglądarki bądź rozszerzenia blokującego Google Analytics. Oferty, filtry i porównanie działają w obu przypadkach."
           ]
         },
         {
-          "h2": "Pomiary bez plików cookie",
+          "h2": "Co jest mierzone",
           "p": [
-            "Wyświetlenia stron oraz kliknięcia wychodzących linków do produktów są umieszczane w warstwie danych. Google Tag Manager (kontener GTM-53488JGJ) działa na każdej stronie i otrzymuje te zdarzenia. Dopóki nie zaakceptują Państwo banera, Google Consent Mode utrzymuje brak zgody na przechowywanie danych analitycznych i reklamowych, więc kontener działa bez plików cookie i identyfikatorów. Po akceptacji Google może przechowywać identyfikatory w sposób opisany w następnym punkcie."
+            "Wyświetlenia stron oraz kliknięcia wychodzących linków do produktów są przekazywane do Google Analytics za pośrednictwem Google Tag Manager (kontener GTM-53488JGJ), który działa na każdej stronie. Nie stosujemy pikseli reklamowych i nie tworzymy profili między witrynami. Google przetwarza te dane na nasze polecenie."
           ]
         },
         {
-          "h2": "Pliki cookie, które Google może ustawić po akceptacji",
+          "h2": "Pliki cookie, które Google ustawia w tym serwisie",
           "p": [
             "_ga i _ga_* — rozróżniają wizyty i sesje na potrzeby pomiaru, przez maksymalnie 13 miesięcy.",
             "_gcl_au — zapisuje, że link kampanii sprowadził Państwa na tę stronę, przez maksymalnie 3 miesiące.",
-            "Te pliki cookie ustawia Google Ireland Limited jako nasz podmiot przetwarzający, a nie ten serwis internetowy. Odmowa w banerze im zapobiega."
+            "Te pliki cookie ustawia Google Ireland Limited jako nasz podmiot przetwarzający, a nie ten serwis internetowy."
           ]
         },
         {

@@ -240,7 +240,7 @@
           ],
           "list": [
             "Datos técnicos de la solicitud: dirección IP, tipo y versión del navegador, sistema operativo, la página solicitada, la página de procedencia y la hora de la solicitud. Nuestro proveedor de alojamiento los registra para servir la página, mantener la seguridad del sitio y diagnosticar fallos.",
-            "Datos de interacción: qué filtros y opciones de comparación se utilizan y si se ha hecho clic en un enlace de salida hacia AGM Global Vision EU. Esta medición se realiza dentro de la página, en su dispositivo, y solo se transmite a una capa de medición después de que usted acepte el aviso de consentimiento.",
+            "Datos de interacción: qué filtros y opciones de comparación se utilizan y si se ha hecho clic en un enlace de salida hacia AGM Global Vision EU. Esta información se registra en su dispositivo y se envía a Google Analytics a través de Google Tag Manager siguiendo nuestras instrucciones.",
             "Correspondencia: todo lo que incluya en un correo electrónico dirigido a nosotros, que conservamos para poder responderle."
           ]
         },
@@ -253,13 +253,13 @@
         {
           "h2": "Cookies y almacenamiento local",
           "p": [
-            "El código de la página no instala cookies. Google Tag Manager se carga en todas las páginas: hasta que usted responda al aviso de consentimiento se ejecuta con el almacenamiento de analítica y de publicidad denegado, y una vez que acepte, Google podrá instalar las cookies de medición enumeradas en la página de la Política de cookies. Su elección de consentimiento se guarda en su navegador para no preguntárselo en cada página; si borra los datos del sitio, se retira."
+            "El código de la página no instala cookies y no escribe nada en el almacenamiento de su navegador. Google Tag Manager y Google Analytics se cargan en todas las páginas e instalan las cookies de medición enumeradas en la página de la Política de cookies. Puede bloquearlas en su navegador en cualquier momento."
           ]
         },
         {
           "h2": "Por qué podemos tratar estos datos",
           "p": [
-            "Cuando tratamos datos técnicos de la solicitud nos basamos en nuestro interés legítimo en operar un sitio web seguro y funcional y en saber si su contenido resulta útil. Cuando transmitimos datos de interacción a una capa de medición nos basamos en su consentimiento, que puede rechazar o retirar en cualquier momento sin perder el acceso a las ofertas.",
+            "Cuando tratamos datos técnicos de la solicitud y datos de medición nos basamos en nuestro interés legítimo en operar un sitio web seguro y funcional y en saber si su contenido resulta útil. Puede oponerse en cualquier momento, y bloquear los scripts en su navegador no le priva del acceso a ninguna parte de la página.",
             "Responder a un correo electrónico suyo es un tratamiento realizado a petición suya, para poder contestarle."
           ]
         },
@@ -273,14 +273,14 @@
         {
           "h2": "Con quién compartimos los datos",
           "p": [
-            "Nuestro proveedor de alojamiento y distribución de contenidos trata datos técnicos de la solicitud siguiendo nuestras instrucciones. Google Ireland Limited trata los datos de interacción sujetos a consentimiento como nuestro encargado del tratamiento a través de Google Tag Manager. Más allá de esos encargados del tratamiento, y salvo que estemos legalmente obligados a ceder datos, no se comparte nada.",
+            "Nuestro proveedor de alojamiento y distribución de contenidos trata datos técnicos de la solicitud siguiendo nuestras instrucciones. Google Ireland Limited trata los datos de medición como nuestro encargado del tratamiento a través de Google Tag Manager y Google Analytics. Más allá de esos encargados del tratamiento, y salvo que estemos legalmente obligados a ceder datos, no se comparte nada.",
             "No transferimos datos personales fuera del Espacio Económico Europeo. Si algún encargado del tratamiento lo exigiera, nos basaríamos en una decisión de adecuación o en las cláusulas contractuales tipo de la Comisión Europea."
           ]
         },
         {
           "h2": "Cuánto tiempo los conservamos",
           "p": [
-            "Los registros del servidor se conservan durante un breve periodo operativo, normalmente treinta días, y después se suprimen o se agregan. Los datos de interacción sujetos a consentimiento se conservan de forma agregada durante un máximo de catorce meses. Los correos electrónicos que nos envía se conservan el tiempo necesario para resolver su consulta y demostrar que lo hemos hecho, normalmente no más de dos años."
+            "Los registros del servidor se conservan durante un breve periodo operativo, normalmente treinta días, y después se suprimen o se agregan. Los datos de medición se conservan de forma agregada durante un máximo de catorce meses. Los correos electrónicos que nos envía se conservan el tiempo necesario para resolver su consulta y demostrar que lo hemos hecho, normalmente no más de dos años."
           ]
         },
         {
@@ -299,7 +299,7 @@
         {
           "h2": "Seguridad y cambios",
           "p": [
-            "El sitio se sirve únicamente a través de TLS y por lo demás es estático. El único script de terceros es Google Tag Manager, cargado bajo el aviso de consentimiento y Google Consent Mode, lo que mantiene pequeña la superficie de ataque habitual. Ningún sistema es perfecto, por lo que mantenemos los datos que conservamos en el mínimo descrito anteriormente.",
+            "El sitio se sirve únicamente a través de TLS y por lo demás es estático. El único script de terceros es Google Tag Manager, que se carga en todas las páginas con fines de medición, lo que mantiene pequeña la superficie de ataque habitual. Ningún sistema es perfecto, por lo que mantenemos los datos que conservamos en el mínimo descrito anteriormente.",
             "Si esta política cambia de forma sustancial, actualizaremos esta página y la fecha de su versión. Consúltela si desea saber exactamente qué dice la versión vigente."
           ]
         }
@@ -309,33 +309,33 @@
       "kicker": "Legal",
       "title": "Política de cookies",
       "metaDescription": "{domain} no instala cookies. Qué significa esto, qué se almacena y dónde, y qué cookies se aplican cuando usted accede a la tienda de AGM.",
-      "intro": "Esta página explica en un lenguaje sencillo las cookies y las etiquetas de {domain}. La versión breve: el código de la página no instala cookies por sí mismo y la etiqueta de Google que se ejecuta en todas las páginas permanece desactivada en cuanto al almacenamiento hasta que usted responda al aviso de consentimiento. La versión extensa figura a continuación.",
+      "intro": "Esta página explica en un lenguaje sencillo las cookies y las etiquetas de {domain}. La versión breve: el código de la página no instala cookies por sí mismo y Google Analytics se ejecuta en todas las páginas a través de Google Tag Manager, instalando las habituales cookies de medición. La versión extensa figura a continuación.",
       "blocks": [
         {
           "h2": "Cookies que instalamos",
           "p": [
-            "El código de la página no crea cookies propias y no escribe nada en sessionStorage ni en IndexedDB. La única excepción es su respuesta al aviso de consentimiento, que se guarda en localStorage con la clave agm-consent para no volver a preguntárselo en cada página.",
-            "El aviso aparece porque se carga una etiqueta de Google en todas las páginas. Si lo rechaza, el almacenamiento de Google permanece desactivado y todas las partes de la página siguen siendo utilizables, incluidas las ofertas, los filtros y la comparación."
+            "El código de la página no crea cookies propias y no escribe nada en sessionStorage ni en IndexedDB. Las cookies de medición descritas a continuación las instala Google cuando se carga una página.",
+            "Google Tag Manager se carga en todas las páginas en cuanto se abren, por lo que la medición comienza sin que usted tenga que hacer nada. Bloquear los scripts o las cookies de terceros para este sitio en su navegador lo impide."
           ]
         },
         {
-          "h2": "Qué ocurre con su elección de consentimiento",
+          "h2": "Desactivar la medición",
           "p": [
-            "Su respuesta se guarda en su navegador y se aplica automáticamente en su próxima visita. Si acepta, se permite el almacenamiento de Google con fines de medición; si rechaza, se mantiene denegado. Si borra los datos del sitio en su navegador, retira esa elección y el aviso volverá a preguntárselo."
+            "La medición se inicia en el momento en que se carga la página. Puede detenerla en cualquier momento bloqueando los scripts o las cookies de terceros para este sitio, o utilizando un navegador o una extensión que bloquee Google Analytics. Las ofertas, los filtros y la comparación siguen funcionando en cualquier caso."
           ]
         },
         {
-          "h2": "Medición sin cookies",
+          "h2": "Qué se mide",
           "p": [
-            "Las páginas vistas y los clics en enlaces de producto de salida se colocan en una capa de datos. Google Tag Manager (contenedor GTM-53488JGJ) se ejecuta en todas las páginas y recibe esos eventos. Hasta que usted acepte, Google Consent Mode mantiene denegado el almacenamiento de analítica y de publicidad, por lo que el contenedor funciona sin cookies ni identificadores. Si acepta, Google podrá almacenar identificadores tal como se describe en el apartado siguiente."
+            "Las páginas vistas y los clics en enlaces de producto de salida se envían a Google Analytics a través de Google Tag Manager (contenedor GTM-53488JGJ), que se ejecuta en todas las páginas. No utilizamos píxeles publicitarios ni creamos perfiles entre sitios. Google trata estos datos siguiendo nuestras instrucciones."
           ]
         },
         {
-          "h2": "Cookies que Google puede instalar después de que usted acepte",
+          "h2": "Cookies que Google instala en este sitio",
           "p": [
             "_ga y _ga_* — distinguen visitas y sesiones con fines de medición, durante un máximo de 13 meses.",
             "_gcl_au — registra que un enlace de campaña le trajo hasta aquí, durante un máximo de 3 meses.",
-            "Estas cookies las instala Google Ireland Limited como nuestro encargado del tratamiento, no este sitio web. Rechazar el aviso las impide."
+            "Estas cookies las instala Google Ireland Limited como nuestro encargado del tratamiento, no este sitio web."
           ]
         },
         {

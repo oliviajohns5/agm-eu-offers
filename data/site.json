@@ -23,10 +23,10 @@
   },
   "analytics": {
     "enabled": true,
-    "requireConsent": true,
+    "requireConsent": false,
     "dataLayerName": "dataLayer",
     "gtmId": "GTM-53488JGJ",
-    "consentBanner": true,
+    "consentBanner": false,
     "consentStorageKey": "agm-consent"
   },
   "images": {

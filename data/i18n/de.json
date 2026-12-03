@@ -240,7 +240,7 @@
           ],
           "list": [
             "Technische Anfragedaten – IP-Adresse, Browsertyp und -version, Betriebssystem, die angeforderte Seite, die verweisende Seite und der Zeitpunkt der Anfrage. Unser Hosting-Anbieter protokolliert diese Daten, um die Seite auszuliefern, die Website sicher zu halten und Störungen zu diagnostizieren.",
-            "Interaktionsdaten – welche Filter und Vergleichsoptionen genutzt werden und ob ein ausgehender Link zu AGM Global Vision EU angeklickt wurde. Dies wird innerhalb der Seite auf Ihrem Gerät gemessen und erst an eine Messschicht weitergegeben, nachdem Sie die Einwilligungsabfrage angenommen haben.",
+            "Interaktionsdaten – welche Filter und Vergleichsoptionen genutzt werden und ob ein ausgehender Link zu AGM Global Vision EU angeklickt wurde. Dies wird auf Ihrem Gerät erfasst und nach unseren Weisungen über Google Tag Manager an Google Analytics gesendet.",
             "Korrespondenz – alles, was Sie in einer E-Mail an uns mitteilen; wir speichern es, um Ihnen antworten zu können."
           ]
         },
@@ -253,13 +253,13 @@
         {
           "h2": "Cookies und lokaler Speicher",
           "p": [
-            "Der Seitencode setzt keine Cookies. Google Tag Manager wird auf jeder Seite geladen: Bis Sie die Einwilligungsabfrage beantworten, läuft es mit verweigerter Speicherung für Analyse und Werbung; nach Ihrer Einwilligung kann Google die Messcookies setzen, die auf der Seite Cookie-Richtlinie aufgeführt sind. Ihre Einwilligungsentscheidung wird in Ihrem Browser gespeichert, damit wir nicht auf jeder Seite fragen; mit dem Löschen der Websitedaten ist sie widerrufen."
+            "Der Seitencode setzt keine Cookies und schreibt nichts in Ihren Browserspeicher. Google Tag Manager und Google Analytics werden auf jeder Seite geladen und setzen die Messcookies, die auf der Seite Cookie-Richtlinie aufgeführt sind. Sie können sie jederzeit in Ihrem Browser blockieren."
           ]
         },
         {
           "h2": "Rechtsgrundlage der Verarbeitung",
           "p": [
-            "Rechtsgrundlage für die Verarbeitung technischer Anfragedaten ist unser berechtigtes Interesse am Betrieb einer sicheren, funktionsfähigen Website und an der Feststellung, ob ihre Inhalte nützlich sind. Bei der Weitergabe von Interaktionsdaten an eine Messschicht stützen wir uns auf Ihre Einwilligung, die Sie jederzeit verweigern oder widerrufen können, ohne den Zugang zu den Angeboten zu verlieren.",
+            "Soweit wir technische Anfragedaten und Messdaten verarbeiten, stützen wir uns auf unser berechtigtes Interesse am Betrieb einer sicheren, funktionsfähigen Website und an der Feststellung, ob ihre Inhalte nützlich sind. Sie können jederzeit widersprechen, und das Blockieren der Skripte in Ihrem Browser nimmt Ihnen keinen Zugang zu irgendeinem Teil der Seite.",
             "Die Beantwortung einer E-Mail von Ihnen erfolgt auf Ihre Anfrage hin, damit wir antworten können."
           ]
         },
@@ -273,14 +273,14 @@
         {
           "h2": "An wen wir Daten weitergeben",
           "p": [
-            "Unser Hosting- und Content-Delivery-Anbieter verarbeitet technische Anfragedaten nach unseren Weisungen. Google Ireland Limited verarbeitet die einwilligungsabhängigen Interaktionsdaten als unser Auftragsverarbeiter über Google Tag Manager. Über diese Auftragsverarbeiter hinaus werden keine Daten weitergegeben, es sei denn, wir sind gesetzlich zur Herausgabe verpflichtet.",
+            "Unser Hosting- und Content-Delivery-Anbieter verarbeitet technische Anfragedaten nach unseren Weisungen. Google Ireland Limited verarbeitet die Messdaten als unser Auftragsverarbeiter über Google Tag Manager und Google Analytics. Über diese Auftragsverarbeiter hinaus werden keine Daten weitergegeben, es sei denn, wir sind gesetzlich zur Herausgabe verpflichtet.",
             "Wir übermitteln keine personenbezogenen Daten außerhalb des Europäischen Wirtschaftsraums. Sollte ein Auftragsverarbeiter dies jemals erfordern, würden wir uns auf einen Angemessenheitsbeschluss oder auf die Standardvertragsklauseln der Europäischen Kommission stützen."
           ]
         },
         {
           "h2": "Wie lange wir die Daten speichern",
           "p": [
-            "Server-Logs werden für ein kurzes operatives Zeitfenster von in der Regel dreißig Tagen gespeichert und danach gelöscht oder aggregiert. Einwilligungsabhängige Interaktionsdaten werden in aggregierter Form bis zu vierzehn Monate gespeichert. E-Mails, die Sie uns senden, werden so lange gespeichert, wie es zur Bearbeitung Ihrer Anfrage und zum Nachweis der Bearbeitung erforderlich ist – in der Regel nicht länger als zwei Jahre."
+            "Server-Logs werden für ein kurzes operatives Zeitfenster von in der Regel dreißig Tagen gespeichert und danach gelöscht oder aggregiert. Messdaten werden in aggregierter Form bis zu vierzehn Monate gespeichert. E-Mails, die Sie uns senden, werden so lange gespeichert, wie es zur Bearbeitung Ihrer Anfrage und zum Nachweis der Bearbeitung erforderlich ist – in der Regel nicht länger als zwei Jahre."
           ]
         },
         {
@@ -299,7 +299,7 @@
         {
           "h2": "Sicherheit und Änderungen",
           "p": [
-            "Die Website wird ausschließlich über TLS ausgeliefert und ist ansonsten statisch. Das einzige Skript eines Dritten ist Google Tag Manager, das unter der Einwilligungsabfrage und Google Consent Mode geladen wird, was die übliche Angriffsfläche klein hält. Kein System ist perfekt; deshalb beschränken wir die gespeicherten Daten auf das oben beschriebene Minimum.",
+            "Die Website wird ausschließlich über TLS ausgeliefert und ist ansonsten statisch. Das einzige Skript eines Dritten ist Google Tag Manager, das auf jeder Seite zur Messung geladen wird, was die übliche Angriffsfläche klein hält. Kein System ist perfekt; deshalb beschränken wir die gespeicherten Daten auf das oben beschriebene Minimum.",
             "Bei wesentlichen Änderungen dieser Erklärung aktualisieren wir diese Seite und ihr Versionsdatum. Prüfen Sie sie, wenn Sie genau wissen möchten, was die aktuelle Fassung aussagt."
           ]
         }
@@ -309,33 +309,33 @@
       "kicker": "Rechtliches",
       "title": "Cookie-Richtlinie",
       "metaDescription": "{domain} setzt keine Cookies. Was das bedeutet, was wo gespeichert wird und welche Cookies gelten, wenn Sie zum AGM-Store weiterklicken.",
-      "intro": "Diese Seite erklärt die Cookies und Tags auf {domain} in verständlicher Sprache. Die Kurzfassung: Der Seitencode selbst setzt keine Cookies, und der Google-Tag, der auf jeder Seite läuft, bleibt für die Speicherung abgeschaltet, bis Sie die Einwilligungsabfrage beantworten. Die ausführliche Fassung folgt unten.",
+      "intro": "Diese Seite erklärt die Cookies und Tags auf {domain} in verständlicher Sprache. Die Kurzfassung: Der Seitencode selbst setzt keine Cookies, und Google Analytics läuft auf jeder Seite über Google Tag Manager und setzt dabei die üblichen Messcookies. Die ausführliche Fassung folgt unten.",
       "blocks": [
         {
           "h2": "Cookies, die wir setzen",
           "p": [
-            "Der Seitencode erstellt keine Erstanbieter-Cookies, und es werden keine Daten in sessionStorage oder IndexedDB geschrieben. Einzige Ausnahme ist Ihre Antwort auf die Einwilligungsabfrage: Sie wird in localStorage unter dem Schlüssel agm-consent gespeichert, damit wir nicht auf jeder Seite erneut fragen.",
-            "Die Einwilligungsabfrage erscheint, weil auf jeder Seite ein Google-Tag geladen wird. Wenn Sie ablehnen, bleibt die Google-Speicherung abgeschaltet, und jeder Teil der Seite bleibt nutzbar, einschließlich der Angebote, der Filter und des Vergleichs."
+            "Der Seitencode erstellt keine Erstanbieter-Cookies, und es werden keine Daten in sessionStorage oder IndexedDB geschrieben. Die unten beschriebenen Messcookies werden von Google gesetzt, wenn eine Seite geladen wird.",
+            "Google Tag Manager wird auf jeder Seite geladen, sobald sie geöffnet wird; die Messung beginnt also ohne Ihr Zutun. Unterbinden lässt sie sich, indem Sie in Ihrem Browser Skripte oder Drittanbieter-Cookies für diese Website blockieren."
           ]
         },
         {
-          "h2": "Was mit Ihrer Einwilligungsentscheidung geschieht",
+          "h2": "Messung abschalten",
           "p": [
-            "Ihre Antwort wird in Ihrem Browser gespeichert und bei Ihrem nächsten Besuch automatisch angewendet. Wenn Sie annehmen, wird die Google-Speicherung für die Messung erlaubt; wenn Sie ablehnen, bleibt sie verweigert. Löschen Sie in Ihrem Browser die Websitedaten, ist die Entscheidung widerrufen, und die Einwilligungsabfrage erscheint erneut."
+            "Die Messung läuft ab dem Moment, in dem die Seite geladen wird. Sie können sie jederzeit beenden, indem Sie in Ihrem Browser Skripte oder Drittanbieter-Cookies für diese Website blockieren oder einen Browser beziehungsweise eine Erweiterung verwenden, die Google Analytics blockiert. Die Angebote, Filter und der Vergleich funktionieren in jedem Fall weiter."
           ]
         },
         {
-          "h2": "Messung ohne Cookies",
+          "h2": "Was gemessen wird",
           "p": [
-            "Seitenaufrufe und Klicks auf ausgehende Produktlinks werden in einem Data Layer abgelegt. Google Tag Manager (Container GTM-53488JGJ) läuft auf jeder Seite und erhält diese Ereignisse. Bis Sie annehmen, hält Google Consent Mode die Speicherung für Analyse und Werbung verweigert, sodass der Container ohne Cookies und ohne Kennungen läuft. Wenn Sie annehmen, kann Google Kennungen speichern, wie im nächsten Abschnitt beschrieben."
+            "Seitenaufrufe und Klicks auf ausgehende Produktlinks werden über Google Tag Manager (Container GTM-53488JGJ), der auf jeder Seite läuft, an Google Analytics gesendet. Wir setzen keine Werbe-Pixel ein und erstellen keine websiteübergreifenden Profile. Google verarbeitet diese Daten nach unseren Weisungen."
           ]
         },
         {
-          "h2": "Cookies, die Google nach Ihrer Einwilligung setzen kann",
+          "h2": "Cookies, die Google auf dieser Website setzt",
           "p": [
             "_ga und _ga_* – unterscheiden Besuche und Sitzungen zu Messzwecken, für bis zu 13 Monate.",
             "_gcl_au – hält fest, dass ein Kampagnenlink Sie hierher geführt hat, für bis zu 3 Monate.",
-            "Diese Cookies werden von Google Ireland Limited als unserem Auftragsverarbeiter gesetzt, nicht von dieser Website. Wenn Sie die Einwilligungsabfrage ablehnen, entstehen sie nicht."
+            "Diese Cookies werden von Google Ireland Limited als unserem Auftragsverarbeiter gesetzt, nicht von dieser Website."
           ]
         },
         {

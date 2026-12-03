@@ -240,7 +240,7 @@
           ],
           "list": [
             "Dati tecnici della richiesta — indirizzo IP, tipo e versione del browser, sistema operativo, la pagina richiesta, la pagina di provenienza e l'ora della richiesta. Il nostro fornitore di hosting li registra per servire la pagina, mantenere il sito sicuro e diagnosticare i guasti.",
-            "Dati di interazione — quali filtri e opzioni di confronto vengono utilizzati e se è stato cliccato un link in uscita verso AGM Global Vision EU. Tali dati sono misurati all'interno della pagina, sul Suo dispositivo, e vengono inoltrati a un livello di misurazione soltanto dopo che Lei accetta l'avviso di consenso.",
+            "Dati di interazione — quali filtri e opzioni di confronto vengono utilizzati e se è stato cliccato un link in uscita verso AGM Global Vision EU. Tali dati sono registrati sul Suo dispositivo e inviati a Google Analytics tramite Google Tag Manager su nostra istruzione.",
             "Corrispondenza — tutto ciò che include in un'e-mail che ci invia, che conserviamo per poterLe rispondere."
           ]
         },
@@ -253,13 +253,13 @@
         {
           "h2": "Cookie e archiviazione locale",
           "p": [
-            "Il codice della pagina non imposta cookie. Google Tag Manager viene caricato su ogni pagina: finché non risponde all'avviso di consenso funziona con la memorizzazione per analisi e pubblicità negata, e dopo che ha accettato Google può impostare i cookie di misurazione elencati nella pagina Informativa sui cookie. La Sua scelta in materia di consenso è memorizzata nel Suo browser così da non chiederLe nulla a ogni pagina; la cancellazione dei dati del sito la revoca."
+            "Il codice della pagina non imposta alcun cookie e non scrive nulla nell'archiviazione del Suo browser. Google Tag Manager e Google Analytics vengono caricati su ogni pagina e impostano i cookie di misurazione elencati nella pagina Informativa sui cookie. Può bloccarli nel Suo browser in qualsiasi momento."
           ]
         },
         {
           "h2": "Su quale base possiamo trattare questi dati",
           "p": [
-            "Quando trattiamo i dati tecnici della richiesta ci basiamo sul nostro interesse legittimo a gestire un sito web sicuro e funzionante e a comprendere se i suoi contenuti siano utili. Quando inoltriamo i dati di interazione a un livello di misurazione ci basiamo sul Suo consenso, che può rifiutare o revocare in qualsiasi momento senza perdere l'accesso alle offerte.",
+            "Quando trattiamo i dati tecnici della richiesta e i dati di misurazione ci basiamo sul nostro interesse legittimo a gestire un sito web sicuro e funzionante e a comprendere se i suoi contenuti siano utili. Può opporsi in qualsiasi momento e il blocco degli script nel Suo browser non Le toglie l'accesso ad alcuna parte della pagina.",
             "Rispondere a una Sua e-mail è un trattamento effettuato su Sua richiesta, al fine di poterLe rispondere."
           ]
         },
@@ -273,14 +273,14 @@
         {
           "h2": "Con chi condividiamo i dati",
           "p": [
-            "Il nostro fornitore di hosting e di distribuzione dei contenuti tratta i dati tecnici della richiesta su nostra istruzione. Google Ireland Limited tratta i dati di interazione subordinati al consenso in qualità di nostro responsabile del trattamento tramite Google Tag Manager. Al di fuori di tali responsabili del trattamento, e salvo obblighi di legge di consegnare i dati, nulla viene condiviso.",
+            "Il nostro fornitore di hosting e di distribuzione dei contenuti tratta i dati tecnici della richiesta su nostra istruzione. Google Ireland Limited tratta i dati di misurazione in qualità di nostro responsabile del trattamento tramite Google Tag Manager e Google Analytics. Al di fuori di tali responsabili del trattamento, e salvo che siamo obbligati per legge a consegnare i dati, nulla viene condiviso.",
             "Non trasferiamo dati personali al di fuori dello Spazio economico europeo. Qualora un responsabile del trattamento lo richiedesse, ci baseremmo su una decisione di adeguatezza o sulle clausole contrattuali standard della Commissione europea."
           ]
         },
         {
           "h2": "Per quanto tempo conserviamo i dati",
           "p": [
-            "I log del server sono conservati per un breve periodo operativo, tipicamente trenta giorni, e successivamente cancellati o aggregati. I dati di interazione subordinati al consenso sono conservati in forma aggregata per un massimo di quattordici mesi. Le e-mail che ci invia sono conservate per il tempo necessario a risolvere la Sua richiesta e a dimostrare che l'abbiamo fatto — di norma non oltre due anni."
+            "I log del server sono conservati per un breve periodo operativo, tipicamente trenta giorni, e successivamente cancellati o aggregati. I dati di misurazione sono conservati in forma aggregata per un massimo di quattordici mesi. Le e-mail che ci invia sono conservate per il tempo necessario a risolvere la Sua richiesta e a dimostrare che l'abbiamo fatto — di norma non oltre due anni."
           ]
         },
         {
@@ -299,7 +299,7 @@
         {
           "h2": "Sicurezza e modifiche",
           "p": [
-            "Il sito è servito esclusivamente tramite TLS ed è per il resto statico. L'unico script di terze parti è Google Tag Manager, caricato nel quadro dell'avviso di consenso e di Google Consent Mode, il che mantiene ridotta la consueta superficie di attacco. Nessun sistema è perfetto, per cui limitiamo i dati che deteniamo al minimo descritto sopra.",
+            "Il sito è servito esclusivamente tramite TLS ed è per il resto statico. L'unico script di terze parti è Google Tag Manager, caricato su ogni pagina per la misurazione, il che mantiene ridotta la consueta superficie di attacco. Nessun sistema è perfetto, per cui limitiamo i dati che deteniamo al minimo descritto sopra.",
             "Se la presente informativa cambierà in modo sostanziale aggiorneremo questa pagina e la data della sua versione. La consulti se desidera sapere esattamente che cosa dice la versione attuale."
           ]
         }
@@ -309,33 +309,33 @@
       "kicker": "Note legali",
       "title": "Informativa sui cookie",
       "metaDescription": "{domain} non imposta cookie. Che cosa significa, che cosa viene memorizzato e dove, e quali cookie si applicano quando si passa al negozio AGM.",
-      "intro": "Questa pagina spiega in modo chiaro i cookie e i tag presenti su {domain}. In breve: il codice della pagina non imposta alcun cookie e il tag Google presente su ogni pagina resta disattivato sul piano della memorizzazione finché non risponde all'avviso di consenso. La versione estesa è qui di seguito.",
+      "intro": "Questa pagina spiega in modo chiaro i cookie e i tag presenti su {domain}. In breve: il codice della pagina non imposta alcun cookie proprio e Google Analytics viene eseguito su ogni pagina tramite Google Tag Manager, impostando i consueti cookie di misurazione. La versione estesa è qui di seguito.",
       "blocks": [
         {
           "h2": "Cookie che impostiamo",
           "p": [
-            "Il codice della pagina non crea cookie di prima parte e non scrive nulla in sessionStorage o IndexedDB. Unica eccezione è la Sua risposta all'avviso di consenso, conservata in localStorage con la chiave agm-consent per non chiederLe di nuovo la stessa cosa a ogni pagina.",
-            "L'avviso compare perché su ogni pagina viene caricato un tag Google. Rifiutare mantiene disattivata la memorizzazione di Google e lascia utilizzabile ogni parte della pagina, comprese le offerte, i filtri e il confronto."
+            "Il codice della pagina non crea cookie di prima parte e non scrive nulla in sessionStorage o IndexedDB. I cookie di misurazione descritti qui sotto vengono impostati da Google al caricamento della pagina.",
+            "Google Tag Manager si carica su ogni pagina non appena questa viene aperta, per cui la misurazione inizia senza alcuna azione da parte Sua. Bloccare gli script o i cookie di terze parti per questo sito nel Suo browser la interrompe."
           ]
         },
         {
-          "h2": "Che cosa accade alla Sua scelta in materia di consenso",
+          "h2": "Disattivare la misurazione",
           "p": [
-            "La Sua risposta è memorizzata nel Suo browser e applicata automaticamente alla visita successiva. Accettando consente la memorizzazione di Google ai fini della misurazione; rifiutando la mantiene negata. La cancellazione dei dati del sito nel Suo browser revoca la scelta e l'avviso comparirà di nuovo."
+            "La misurazione parte dal momento in cui la pagina viene caricata. Può interromperla in qualsiasi momento bloccando gli script o i cookie di terze parti per questo sito, oppure usando un browser o un'estensione che blocca Google Analytics. Le offerte, i filtri e il confronto continuano a funzionare in entrambi i casi."
           ]
         },
         {
-          "h2": "Misurazione senza cookie",
+          "h2": "Che cosa viene misurato",
           "p": [
-            "Le visualizzazioni di pagina e i clic sui link ai prodotti in uscita vengono inseriti in un livello dati. Google Tag Manager (container GTM-53488JGJ) viene eseguito su ogni pagina e riceve tali eventi. Finché non accetta, Google Consent Mode mantiene negata la memorizzazione per analisi e pubblicità, così il container funziona senza cookie né identificatori. Se accetta, Google può memorizzare identificatori come descritto nella sezione seguente."
+            "Le visualizzazioni di pagina e i clic sui link ai prodotti in uscita vengono inviati a Google Analytics tramite Google Tag Manager (container GTM-53488JGJ), che viene eseguito su ogni pagina. Non utilizziamo pixel pubblicitari e non creiamo profili trasversali tra siti. Google tratta questi dati su nostra istruzione."
           ]
         },
         {
-          "h2": "Cookie che Google può impostare dopo l'accettazione",
+          "h2": "Cookie che Google imposta su questo sito",
           "p": [
             "_ga e _ga_* — distinguono visite e sessioni ai fini della misurazione, per un massimo di 13 mesi.",
             "_gcl_au — registra che un link di campagna ha portato Lei qui, per un massimo di 3 mesi.",
-            "Questi cookie sono impostati da Google Ireland Limited in qualità di nostro responsabile del trattamento, non da questo sito web. Rifiutare l'avviso li impedisce."
+            "Questi cookie sono impostati da Google Ireland Limited in qualità di nostro responsabile del trattamento, non da questo sito web."
           ]
         },
         {
