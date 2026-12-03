@@ -230,14 +230,14 @@ build if a translated string is still printing its English original.
 ## Google Tag Manager and consent
 
 `site.json` owns the tag: `analytics.gtmId` (`GTM-53488JGJ`), `analytics.consentBanner`,
-`analytics.consentStorageKey` (`agm-consent`). `scripts/build.mjs` generates `dist/assets/gtm.js`
+`analytics.consentStorageKey` (`agm-consent`). `scripts/build.mjs` generates `dist/assets/boot.js`
 from those values and both page templates load it in `<head>`, followed by the usual
 `ns.html?id=…` noscript frame after `<body>`.
 
 It is not the raw snippet. The site's own Cookie Policy says no third-party scripts and no cookies
 are used, so the tag ships under **Google Consent Mode v2**:
 
-1. `gtm.js` sets `ad_storage`, `ad_user_data`, `ad_personalization` and `analytics_storage` to
+1. `boot.js` sets `ad_storage`, `ad_user_data`, `ad_personalization` and `analytics_storage` to
    `denied` *before* requesting the container, so the container runs with no cookies and no identifiers.
 2. A banner (localized, six languages) offers Accept / Decline plus a link to the Cookie Policy.
    The answer is stored in `localStorage` under `agm-consent` and applied on the next visit.
@@ -249,3 +249,6 @@ The Content-Security-Policy in `vercel.json` allows the Google hosts in `script-
 `img-src`, `connect-src` and `frame-src`; without that the tag is silently blocked.
 The Cookie Policy and Privacy Policy were rewritten in all six locales to describe exactly this,
 including the new cookie list — do not reintroduce a "loads no third-party scripts" claim.
+
+The loader is deliberately **not** named `gtm.js`: ad blockers commonly filter first-party files by
+that filename, which silently killed the tag for blocking visitors. `boot.js` is the same code.

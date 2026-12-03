@@ -205,9 +205,9 @@ for (const loc of locales) {
   const shouldTag = Boolean(site.analytics && site.analytics.gtmId);
   const gtmId = shouldTag ? site.analytics.gtmId : '';
   if (shouldTag) {
-    html.includes('<script src="/assets/gtm.js"></script>')
-      ? ok(`${tag} loads /assets/gtm.js`) : bad(`${tag} missing the Google tag loader`);
-    /<head>\s*<script src="\/assets\/gtm\.js"><\/script>/.test(html)
+    html.includes('<script src="/assets/boot.js"></script>')
+      ? ok(`${tag} loads /assets/boot.js`) : bad(`${tag} missing the measurement loader`);
+    /<head>\s*<script src="\/assets\/boot\.js"><\/script>/.test(html)
       ? ok(`${tag} tag loader is the first element inside <head>`)
       : bad(`${tag} tag loader is not immediately after <head>`);
     html.includes(`ns.html?id=${gtmId}`)
@@ -267,14 +267,14 @@ badUtm === 0 ? ok('all CTA links carry the four UTM parameters') : bad(`${badUtm
 badNoopener === 0 ? ok('all CTA links carry noopener') : bad(`${badNoopener} CTA links missing noopener`);
 
 if (site.analytics && site.analytics.gtmId) {
-  const gtmFile = join(DIST, 'assets/gtm.js');
-  if (!existsSync(gtmFile)) bad('dist/assets/gtm.js was not generated');
+  const gtmFile = join(DIST, 'assets/boot.js');
+  if (!existsSync(gtmFile)) bad('dist/assets/boot.js was not generated');
   else {
     const asset = await readFile(gtmFile, 'utf8');
-    asset.includes(site.analytics.gtmId) ? ok(`gtm.js carries ${site.analytics.gtmId}`) : bad('gtm.js has the wrong container id');
+    asset.includes(site.analytics.gtmId) ? ok(`boot.js carries ${site.analytics.gtmId}`) : bad('boot.js has the wrong container id');
     !/ad_storage|analytics_storage/.test(asset)
-      ? ok('gtm.js loads the container with no consent gate') : bad('gtm.js still gates on consent');
-    asset.includes("document.head.appendChild") ? ok('gtm.js requests the container itself') : bad('gtm.js never requests the container');
+      ? ok('boot.js loads the container with no consent gate') : bad('boot.js still gates on consent');
+    asset.includes("document.head.appendChild") ? ok('boot.js requests the container itself') : bad('boot.js never requests the container');
   }
   const conf = JSON.parse(await readFile(join(ROOT, 'vercel.json'), 'utf8'));
   const cspHeader = (conf.headers?.[0]?.headers || []).find((h) => h.key === 'Content-Security-Policy');
