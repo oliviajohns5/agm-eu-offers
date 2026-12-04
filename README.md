@@ -1,4 +1,4 @@
-# THERIFLESCOPE — AGM Autumn / Winter 2026 affiliate offer site, six languages
+# Night Vision Database™ — AGM Autumn / Winter 2026 affiliate offer site, six languages
 
 A single, campaign-specific landing page for European visitors: **17 selected handheld AGM thermal
 monoculars and thermal / digital binoculars**, the seasonal price, the previous price, and an honest

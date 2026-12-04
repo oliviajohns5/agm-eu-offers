@@ -1,19 +1,19 @@
 {
   "affiliate": {
-    "legalEntity": "THERIFLESCOPE",
-    "siteName": "THERIFLESCOPE",
-    "contactEmail": "contact@theriflescope.com",
+    "legalEntity": "Night Vision Database",
+    "siteName": "Night Vision Database™",
+    "contactEmail": "contact@nightvisiondatabase.com",
     "contactUrl": "/contact",
     "privacyUrl": "/privacy-policy",
     "cookieUrl": "/cookie-policy",
     "disclosureUrl": "/affiliate-disclosure",
     "receivesCommission": true,
-    "privacyEmail": "privacy@theriflescope.com",
+    "privacyEmail": "privacy@nightvisiondatabase.com",
     "termsUrl": "/terms-and-conditions",
-    "domain": "theriflescope.com"
+    "domain": "nightvisiondatabase.com"
   },
   "destination": {
-    "baseUrl": "https://theriflescope.com",
+    "baseUrl": "https://nightvisiondatabase.com",
     "canonicalPath": "/"
   },
   "publishing": {

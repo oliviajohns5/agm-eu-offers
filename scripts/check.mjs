@@ -303,6 +303,26 @@ if (!/meta http-equiv="refresh"/i.test(await readFile(join(DIST, landingFile(en)
 const age = (Date.now() - new Date(catalogue.campaign.snapshotDate).getTime()) / 86400000;
 age > 30 ? warn(`price snapshot ${Math.round(age)} days old`) : ok(`price snapshot ${Math.round(age)} days old`);
 
+/* ------------------------------------------------------------ brand guard */
+
+const newBrand = site.affiliate.siteName;
+const newDomain = site.affiliate.domain;
+const staleBrand = /theriflescope|the rifle scope/i;
+let staleHits = 0;
+const brandMissing = [];
+for (const [where, file] of allDocs) {
+  const doc = await readFile(file, 'utf8');
+  if (staleBrand.test(doc)) staleHits++;
+  if (!doc.includes(newBrand)) brandMissing.push(where);
+  if (!doc.includes(`https://${newDomain}`)) brandMissing.push(`${where} (no ${newDomain} URL)`);
+}
+staleHits === 0
+  ? ok('no stale "The Rifle Scope" / theriflescope references anywhere in the output')
+  : bad(`${staleHits} page(s) still reference the old brand`);
+brandMissing.length === 0
+  ? ok(`all ${allDocs.length} pages carry ${newBrand} and ${newDomain} URLs`)
+  : bad(`${brandMissing.length} page(s) missing the new brand: ${brandMissing.slice(0, 5).join(', ')}`);
+
 /* ------------------------------------------------------------- reporting */
 
 console.log('\npassed:');
